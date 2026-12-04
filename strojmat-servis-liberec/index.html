@@ -107,6 +107,32 @@ footer{background:#0A1C2E;color:#B7C6D5;padding:36px 0;font-size:.95rem}
 footer a{color:#fff}
 .foot{display:grid;gap:18px}
 @media(min-width:800px){.foot{grid-template-columns:repeat(3,1fr)}}
+
+/* Blueprint motif, taken from their original header drawing */
+.blueprint{background-color:#fff;background-image:
+  linear-gradient(rgba(11,79,140,.07) 1px,transparent 1px),
+  linear-gradient(90deg,rgba(11,79,140,.07) 1px,transparent 1px),
+  linear-gradient(rgba(11,79,140,.035) 1px,transparent 1px),
+  linear-gradient(90deg,rgba(11,79,140,.035) 1px,transparent 1px);
+  background-size:120px 120px,120px 120px,24px 24px,24px 24px}
+.hero{position:relative;overflow:hidden}
+.hero .drawing{position:absolute;right:-60px;bottom:-40px;width:520px;opacity:.16;pointer-events:none}
+@media(max-width:899px){.hero .drawing{width:340px;right:-90px;bottom:auto;top:30px}}
+.hero .wrap{position:relative}
+.hero-photos{position:relative}
+.hero-photos::after{content:"";position:absolute;inset:-12px -12px auto auto;width:90px;height:90px;border-top:3px solid var(--signal);border-right:3px solid var(--signal);border-radius:0 12px 0 0;pointer-events:none}
+.steps{counter-reset:s;display:grid;gap:16px}
+@media(min-width:800px){.steps{grid-template-columns:repeat(3,1fr)}}
+.step{background:#fff;border:1px solid var(--line);border-radius:12px;padding:24px;position:relative}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:-18px;left:22px;width:40px;height:40px;border-radius:50%;background:var(--signal);color:#fff;font:800 1.2rem/40px var(--f);text-align:center}
+.step svg{width:64px;height:64px;margin:8px 0 10px}
+.band{background:var(--blue);color:#fff;position:relative;overflow:hidden}
+.band .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between;padding-top:34px;padding-bottom:34px}
+.band p{margin:0;font-size:clamp(1.3rem,3vw,1.9rem);font-weight:800;font-stretch:85%;max-width:none}
+.band a.phone{color:#fff;font-size:clamp(1.8rem,4.5vw,2.8rem);font-weight:800;font-stretch:80%;text-decoration:none;letter-spacing:.01em}
+.band svg{position:absolute;left:-40px;top:-30px;width:260px;opacity:.12}
+.spin{transform-origin:260px 300px;animation:spin 14s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
 </style>
 </head>
 <body>
@@ -126,7 +152,19 @@ footer a{color:#fff}
 </div></header>
 
 <main>
-<section class="hero" aria-labelledby="hero-title"><div class="wrap">
+<section class="hero blueprint" aria-labelledby="hero-title">
+<svg class="drawing" viewBox="0 0 520 560" aria-hidden="true" fill="none" stroke="#0B4F8C" stroke-width="3">
+  <rect x="80" y="60" width="360" height="460" rx="18"/>
+  <line x1="80" y1="150" x2="440" y2="150"/>
+  <rect x="110" y="86" width="120" height="40" rx="6"/>
+  <circle cx="360" cy="106" r="22"/><circle cx="300" cy="106" r="8"/>
+  <circle cx="260" cy="320" r="130"/>
+  <g class="spin"><circle cx="260" cy="320" r="100" stroke-dasharray="14 10"/><circle cx="260" cy="300" r="1"/></g>
+  <circle cx="260" cy="320" r="70"/>
+  <path d="M40 60v460M30 60h20M30 520h20"/><text x="10" y="300" font-size="20" fill="#0B4F8C" stroke="none" transform="rotate(-90 22 300)">850</text>
+  <path d="M80 545h360M80 535v20M440 535v20"/><text x="245" y="540" font-size="20" fill="#0B4F8C" stroke="none">600</text>
+</svg>
+<div class="wrap">
   <div>
     <h1 id="hero-title">Opravíme vaši pračku, myčku nebo sporák. U vás doma, v celém Libereckém kraji.</h1>
     <p class="lead">Autorizovaný servis domácích spotřebičů od roku 1989. Záruční i pozáruční opravy, odborné připojení sporáků a prodej náhradních dílů.</p>
@@ -201,6 +239,29 @@ footer a{color:#fff}
   </div>
 </div></section>
 
+
+<section aria-labelledby="jak-title"><div class="wrap">
+  <div class="sec-head"><h2 id="jak-title">Jak oprava probíhá</h2><p>Objednat se dá online kdykoli, dispečink odpovídá v pracovní dny do 24 hodin.</p></div>
+  <div class="steps">
+    <div class="step">
+      <svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#0B4F8C" stroke-width="3"><rect x="10" y="8" width="44" height="48" rx="6"/><path d="M20 22h24M20 32h24M20 42h14"/><circle cx="48" cy="46" r="10" fill="#E8590C" stroke="#E8590C"/><path d="M44 46l3 3 5-6" stroke="#fff"/></svg>
+      <h3>Objednáte opravu</h3><p>Vyplníte formulář s údaji ze štítku, nebo zavoláte na dispečink.</p>
+    </div>
+    <div class="step">
+      <svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#0B4F8C" stroke-width="3"><path d="M8 40V26l10-10h22l10 10v14z"/><circle cx="20" cy="44" r="6" fill="#fff"/><circle cx="44" cy="44" r="6" fill="#fff"/><path d="M18 16v10h28"/></svg>
+      <h3>Domluvíme termín</h3><p>Dispečink vám zavolá a domluví, zda technik přijede k vám, nebo spotřebič přivezete na servis.</p>
+    </div>
+    <div class="step">
+      <svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#0B4F8C" stroke-width="3"><path d="M40 10a12 12 0 0 0-14 16L10 42l6 6 16-16a12 12 0 0 0 16-14l-7 7-6-2-2-6z"/><circle cx="50" cy="50" r="8" fill="#1E7A4C" stroke="#1E7A4C"/><path d="M46 50l3 3 5-6" stroke="#fff"/></svg>
+      <h3>Opraveno</h3><p>Technik spotřebič opraví, vyzkouší a předvede. Záruční opravy podle podmínek výrobce.</p>
+    </div>
+  </div>
+</div></section>
+
+<div class="band"><svg viewBox="0 0 200 200" aria-hidden="true" fill="none" stroke="#fff" stroke-width="4"><circle cx="100" cy="100" r="80"/><circle cx="100" cy="100" r="55" stroke-dasharray="10 8"/></svg><div class="wrap">
+  <p>Pračka nepere, myčka nemyje? Zavolejte dispečink.</p>
+  <a class="phone" href="tel:+420485104541">485 104 541</a>
+</div></div>
 <section id="zaruka" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)" aria-labelledby="zaruka-title"><div class="wrap">
   <div class="grid c2">
     <div>
@@ -240,7 +301,7 @@ footer a{color:#fff}
   </div>
 </div></section>
 
-<section id="technici" style="background:#fff;border-top:1px solid var(--line)" aria-labelledby="tech-title"><div class="wrap">
+<section id="technici" class="blueprint" style="border-top:1px solid var(--line)" aria-labelledby="tech-title"><div class="wrap">
   <div class="sec-head">
     <h2 id="tech-title">Technici a oblasti působnosti</h2>
     <p>Pokrýváme oblast od České Lípy přes Frýdlant, Liberec, Jablonec nad Nisou, Turnov a Semily až po Harrachov. Opravu doporučujeme objednat přes dispečink <a href="tel:+420485104541">485 104 541</a>, technika můžete kontaktovat i přímo.</p>
