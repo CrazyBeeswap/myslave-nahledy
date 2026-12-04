@@ -4,135 +4,350 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>STROJMAT SERVIS – náhled nového webu</title>
-<meta name="description" content="Autorizovaný servis domácích spotřebičů. Záruční i pozáruční opravy u vás doma nebo na našem servisu – od České Lípy přes Liberec a Jablonec až po Harrachov.">
-<meta name="color-scheme" content="light dark">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<title>STROJMAT SERVIS – opravy praček, myček a sporáků v Libereckém kraji (náhled)</title>
+<meta name="description" content="Autorizovaný servis domácích spotřebičů od roku 1989. Opravy praček, sušiček, myček a sporáků u vás doma nebo na servisu v Liberci.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&display=swap" rel="stylesheet">
 <style>
+:root{
+  --blue:#0B4F8C;--blue-deep:#08365F;--ink:#13202E;--muted:#556677;--paper:#F3F6F9;--card:#FFFFFF;--line:#D6DEE6;
+  --signal:#E8590C;--signal-ink:#B84205;--ok:#1E7A4C;--warn-bg:#FFF4E5;
+  --f:'Archivo',system-ui,sans-serif;
+}
 *,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--body);overflow-x:hidden}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 var(--f)}
 img{max-width:100%;display:block}
-a{color:var(--accent-ink)}
-h1,h2,h3{font-family:var(--display);line-height:1.12;margin:0 0 .5em;color:var(--ink-strong);letter-spacing:var(--track,-.01em)}
-h1{font-size:clamp(2.1rem,6.5vw,4.1rem);font-weight:var(--h1w,700)}
-h2{font-size:clamp(1.65rem,4vw,2.5rem);font-weight:var(--h2w,700)}
-h3{font-size:1.2rem;font-weight:var(--h3w,700)}
-p{margin:0 0 1em;max-width:68ch}
-.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
-.preview-bar{background:#ffd84d;color:#1d1a00;font:600 .9rem/1.4 system-ui,sans-serif;padding:10px 16px;text-align:center;position:relative;z-index:30}
-.preview-bar strong{font-weight:800}
-.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink-strong);font:700 1.05rem/1.2 var(--display);min-width:0}
-.brand img{height:38px;width:auto;max-width:140px;object-fit:contain}
-.brand span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.nav{display:none;gap:22px}
-.nav a{color:var(--ink);text-decoration:none;font-weight:500;font-size:.98rem}
-.nav a:hover{color:var(--accent-ink)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:var(--radius,10px);font:700 1rem/1.2 var(--body);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s ease,background .15s ease}
-.btn:hover{transform:translateY(-1px)}
-.btn-primary{background:var(--accent);color:var(--on-accent)}
-.btn-ghost{border-color:currentColor;color:var(--ink-strong);background:transparent}
-.btn-sm{min-height:42px;padding:8px 16px;font-size:.95rem;white-space:nowrap}
-.kicker{display:inline-block;font:700 .8rem/1.3 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:14px}
-.lead{font-size:clamp(1.08rem,2.2vw,1.28rem);color:var(--muted);max-width:58ch}
-.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-section{padding:clamp(56px,9vw,104px) 0}
-.sec-head{margin-bottom:34px;max-width:760px}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--signal);outline-offset:2px}
+h1,h2,h3{font-family:var(--f);line-height:1.1;margin:0 0 .45em;color:var(--blue-deep)}
+h1{font-size:clamp(2.1rem,5.4vw,3.6rem);font-weight:800;font-stretch:80%;letter-spacing:-.01em}
+h2{font-size:clamp(1.6rem,3.4vw,2.35rem);font-weight:800;font-stretch:85%}
+h3{font-size:1.15rem;font-weight:700}
+p{margin:0 0 1em;max-width:66ch}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+.preview-bar{background:#FFD84D;color:#1d1a00;font:600 .9rem/1.4 system-ui,sans-serif;padding:10px 16px;text-align:center}
+/* Dispatch strip: the phone is the most used thing on this site */
+.dispatch{background:var(--blue-deep);color:#fff;font-size:.95rem}
+.dispatch .wrap{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;justify-content:space-between;min-height:44px;padding-top:6px;padding-bottom:6px}
+.dispatch a{color:#fff;font-weight:700;text-decoration:none}
+.dispatch .hours{opacity:.85}
+header.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+header.top img{height:52px;width:auto}
+nav.menu{display:none;gap:22px}
+nav.menu a{color:var(--ink);text-decoration:none;font-weight:600}
+nav.menu a:hover{color:var(--blue)}
+@media(min-width:900px){nav.menu{display:flex}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:12px 22px;border-radius:8px;font:700 1rem/1.2 var(--f);text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn-signal{background:var(--signal);color:#fff}
+.btn-signal:hover{background:var(--signal-ink)}
+.btn-line{border-color:var(--blue);color:var(--blue);background:#fff}
+.btn-sm{min-height:42px;padding:8px 16px}
+/* Hero */
+.hero{background:#fff;border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;gap:32px;padding-top:44px;padding-bottom:44px}
+@media(min-width:900px){.hero .wrap{grid-template-columns:1.05fr .95fr;align-items:center;padding-top:64px;padding-bottom:64px}}
+.hero p.lead{font-size:1.2rem;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 28px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0;padding:0;list-style:none;max-width:560px}
+.facts li{border-left:3px solid var(--blue);padding-left:10px;font-size:.95rem;color:var(--muted)}
+.facts b{display:block;font-size:1.5rem;font-stretch:80%;color:var(--blue-deep);line-height:1.1}
+.hero-photos{display:grid;grid-template-columns:1.2fr 1fr;grid-template-rows:1fr 1fr;gap:10px;min-height:340px}
+.hero-photos img{width:100%;height:100%;object-fit:cover;border-radius:10px;background:#dfe6ec}
+.hero-photos img:first-child{grid-row:1/3}
+/* Sections */
+section{padding:64px 0}
+.sec-head{max-width:720px;margin-bottom:28px}
 .sec-head p{color:var(--muted)}
-.alt{background:var(--bg-alt)}
-/* hero variants */
-.hero{position:relative}
-.hero-split .wrap{display:grid;gap:34px;padding-top:clamp(36px,7vw,84px);padding-bottom:clamp(36px,7vw,84px);align-items:center}
-.hero-split .hero-media{border-radius:var(--radius-lg,16px);overflow:hidden;aspect-ratio:4/3;background:var(--bg-alt)}
-.hero-split .hero-media img{width:100%;height:100%;object-fit:cover}
-.hero-full{min-height:min(88vh,760px);display:flex;align-items:flex-end;color:#fff;background:var(--hero-fallback,#222)}
-.hero-full .hero-bg{position:absolute;inset:0;overflow:hidden}
-.hero-full .hero-bg img{width:100%;height:100%;object-fit:cover}
-.hero-full .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.45) 45%,rgba(0,0,0,.82) 100%)}
-.hero-full .wrap{position:relative;padding-top:120px;padding-bottom:clamp(40px,8vw,88px)}
-.hero-full h1,.hero-full .lead{color:#fff}
-.hero-full .lead{color:rgba(255,255,255,.9)}
-.hero-full .kicker{color:var(--hero-kicker,#fff)}
-.hero-full .btn-ghost{color:#fff}
-.hero-type .wrap{padding-top:clamp(48px,9vw,120px);padding-bottom:clamp(40px,7vw,90px)}
-.hero-type h1{font-size:clamp(2.4rem,8vw,5.4rem);max-width:16ch}
-/* services */
-.svc{display:grid;gap:18px}
-.svc-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius,10px);padding:24px}
-.svc-item p{margin:0;color:var(--muted);font-size:1rem}
-.svc-item h3{margin-bottom:.4em}
-.svc-num{font:700 .85rem/1 var(--display);color:var(--accent-ink);margin-bottom:12px;display:block;letter-spacing:.08em}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
-.chips li{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px;font-size:.95rem}
-/* why */
-.why{display:grid;gap:16px;list-style:none;padding:0;margin:0}
-.why li{display:flex;gap:14px;align-items:flex-start;padding:18px 0;border-top:1px solid var(--line)}
-.why li::before{content:"";flex:0 0 12px;height:12px;margin-top:.5em;background:var(--accent);border-radius:var(--dot,2px)}
-/* gallery */
-.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
-.gallery figure{margin:0;position:relative;border-radius:var(--radius,10px);overflow:hidden;background:var(--bg-alt);aspect-ratio:4/3}
-.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
-.gallery figure:hover img{transform:scale(1.04)}
-.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 10px 8px;font-size:.85rem;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.7))}
-/* contact */
-.contact-grid{display:grid;gap:28px}
-.contact-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg,16px);padding:clamp(22px,4vw,36px)}
-.contact-card dl{margin:0;display:grid;gap:16px}
-.contact-card dt{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700}
-.contact-card dd{margin:2px 0 0;font-size:1.08rem;color:var(--ink-strong);overflow-wrap:anywhere}
-.contact-card dd a{color:var(--ink-strong);font-weight:600}
-form{display:grid;gap:14px}
-label{display:grid;gap:6px;font-weight:600;font-size:.95rem;color:var(--ink-strong)}
-input,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1.5px solid var(--line-strong);border-radius:calc(var(--radius,10px) - 2px);padding:12px 14px;width:100%}
-input:focus,textarea:focus{outline:3px solid color-mix(in srgb,var(--accent) 45%,transparent);outline-offset:1px;border-color:var(--accent)}
-textarea{min-height:130px;resize:vertical}
-.form-note{font-size:.88rem;color:var(--muted);margin:0}
-footer{background:var(--foot-bg);color:var(--foot-ink);padding:44px 0 90px;font-size:.95rem}
-footer .wrap{display:grid;gap:10px}
-footer a{color:inherit}
-footer .small{opacity:.75;font-size:.85rem}
-.callbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:25;display:flex;gap:10px}
-.callbar .btn{flex:1;box-shadow:0 8px 24px rgba(0,0,0,.25)}
-.hours{margin:0;padding:0;list-style:none;display:grid;gap:6px}
-.note-box{border-left:4px solid var(--accent);background:var(--card);padding:16px 18px;border-radius:0 var(--radius,10px) var(--radius,10px) 0;margin-top:22px}
-.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
-.reveal.in{opacity:1;transform:none}
-.load-in{animation:loadIn .9s ease both}
-@keyframes loadIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
-@media (min-width:700px){
- .gallery{grid-template-columns:repeat(3,1fr);gap:14px}
- .svc{grid-template-columns:repeat(2,1fr)}
- .why{grid-template-columns:repeat(2,1fr);column-gap:40px}
-}
-@media (min-width:960px){
- .nav{display:flex}
- .hero-split .wrap{grid-template-columns:1.05fr 1fr;gap:56px}
- .svc.cols3{grid-template-columns:repeat(3,1fr)}
- .contact-grid{grid-template-columns:1fr 1.1fr;gap:40px}
- .callbar{display:none}
- footer{padding-bottom:44px}
-}
-:root{--display:'Outfit',system-ui,sans-serif;--body:'Source Sans 3',system-ui,sans-serif;--bg:#f5f9fc;--bg-alt:#e5f0f7;--card:#ffffff;--ink:#23323d;--ink-strong:#0c1c27;--muted:#475967;--line:#d3e3ee;--line-strong:#93afc2;--accent:#0a6fb5;--accent-ink:#0a5f9b;--on-accent:#ffffff;--foot-bg:#0c1c27;--foot-ink:#d3e3ee;--radius:14px;--radius-lg:22px;--dot:50%}@media (prefers-color-scheme:dark){:root{--bg:#0b141b;--bg-alt:#0f1c26;--card:#132330;--ink:#d2e0ea;--ink-strong:#f2f8fc;--muted:#9db3c3;--line:#203546;--line-strong:#3a5770;--accent:#3ea3eb;--accent-ink:#6bbaf2;--on-accent:#04131e;--foot-bg:#060c10;--foot-ink:#b4c8d6}}.hero-type{background:linear-gradient(160deg,var(--bg-alt),var(--bg) 60%)}.hero-type h1{max-width:18ch}.brands{margin-top:28px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);padding:24px}.brands .nb{margin:14px 0 0;font-weight:700;color:var(--ink-strong)}</style>
+.grid{display:grid;gap:16px}
+@media(min-width:700px){.grid.c2{grid-template-columns:1fr 1fr}.grid.c3{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px}
+.card p{margin-bottom:.4em}
+.appl{display:flex;gap:14px;align-items:flex-start}
+.appl svg{flex:none;width:44px;height:44px}
+.notice{background:var(--warn-bg);border:1px solid #F3C99A;border-radius:10px;padding:18px 20px;margin-top:18px}
+.notice strong{color:var(--signal-ink)}
+.brands{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px;margin-top:8px}
+.brands span{display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid var(--line);border-radius:8px;height:62px;padding:10px}
+.brands img{max-height:34px;width:auto}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.9rem;color:var(--muted);font-weight:600;background:#F8FAFC}
+tr:last-child td{border-bottom:0}
+.tech{display:grid;gap:4px}
+.tech a{font-weight:700;font-size:1.1rem;text-decoration:none}
+.tech .area{color:var(--muted);font-size:.95rem}
+.photo-row{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+.photo-row img{border-radius:10px;width:100%;height:220px;object-fit:cover}
+/* Order form with the rating plate helper */
+.order{background:var(--blue-deep);color:#fff}
+.order h2,.order h3{color:#fff}
+.order .sec-head p{color:#C9D7E6}
+.form-grid{display:grid;gap:22px}
+@media(min-width:960px){.form-grid{grid-template-columns:1.3fr .7fr}}
+form{background:#fff;color:var(--ink);border-radius:12px;padding:24px;display:grid;gap:14px}
+fieldset{border:0;padding:0;margin:0;display:grid;gap:12px}
+legend{font-weight:800;color:var(--blue-deep);font-size:1.1rem;margin-bottom:4px}
+.row{display:grid;gap:12px}
+@media(min-width:620px){.row.two{grid-template-columns:1fr 1fr}}
+label{display:grid;gap:5px;font-weight:600;font-size:.95rem}
+label small{font-weight:400;color:var(--muted)}
+input,select,textarea{font:inherit;padding:11px 12px;border:1px solid #B8C5D2;border-radius:7px;background:#fff;color:var(--ink);width:100%}
+textarea{min-height:96px}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400}
+.check input{width:auto;margin-top:5px}
+.plate{background:#0A2E51;border-radius:12px;padding:20px}
+.plate p{color:#C9D7E6;font-size:.95rem}
+.plate svg{width:100%;height:auto}
+.mark{transition:fill .2s}
+.hint-on .mark{fill:#FFD84D}
+footer{background:#0A1C2E;color:#B7C6D5;padding:36px 0;font-size:.95rem}
+footer a{color:#fff}
+.foot{display:grid;gap:18px}
+@media(min-width:800px){.foot{grid-template-columns:repeat(3,1fr)}}
+</style>
 </head>
 <body>
 <div class="preview-bar"><strong>Náhled návrhu</strong> nového webu pro STROJMAT SERVIS – připravilo studio MySlave. Nejde o oficiální web firmy.</div>
-<div class="top"><div class="wrap"><a class="brand" href="#"><span>STROJMAT SERVIS</span></a><nav class="nav"><a href="#sluzby">Služby</a><a href="#proc">Proč my</a><a href="#kontakt">Kontakt</a></nav><a class="btn btn-primary btn-sm" href="tel:+420485104541">485 104 541</a></div></div>
-<header class="hero hero-type"><div class="wrap load-in"><div><span class="kicker">Liberec a okolí · od roku 1989</span><h1>Opravy praček, myček a sušiček v Liberci a okolí</h1><p class="lead">Autorizovaný servis domácích spotřebičů. Záruční i pozáruční opravy u vás doma nebo na našem servisu – od České Lípy přes Liberec a Jablonec až po Harrachov.</p><div class="actions"><a class="btn btn-primary" href="#kontakt">Objednat opravu</a><a class="btn btn-ghost" href="tel:+420485104541">Zavolat 485 104 541</a></div></div></div></header>
-<main>
-<section id="sluzby"><div class="wrap"><div class="sec-head reveal"><span class="kicker">Co děláme</span><h2>Opravíme, připojíme, dodáme díl</h2></div><div class="svc "><article class="svc-item reveal"><span class="svc-num">01</span><h3>Servis domácích spotřebičů</h3><p>Servis a opravy domácích elektro a plynových spotřebičů. Záruční i pozáruční servis přímo u zákazníka doma nebo na našem servisu.</p></article><article class="svc-item reveal"><span class="svc-num">02</span><h3>Pračky, myčky, sušičky a vestavné spotřebiče</h3><p>Specializujeme se na opravy automatických praček, myček a sušiček pro domácnost a vestavných spotřebičů.</p></article><article class="svc-item reveal"><span class="svc-num">03</span><h3>Odborné připojení</h3><p>Připojení elektrických sporáků a varných desek 1N 240 V, 3N 400 V. Odpojení a připojení plynových sporáků a varných desek na stávající rozvod plynu. Po zapojení spotřebič přezkoušíme, předvedeme a dostanete potvrzení záruky s garancí autorizovaného servisu.</p></article><article class="svc-item reveal"><span class="svc-num">04</span><h3>Prodej náhradních dílů</h3><p>Osobně u nás na servisu, po upřesnění dílu s technickou dokumentací výrobce. Díly objednáváme proti složené záloze.</p></article></div><div class='brands reveal'><h3>Opravujeme značky</h3><ul class='chips'><li>AEG</li><li>Electrolux</li><li>Zanussi</li><li>Ariston-HOTPOINT</li><li>Indesit</li><li>Amica</li><li>Philco</li></ul><p class='nb'>Mrazničky a chladničky neopravujeme.</p></div></div></section>
-<section id="proc" class="alt"><div class="wrap"><div class="sec-head reveal"><span class="kicker">Proč my</span><h2>Servis s více než třicetiletou praxí</h2><p>STROJMAT SERVIS působí na trhu s domácími spotřebiči od roku 1989. Díky dlouholetým zkušenostem jsme výhradním autorizovaným servisem uvedených značek v Libereckém kraji.</p></div><ul class="why reveal"><li>Na trhu od roku 1989</li><li>Výhradní autorizovaný servis uvedených značek v Libereckém kraji</li><li>Na každý požadavek se snažíme reagovat do 24 hodin v pracovních dnech</li><li>Technici pokrývají Českou Lípu, Frýdlant, Liberec, Jablonec nad Nisou, Turnov, Semily až po Harrachov</li></ul></div></section>
 
-<section id="kontakt" class="alt"><div class="wrap"><div class="sec-head reveal"><span class="kicker">Kontakt</span><h2>Napište nám nebo zavolejte</h2></div><div class="contact-grid"><div class="contact-card reveal"><dl><div><dt>Kontaktní osoba</dt><dd>Michal Pech</dd></div><div><dt>Telefon</dt><dd><a href="tel:+420485104541">485 104 541</a> <small>(dispečink oprav)</small><br><a href="tel:+420776170843">776 170 843</a> <small>(mobil)</small></dd></div><div><dt>E-mail</dt><dd><a href="mailto:info@strojmatservis.cz">info@strojmatservis.cz</a></dd></div><div><dt>Adresa</dt><dd>Gen. Svobody 219/17, 460 14 Liberec 14<br><a href="https://mapy.cz/zakladni?q=Gen.%20Svobody%20219/17%2C%20Liberec" target="_blank" rel="noopener">Zobrazit na Mapy.cz →</a></dd></div><div><dt>Otevírací doba</dt><dd><ul class='hours'><li>Dispečink oprav Po–Pá 8–14 h</li><li>Speciální (elektrické) díly po konzultaci s technikem 7:30–9:00 h</li></ul></dd></div></dl></div><div class="contact-card reveal"><h3>Poptávka</h3><form id="poptavka" data-to="info@strojmatservis.cz"><label>Jméno<input name="jmeno" autocomplete="name" required></label><label>Telefon<input name="telefon" type="tel" autocomplete="tel"></label><label>E-mail<input name="email" type="email" autocomplete="email"></label><label>Jaký spotřebič a co mu je?<textarea name="zprava" required></textarea></label><button class="btn btn-primary" type="submit">Odeslat poptávku</button><p class="form-note">Formulář otevře váš e-mailový program se zprávou pro info@strojmatservis.cz.</p></form></div></div></div></section>
+<div class="dispatch"><div class="wrap">
+  <span>Dispečink oprav <a href="tel:+420485104541">485 104 541</a> · <a href="tel:+420776170843">776 170 843</a></span>
+  <span class="hours">Po–Pá 8–14 h · <a href="mailto:info@strojmatservis.cz">info@strojmatservis.cz</a></span>
+</div></div>
+
+<header class="top"><div class="wrap">
+  <a href="#"><img src="https://www.strojmatservis.cz/templates/strojmat/images/logo.jpg" alt="STROJMAT SERVIS" width="139" height="52"></a>
+  <nav class="menu" aria-label="Hlavní nabídka">
+    <a href="#servis">Servis</a><a href="#zaruka">Záruční opravy</a><a href="#dily">Náhradní díly</a><a href="#technici">Technici</a><a href="#kontakt">Kontakt</a>
+  </nav>
+  <a class="btn btn-signal btn-sm" href="#objednat">Objednat opravu</a>
+</div></header>
+
+<main>
+<section class="hero" aria-labelledby="hero-title"><div class="wrap">
+  <div>
+    <h1 id="hero-title">Opravíme vaši pračku, myčku nebo sporák. U vás doma, v celém Libereckém kraji.</h1>
+    <p class="lead">Autorizovaný servis domácích spotřebičů od roku 1989. Záruční i pozáruční opravy, odborné připojení sporáků a prodej náhradních dílů.</p>
+    <div class="actions">
+      <a class="btn btn-signal" href="#objednat">Objednat opravu online</a>
+      <a class="btn btn-line" href="tel:+420485104541">Zavolat 485 104 541</a>
+    </div>
+    <ul class="facts">
+      <li><b>od 1989</b>servis v Liberci</li>
+      <li><b>do 24 h</b>se ozveme v pracovní dny</li>
+      <li><b>17 značek</b>v servisu</li>
+    </ul>
+  </div>
+  <div class="hero-photos">
+    <img src="https://www.strojmatservis.cz/images/stories/szho060m000003_02(1)jpg.jpg" alt="Automatická pračka" loading="eager">
+    <img src="https://www.strojmatservis.cz/images/stories/psaaho090f010002jpg.jpg" alt="Vestavná trouba a varná deska">
+    <img src="https://www.strojmatservis.cz/images/stories/08-09-12-11-15-36-ergonomy--page10(1)jpg.jpg" alt="Ovládací panel varné desky">
+  </div>
+</div></section>
+
+<section id="servis" aria-labelledby="servis-title"><div class="wrap">
+  <div class="sec-head">
+    <h2 id="servis-title">Co opravujeme</h2>
+    <p>Opravy děláme přímo u vás doma, nebo spotřebič přivezte na náš servis v Liberci. Vždy podle domluvy.</p>
+  </div>
+  <div class="grid c3">
+    <div class="card appl">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="4" width="34" height="40" rx="4" fill="none" stroke="#0B4F8C" stroke-width="3"/><circle cx="24" cy="27" r="10" fill="none" stroke="#0B4F8C" stroke-width="3"/><circle cx="14" cy="10" r="2" fill="#E8590C"/></svg>
+      <div><h3>Pračky a sušičky</h3><p>Automatické pračky, sušičky prádla a vestavné pračky.</p></div>
+    </div>
+    <div class="card appl">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="4" width="34" height="40" rx="4" fill="none" stroke="#0B4F8C" stroke-width="3"/><path d="M12 14h24M14 22h20M14 30h20" stroke="#0B4F8C" stroke-width="3"/><circle cx="36" cy="9" r="2" fill="#E8590C"/></svg>
+      <div><h3>Myčky nádobí</h3><p>Volně stojící i vestavné myčky.</p></div>
+    </div>
+    <div class="card appl">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="4" width="34" height="40" rx="4" fill="none" stroke="#0B4F8C" stroke-width="3"/><rect x="12" y="20" width="24" height="18" rx="2" fill="none" stroke="#0B4F8C" stroke-width="3"/><circle cx="15" cy="11" r="2.5" fill="#E8590C"/><circle cx="24" cy="11" r="2.5" fill="#0B4F8C"/><circle cx="33" cy="11" r="2.5" fill="#0B4F8C"/></svg>
+      <div><h3>Sporáky a trouby</h3><p>Elektrické i plynové sporáky, varné desky a vestavné spotřebiče. Mikrovlnné trouby na našem servisu.</p></div>
+    </div>
+  </div>
+  <div class="notice"><strong>Chladničky a mrazničky neopravujeme.</strong> Rádi vám doporučíme spolupracující techniky – najdete je níže v sekci Technici.</div>
+
+  <div class="grid c2" style="margin-top:28px">
+    <div class="card">
+      <h3>Odborné připojení – z praxe velmi doporučujeme</h3>
+      <p>Připojení elektrických sporáků a varných vestavných desek 1N 240 V i 3N 400 V na stávající elektrický rozvod.</p>
+      <p>Odpojení a připojení plynových sporáků a varných desek na stávající rozvod plynu včetně úpravy ventilu a připojovací hadice.</p>
+      <p>Po zapojení spotřebič vyzkoušíme, předvedeme a dostanete potvrzení záruky s garancí autorizovaného servisu.</p>
+    </div>
+    <div class="card">
+      <h3>Autorizovaný servis značek</h3>
+      <p>Výhradní autorizovaný servis v Libereckém kraji pro AEG, Electrolux, Zanussi, Ariston-Hotpoint, Indesit, Amica a Philco. Opravujeme i další značky:</p>
+      <div class="brands">
+        <span><img src="https://www.strojmatservis.cz/templates/strojmat/images/loga/aeg.png" alt="AEG"></span>
+        <span><img src="https://www.strojmatservis.cz/templates/strojmat/images/loga/electrolux.png" alt="Electrolux"></span>
+        <span><img src="https://www.strojmatservis.cz/templates/strojmat/images/loga/zanussi.png" alt="Zanussi"></span>
+        <span><img src="https://www.strojmatservis.cz/templates/strojmat/images/loga/hotpoint.png" alt="Hotpoint"></span>
+        <span><img src="https://www.strojmatservis.cz/templates/strojmat/images/loga/ariston.png" alt="Ariston"></span>
+        <span><img src="https://www.strojmatservis.cz/templates/strojmat/images/loga/indesit.png" alt="Indesit"></span>
+        <span><img src="https://www.strojmatservis.cz/templates/strojmat/images/loga/amica.png" alt="Amica"></span>
+        <span><img src="https://www.strojmatservis.cz/templates/strojmat/images/loga/philco.png" alt="Philco"></span>
+        <span><img src="https://www.strojmatservis.cz/templates/strojmat/images/loga/beko.png" alt="Beko"></span>
+        <span><img src="https://www.strojmatservis.cz/templates/strojmat/images/loga/candy.png" alt="Candy"></span>
+        <span><img src="https://www.strojmatservis.cz/templates/strojmat/images/loga/haier.png" alt="Haier"></span>
+        <span><img src="https://www.strojmatservis.cz/templates/strojmat/images/loga/teka.png" alt="Teka"></span>
+        <span><img src="https://www.strojmatservis.cz/templates/strojmat/images/loga/kuppersbusch.png" alt="Küppersbusch"></span>
+        <span><img src="https://www.strojmatservis.cz/templates/strojmat/images/loga/brandt.png" alt="Brandt"></span>
+        <span><img src="https://www.strojmatservis.cz/templates/strojmat/images/loga/fagor.png" alt="Fagor"></span>
+        <span><img src="https://www.strojmatservis.cz/templates/strojmat/images/loga/dedietrich.png" alt="De Dietrich"></span>
+        <span><img src="https://www.strojmatservis.cz/templates/strojmat/images/loga/daewoo.png" alt="Daewoo"></span>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="zaruka" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)" aria-labelledby="zaruka-title"><div class="wrap">
+  <div class="grid c2">
+    <div>
+      <h2 id="zaruka-title">Záruční opravy</h2>
+      <p>Záruční servis platí do 24 měsíců od data prodeje. K záruční opravě je nutné předložit doklad o zakoupení.</p>
+      <p>Záruční opravy některých značek se objednávají přes centrální linku výrobce:</p>
+    </div>
+    <table>
+      <thead><tr><th scope="col">Značka</th><th scope="col">Zákaznická linka</th></tr></thead>
+      <tbody>
+        <tr><td>AEG, Electrolux</td><td><a href="tel:+420261302261">261 302 261</a></td></tr>
+        <tr><td>Amica</td><td><a href="tel:+420518324555">518 324 555</a></td></tr>
+        <tr><td>Indesit, Ariston</td><td><a href="tel:+420810800823">810 800 823</a></td></tr>
+        <tr><td>Brandt</td><td><a href="tel:+420599529251">599 529 251</a></td></tr>
+        <tr><td>Philco</td><td>Reklamační formulář na philco.cz, po jeho vyplnění se vám ozveme.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div></section>
+
+<section id="dily" aria-labelledby="dily-title"><div class="wrap">
+  <div class="grid c2" style="align-items:center">
+    <div>
+      <h2 id="dily-title">Náhradní díly</h2>
+      <p>Chcete si spotřebič opravit sami? Prodáváme díly pro snadnou výměnu – police, madla, ovládací knoflíky, filtry a další.</p>
+      <ul>
+        <li>Prodej jen osobně na servisu, po upřesnění dílu podle technické dokumentace výrobce.</li>
+        <li>Speciální elektrické díly po konzultaci s technikem, ráno 7:30–9:00.</li>
+        <li>Díly objednáváme proti záloze, která se při převzetí vrací.</li>
+        <li>K určení správného dílu potřebujeme všechny údaje z výrobního štítku – kde ho najdete, ukazujeme u <a href="#objednat">objednávky opravy</a>.</li>
+      </ul>
+    </div>
+    <div class="photo-row">
+      <img src="https://www.strojmatservis.cz/images/stories/08-08-12-01-40-29-strojmatjpg.JPG" alt="Servisní středisko Strojmat v Liberci">
+      <img src="https://www.strojmatservis.cz/images/stories/lightbox/maly-maly-p1050183jpg.JPG" alt="Prodejna a servis uvnitř">
+    </div>
+  </div>
+</div></section>
+
+<section id="technici" style="background:#fff;border-top:1px solid var(--line)" aria-labelledby="tech-title"><div class="wrap">
+  <div class="sec-head">
+    <h2 id="tech-title">Technici a oblasti působnosti</h2>
+    <p>Pokrýváme oblast od České Lípy přes Frýdlant, Liberec, Jablonec nad Nisou, Turnov a Semily až po Harrachov. Opravu doporučujeme objednat přes dispečink <a href="tel:+420485104541">485 104 541</a>, technika můžete kontaktovat i přímo.</p>
+  </div>
+  <div class="grid c2" style="align-items:start">
+    <div class="grid">
+      <div class="card tech"><strong>Michal Pech ml.</strong><a href="tel:+420608335857">608 335 857</a><span class="area">Liberec, Frýdlant v Čechách · pračky, myčky, sporáky, vestavné spotřebiče</span></div>
+      <div class="card tech"><strong>Michal Pech st.</strong><a href="tel:+420608351261">608 351 261</a><span class="area">Liberec, Česká Lípa, Hrádek nad Nisou · pračky, sušičky, el. a plyn. sporáky, vestavné spotřebiče, mikrovlnné trouby</span></div>
+      <div class="card tech"><strong>Martin Rypl</strong><a href="tel:+420606636470">606 636 470</a><span class="area">Liberec, Hodkovice n. M., Turnov, Český Dub, Železný Brod, Semily · pračky, sušičky, el. sporáky, vestavné spotřebiče</span></div>
+      <div class="card tech"><strong>Pavel Troják</strong><a href="tel:+420602358747">602 358 747</a><span class="area">Tanvald, Harrachov, Jablonec n. N. · externí technik, pouze pozáruční opravy</span></div>
+    </div>
+    <div>
+      <div class="card" style="text-align:center">
+        <img src="https://www.strojmatservis.cz/templates/strojmat/images/pusobnost.png" alt="Mapa oblasti působnosti: Česká Lípa, Frýdlant, Liberec, Jablonec, Tanvald, Harrachov, Turnov, Semily" style="margin:0 auto">
+      </div>
+      <div class="card" style="margin-top:16px">
+        <h3>Chladničky, mrazáky, klimatizace a další značky</h3>
+        <p>Spolupracující externí technici:</p>
+        <p><strong>Michal Kuřák</strong> – <a href="tel:+420602350920">602 350 920</a>, záruční i pozáruční servis<br>
+        <strong>Miloš Komárek</strong> – <a href="tel:+420603725032">603 725 032</a>, pozáruční servis chladicí techniky<br>
+        <strong>Petr Berka</strong> – <a href="tel:+420602404752">602 404 752</a>, pozáruční servis Liebherr<br>
+        <strong>Jiří Šebek</strong> – <a href="tel:+420603734585">603 734 585</a>, Whirlpool, Bosch</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="objednat" class="order" aria-labelledby="order-title"><div class="wrap">
+  <div class="sec-head">
+    <h2 id="order-title">Objednání opravy</h2>
+    <p>Vyplňte údaje o spotřebiči a závadě. Servisní dispečink se vám ozve do 24 hodin v pracovní dny a domluví podrobnosti.</p>
+  </div>
+  <div class="form-grid">
+    <form id="f" novalidate>
+      <fieldset>
+        <legend>Spotřebič</legend>
+        <div class="row two">
+          <label>Značka *
+            <select name="znacka" required>
+              <option value="">Vyberte značku</option>
+              <option>AEG</option><option>Amica</option><option>Ariston</option><option>Beko</option><option>Brandt</option><option>Candy</option><option>Daewoo</option><option>De Dietrich</option><option>Electrolux</option><option>Fagor</option><option>Haier</option><option>Hotpoint</option><option>Indesit</option><option>Küppersbusch</option><option>Philco</option><option>Teka</option><option>Zanussi</option>
+            </select>
+          </label>
+          <label>Model *<input name="model" required data-hint="model"></label>
+        </div>
+        <div class="row two">
+          <label>Prod. No / E-Nr / CODE <small>ze štítku</small><input name="prodno" data-hint="prod"></label>
+          <label>SE2.No <small>sériové číslo</small><input name="se2" data-hint="ser"></label>
+        </div>
+        <label>Datum zakoupení *<input name="datum" type="date" required></label>
+        <label>Popis závady<textarea name="zavada" placeholder="Např. pračka nevypouští vodu, hlásí chybu E20"></textarea></label>
+      </fieldset>
+      <fieldset>
+        <legend>Vaše údaje</legend>
+        <div class="row two">
+          <label>Jméno *<input name="jmeno" required autocomplete="name"></label>
+          <label>Telefon *<input name="telefon" type="tel" required autocomplete="tel"></label>
+        </div>
+        <label>Adresa *<input name="adresa" required autocomplete="street-address"></label>
+        <label>E-mail *<input name="email" type="email" required autocomplete="email"></label>
+        <label class="check"><input type="checkbox" name="gdpr" required> Souhlasím se zpracováním osobních údajů pro vyřízení opravy *</label>
+      </fieldset>
+      <button class="btn btn-signal" type="submit">Odeslat objednávku opravy</button>
+      <p id="msg" role="status" style="margin:0;color:var(--signal-ink);font-weight:600"></p>
+    </form>
+    <aside class="plate" aria-label="Kde najdu údaje">
+      <h3>Kde najdu model a číslo?</h3>
+      <p>Údaje jsou na výrobním štítku – u pračky obvykle uvnitř dvířek nebo na zadní stěně, u myčky na boku dvířek, u sporáku za dvířky trouby.</p>
+      <svg viewBox="0 0 300 180" role="img" aria-label="Ukázka výrobního štítku">
+        <rect x="2" y="2" width="296" height="176" rx="10" fill="#F3F6F9" stroke="#8FA4B8" stroke-width="2"/>
+        <text x="16" y="30" font-family="Archivo,sans-serif" font-weight="800" font-size="16" fill="#13202E">BRAND</text>
+        <text x="200" y="30" font-family="Archivo,sans-serif" font-size="11" fill="#556677">230 V ~ 50 Hz</text>
+        <rect class="mark" data-for="model" x="12" y="44" width="180" height="30" rx="5" fill="#DCE6EF"/>
+        <text x="20" y="64" font-family="monospace" font-size="13" fill="#13202E">Mod: XWA 71252</text>
+        <rect class="mark" data-for="prod" x="12" y="82" width="230" height="30" rx="5" fill="#DCE6EF"/>
+        <text x="20" y="102" font-family="monospace" font-size="13" fill="#13202E">Prod.No: 914 550 123</text>
+        <rect class="mark" data-for="ser" x="12" y="120" width="200" height="30" rx="5" fill="#DCE6EF"/>
+        <text x="20" y="140" font-family="monospace" font-size="13" fill="#13202E">SE2.No: 12345678</text>
+      </svg>
+      <p style="margin-top:10px">Při vyplňování se odpovídající políčko na štítku zvýrazní.</p>
+    </aside>
+  </div>
+</div></section>
 </main>
-<footer><div class="wrap"><strong>Pech Michal – Strojmat servis</strong><span>Gen. Svobody 219/17, 460 14 Liberec 14 · IČO 44579101</span><span class="small">Náhled návrhu webu, připravilo studio MySlave. Obsah převzat z strojmatservis.cz.</span></div></footer>
-<div class="callbar"><a class="btn btn-primary" href="tel:+420485104541">Zavolat</a><a class="btn btn-ghost" style="background:var(--bg)" href="#kontakt">Objednat opravu</a></div>
+
+<footer id="kontakt"><div class="wrap foot">
+  <div><strong style="color:#fff">STROJMAT SERVIS</strong><br>Pech Michal – Strojmat servis<br>Gen. Svobody 219/17, 460 14 Liberec 14<br><a href="https://mapy.cz/zakladni?q=Gener%C3%A1la%20Svobody%20219%2F17%20Liberec">Ukázat na mapě</a></div>
+  <div>Dispečink oprav: <a href="tel:+420485104541">485 104 541</a>, <a href="tel:+420776170843">776 170 843</a><br>Po–Pá 8–14 h<br><a href="mailto:info@strojmatservis.cz">info@strojmatservis.cz</a></div>
+  <div>IČ: 44579101<br>DIČ: CZ7104232564</div>
+</div></footer>
+
 <script>
-function imgErr(el){var fb=el.getAttribute('data-fb');if(fb){el.removeAttribute('data-fb');el.src=fb;return}var f=el.closest('figure,.hero-media,.hero-bg');if(f){if(f.classList.contains('hero-bg')){f.remove()}else{f.style.display='none'}}else{el.style.display='none'}}
-(function(){var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'}):null;document.querySelectorAll('.reveal').forEach(function(el){io?io.observe(el):el.classList.add('in')});
-var f=document.getElementById('poptavka');if(f){f.addEventListener('submit',function(ev){ev.preventDefault();var d=new FormData(f);var body='Jméno: '+(d.get('jmeno')||'')+'\nTelefon: '+(d.get('telefon')||'')+'\nE-mail: '+(d.get('email')||'')+'\n\n'+(d.get('zprava')||'');location.href='mailto:'+f.dataset.to+'?subject='+encodeURIComponent('Poptávka z webu')+'&body='+encodeURIComponent(body)})}})();
+// Rating plate helper: highlight the matching field on the plate while typing.
+document.querySelectorAll('[data-hint]').forEach(function(el){
+  var mark=document.querySelector('.mark[data-for="'+el.dataset.hint+'"]');
+  el.addEventListener('focus',function(){mark&&mark.setAttribute('fill','#FFD84D')});
+  el.addEventListener('blur',function(){mark&&mark.setAttribute('fill','#DCE6EF')});
+});
+// In the preview the order opens an e-mail with all details; the real site sends it straight to the dispatch.
+document.getElementById('f').addEventListener('submit',function(e){
+  e.preventDefault();var f=e.target,msg=document.getElementById('msg');
+  var missing=[].filter.call(f.querySelectorAll('[required]'),function(x){return x.type==='checkbox'?!x.checked:!x.value.trim()});
+  if(missing.length){msg.textContent='Vyplňte prosím povinná pole označená hvězdičkou.';missing[0].focus();return}
+  var d=new FormData(f),lines=['Značka: '+d.get('znacka'),'Model: '+d.get('model'),'Prod. No: '+d.get('prodno'),'SE2.No: '+d.get('se2'),'Datum zakoupení: '+d.get('datum'),'Závada: '+d.get('zavada'),'','Jméno: '+d.get('jmeno'),'Adresa: '+d.get('adresa'),'Telefon: '+d.get('telefon'),'E-mail: '+d.get('email')];
+  location.href='mailto:info@strojmatservis.cz?subject='+encodeURIComponent('Objednávka opravy – '+d.get('znacka')+' '+d.get('model'))+'&body='+encodeURIComponent(lines.join('\n'));
+  msg.textContent='Otevřeli jsme e-mail s vyplněnou objednávkou. Stačí ho odeslat.';
+});
 </script>
 </body>
 </html>
