@@ -23,9 +23,9 @@
       "Trámy až 12 m",
       "Pořez klád do průměru 70 cm"
     ],
-    "foto": "https://www.pilaprachatice.cz/images/200000002-675cd6857f-public/Pila1.JPG?s3=1",
+    "foto": "https://329b8be902.cbaul-cdnwnd.com/8c32c0e2fc45956c651f2b0237b5a6d7/200000002-675cd6857f-public/Pila1.JPG",
     "foto_alt": "Pila Prachatice",
-    "foto2": "https://www.pilaprachatice.cz/images/200000007-5039d5133b-public/Prkna1.JPG?s3=1",
+    "foto2": "https://329b8be902.cbaul-cdnwnd.com/8c32c0e2fc45956c651f2b0237b5a6d7/200000007-5039d5133b-public/Prkna1.JPG",
     "badge_nadpis": "Prachatice",
     "badge_text": "Mezi Prachaticemi a Husineckou přehradou"
   },
@@ -35,22 +35,22 @@
     {
       "nazev": "Prodej řeziva",
       "text": "Hranoly, fošny, latě a prkna v několika jakostech. Trámy vyrobíme až do délky 12 metrů.",
-      "foto": "https://www.pilaprachatice.cz/images/200000007-5039d5133b-public/Prkna1.JPG?s3=1"
+      "foto": "https://329b8be902.cbaul-cdnwnd.com/8c32c0e2fc45956c651f2b0237b5a6d7/200000007-5039d5133b-public/Prkna1.JPG"
     },
     {
       "nazev": "Pořez vaší kulatiny",
       "text": "Přivezte vlastní dřevo a my ho nařežeme podle vašich potřeb. Řežeme klády do průměru 70 cm.",
-      "foto": "https://www.pilaprachatice.cz/images/200000001-e1af9e2a92-public/Kulatina.JPG?s3=1"
+      "foto": "https://329b8be902.cbaul-cdnwnd.com/8c32c0e2fc45956c651f2b0237b5a6d7/200000001-e1af9e2a92-public/Kulatina.JPG"
     },
     {
       "nazev": "Krovy, pergoly, garáže a přístřešky",
       "text": "Montáž dřevostaveb – krovy, pergoly, garáže a přístřešky ze dřeva z naší pily.",
-      "foto": "https://www.pilaprachatice.cz/images/200000108-bd41abe3bb-public/1.jpg?s3=1"
+      "foto": "https://329b8be902.cbaul-cdnwnd.com/8c32c0e2fc45956c651f2b0237b5a6d7/200000108-bd41abe3bb-public/1.jpg"
     },
     {
       "nazev": "Zahradní nábytek",
       "text": "Lavice, stoly, zahradní sestavy i dřevěná pískoviště.",
-      "foto": "https://www.pilaprachatice.cz/images/200000050-1c1311d0da-public/Zahradn%C3%AD+komplet1.JPG?s3=1"
+      "foto": "https://329b8be902.cbaul-cdnwnd.com/8c32c0e2fc45956c651f2b0237b5a6d7/200000050-1c1311d0da-public/Zahradn%C3%AD%20komplet1.JPG"
     },
     {
       "nazev": "Palivové dřevo",
@@ -60,15 +60,15 @@
   "galerie_nadpis": "Z naší pily",
   "galerie_text": "Pila, řezivo, dřevostavby a zahradní nábytek, který jsme vyrobili.",
   "galerie": [
-    {"foto": "https://www.pilaprachatice.cz/images/200000002-675cd6857f-public/Pila1.JPG?s3=1", "popis": "Pila"},
-    {"foto": "https://www.pilaprachatice.cz/images/200000001-e1af9e2a92-public/Kulatina.JPG?s3=1", "popis": "Kulatina"},
-    {"foto": "https://www.pilaprachatice.cz/images/200000007-5039d5133b-public/Prkna1.JPG?s3=1", "popis": "Prkna"},
-    {"foto": "https://www.pilaprachatice.cz/images/200000108-bd41abe3bb-public/1.jpg?s3=1", "popis": "Pergoly a dřevostavby"},
-    {"foto": "https://www.pilaprachatice.cz/images/200000050-1c1311d0da-public/Zahradn%C3%AD+komplet1.JPG?s3=1", "popis": "Zahradní komplet"},
-    {"foto": "https://www.pilaprachatice.cz/images/200000003-671e868182-public/Pila2.JPG?s3=1", "popis": "Pila"}
+    {"foto": "https://329b8be902.cbaul-cdnwnd.com/8c32c0e2fc45956c651f2b0237b5a6d7/200000002-675cd6857f-public/Pila1.JPG", "popis": "Pila"},
+    {"foto": "https://329b8be902.cbaul-cdnwnd.com/8c32c0e2fc45956c651f2b0237b5a6d7/200000001-e1af9e2a92-public/Kulatina.JPG", "popis": "Kulatina"},
+    {"foto": "https://329b8be902.cbaul-cdnwnd.com/8c32c0e2fc45956c651f2b0237b5a6d7/200000007-5039d5133b-public/Prkna1.JPG", "popis": "Prkna"},
+    {"foto": "https://329b8be902.cbaul-cdnwnd.com/8c32c0e2fc45956c651f2b0237b5a6d7/200000108-bd41abe3bb-public/1.jpg", "popis": "Pergoly a dřevostavby"},
+    {"foto": "https://329b8be902.cbaul-cdnwnd.com/8c32c0e2fc45956c651f2b0237b5a6d7/200000050-1c1311d0da-public/Zahradn%C3%AD%20komplet1.JPG", "popis": "Zahradní komplet"},
+    {"foto": "https://329b8be902.cbaul-cdnwnd.com/8c32c0e2fc45956c651f2b0237b5a6d7/200000003-671e868182-public/Pila2.JPG", "popis": "Pila"}
   ],
   "onas": {
-    "foto": "https://www.pilaprachatice.cz/images/200000003-671e868182-public/Pila2.JPG?s3=1",
+    "foto": "https://329b8be902.cbaul-cdnwnd.com/8c32c0e2fc45956c651f2b0237b5a6d7/200000003-671e868182-public/Pila2.JPG",
     "nadpis": "Pila mezi Prachaticemi a Husineckou přehradou",
     "odstavce": [
       "Pila Prachatice vznikla v roce 2002. Zabýváme se pilařskou výrobou, tedy zpracováním kulatiny na řezivo, výrobou zahradního nábytku a montáží dřevostaveb.",
