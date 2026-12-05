@@ -100,10 +100,6 @@
       "popis": "Renovace"
     },
     {
-      "foto": "https://urotta-tp.cz/images/lposuv2.JPG",
-      "popis": "Posuvná brána"
-    },
-    {
       "foto": "https://urotta-tp.cz/images/konst2.JPG",
       "popis": "Ocelová konstrukce"
     },
@@ -138,10 +134,22 @@
     {
       "nadpis": "Provozovny a otevírací doba",
       "radky": [
-        ["Hlavní provozovna, Masarykova 331/111, Teplice", "Po–Pá 9:00–17:00"],
-        ["Pobočka u OBI Teplice, Masarykova ul.", "Po–Ne 8:00–20:00"],
-        ["U OBI Ústí nad Labem, Tyršova 885, Trmice", "Po–So 8:00–19:00"],
-        ["Dílna, Dubská 1635, Teplice", "Po–Ne 8:00–17:00"]
+        [
+          "Hlavní provozovna, Masarykova 331/111, Teplice",
+          "Po–Pá 9:00–17:00"
+        ],
+        [
+          "Pobočka u OBI Teplice, Masarykova ul.",
+          "Po–Ne 8:00–20:00"
+        ],
+        [
+          "U OBI Ústí nad Labem, Tyršova 885, Trmice",
+          "Po–So 8:00–19:00"
+        ],
+        [
+          "Dílna, Dubská 1635, Teplice",
+          "Po–Ne 8:00–17:00"
+        ]
       ]
     },
     {
