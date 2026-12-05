@@ -133,8 +133,14 @@
     {
       "nadpis": "Adresy",
       "radky": [
-        ["Provozovna", "Zadní Zborovice 5, 386 01 Strakonice"],
-        ["Soukromá adresa", "P. Bezruče 639, 386 01 Strakonice"]
+        [
+          "Provozovna",
+          "Zadní Zborovice 5, 386 01 Strakonice"
+        ],
+        [
+          "Soukromá adresa",
+          "P. Bezruče 639, 386 01 Strakonice"
+        ]
       ]
     }
   ],
@@ -160,7 +166,6 @@
   "stary_bez_https": false,
   "domena": "truhlarstvi-stropnicky.cz",
   "problemy": [
-    "Na mobilu se zobrazuje zmenšeně (chybí mobilní verze)",
     "V patičce © 2011, poslední novinka je z roku 2016",
     "Google nemá popis webu, fotky jsou bez popisků",
     "Formulář chce po zákazníkovi opisovat kód"
