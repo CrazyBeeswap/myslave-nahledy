@@ -1,0 +1,7 @@
+starý web desktop: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "https://kamenictvi.net/", waiting until "load"
+
+starý web mobil: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "https://kamenictvi.net/", waiting until "load"
