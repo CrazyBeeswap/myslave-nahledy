@@ -1,0 +1,60 @@
+name: Vyrobit před a po
+
+# Agent nahraje <slug>/data.json → tady se z něj vyrobí:
+#   <slug>/index.html (posuvník před/po), <slug>/web/ (celý nový web),
+#   <slug>/porovnani.jpg (obrázek do e-mailu/dopisu) a <slug>/img/.
+on:
+  push:
+    branches: [main]
+    paths: ['*/data.json']
+  workflow_dispatch:
+    inputs:
+      slugs:
+        description: 'Složky k (znovu)vyrobení oddělené mezerou, např. truhlarstvi-sot-tremosna'
+        required: true
+
+permissions:
+  contents: write
+
+concurrency: render
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Které firmy
+        id: s
+        run: |
+          if [ -n "${{ github.event.inputs.slugs }}" ]; then
+            echo "list=${{ github.event.inputs.slugs }}" >> "$GITHUB_OUTPUT"
+          else
+            list=$(jq -r '[.commits[] | (.added + .modified)[]] | map(select(test("^[^/]+/data\\.json$"))) | map(split("/")[0]) | unique | join(" ")' "$GITHUB_EVENT_PATH")
+            echo "list=$list" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/setup-python@v5
+        if: steps.s.outputs.list != ''
+        with:
+          python-version: '3.12'
+      - name: Nástroje
+        if: steps.s.outputs.list != ''
+        run: |
+          pip install -q jinja2 pillow playwright
+          python -m playwright install --with-deps chromium
+          sudo apt-get install -y -q fonts-noto-color-emoji >/dev/null
+      - name: Vyrobit
+        if: steps.s.outputs.list != ''
+        run: |
+          set +e; fail=0
+          for s in ${{ steps.s.outputs.list }}; do
+            python sablona/render.py "$s" || { echo "::error::$s se nepovedlo"; echo "CHYBA: render selhal" > "$s/render.log"; fail=1; }
+          done
+          exit 0
+      - name: Uložit
+        if: steps.s.outputs.list != ''
+        run: |
+          git config user.name "myslave-agent"
+          git config user.email "petr@myslave.cz"
+          git add -A
+          git diff --cached --quiet || (git commit -m "Před a po: ${{ steps.s.outputs.list }}" && git pull --rebase && git push)

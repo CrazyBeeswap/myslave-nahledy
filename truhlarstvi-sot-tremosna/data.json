@@ -1,0 +1,143 @@
+{
+  "theme": "remeslo",
+  "barva": "#D2601A",
+  "firma": "Truhlářství Šot",
+  "znacka": "Š",
+  "podtitul": "Nábytek na míru · Třemošná",
+  "claim": "zakázková výroba a montáž nábytku",
+  "popis": "Kuchyně, vestavěné skříně a nábytek na míru od truhláře Martina Šota ze Žichlic u Třemošné. 3D návrh, výroba i montáž.",
+  "telefon": "728 882 357",
+  "telefon_href": "+420728882357",
+  "email": "lew28@seznam.cz",
+  "adresa": "Žichlice 104, 330 11 Třemošná",
+  "provozovatel": "Martin Šot",
+  "ico": "",
+  "rok": "2026",
+  "hero": {
+    "eyebrow": "Truhlářství Martin Šot",
+    "nadpis": "Nábytek, který sedí <em>na milimetr</em>",
+    "text": "Navrhneme, vyrobíme a namontujeme kuchyň, vestavěnou skříň nebo celý pokoj přesně podle vašeho prostoru. Ještě před výrobou uvidíte vše ve 3D.",
+    "cta": "Poptat nábytek na míru",
+    "chips": [
+      "3D návrh předem",
+      "Výroba na míru",
+      "Montáž u vás doma"
+    ],
+    "foto": "http://www.nabytek-sot.cz/galerie/Kuchyne/201.jpg",
+    "foto_alt": "Kuchyň na míru od Truhlářství Šot",
+    "foto2": "http://www.nabytek-sot.cz/galerie/TV%20steny/99.jpg",
+    "badge_nadpis": "Žichlice u Třemošné",
+    "badge_text": "Plzeň-sever a okolí"
+  },
+  "sluzby_nadpis": "Od kuchyně po pergolu",
+  "sluzby_text": "Každý kus děláme na zakázku. Zaměříme, poradíme s materiálem a připravíme 3D návrh, abyste věděli, co dostanete.",
+  "sluzby": [
+    {
+      "nazev": "Kuchyně na míru",
+      "text": "Výroba a montáž kuchyní do každého prostoru, včetně atypických rohů a podkroví.",
+      "foto": "http://www.nabytek-sot.cz/galerie/Kuchyne/101.jpg"
+    },
+    {
+      "nazev": "Vestavěné a šatní skříně",
+      "text": "Skříně s posuvnými dveřmi a zrcadly, které využijí každý centimetr.",
+      "foto": "http://www.nabytek-sot.cz/galerie/Vestavne%20a%20satni%20skrine/88.jpg"
+    },
+    {
+      "nazev": "Postele, komody, stolky",
+      "text": "Ložnice, dětské pokoje i pracovna – postele, komody, PC stolky a TV stěny.",
+      "foto": "http://www.nabytek-sot.cz/galerie/Postele/postele.jpg"
+    },
+    {
+      "nazev": "TV stěny a obývací pokoje",
+      "text": "Sestavy s policemi na knihy, úložné skříňky a čisté linie.",
+      "foto": "http://www.nabytek-sot.cz/galerie/TV%20steny/99.jpg"
+    },
+    {
+      "nazev": "Komody a úložné prostory",
+      "text": "Plnovýsuvné šuplíky, kvalitní kování a dekor podle vašeho výběru.",
+      "foto": "http://www.nabytek-sot.cz/galerie/Komody/P1070319.JPG"
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Ploty, pergoly a obklady",
+      "Odborné poradenství",
+      "3D návrhy interiéru",
+      "Další truhlářské výrobky"
+    ]
+  },
+  "galerie_nadpis": "Ukázky naší práce",
+  "galerie_text": "Kuchyně, skříně a nábytek, které jsme vyrobili pro zákazníky.",
+  "galerie": [
+    {
+      "foto": "http://www.nabytek-sot.cz/galerie/Kuchyne/101.jpg",
+      "popis": "Kuchyň do U"
+    },
+    {
+      "foto": "http://www.nabytek-sot.cz/galerie/Kuchyne/201.jpg",
+      "popis": "Bílá kuchyň s podsvícením"
+    },
+    {
+      "foto": "http://www.nabytek-sot.cz/galerie/TV%20steny/99.jpg",
+      "popis": "TV stěna s knihovnou"
+    },
+    {
+      "foto": "http://www.nabytek-sot.cz/galerie/Vestavne%20a%20satni%20skrine/88.jpg",
+      "popis": "Šatní skříň"
+    },
+    {
+      "foto": "http://www.nabytek-sot.cz/galerie/Postele/postele.jpg",
+      "popis": "Manželská postel"
+    }
+  ],
+  "onas": {
+    "foto": "http://www.nabytek-sot.cz/galerie/Vestavne%20a%20satni%20skrine/88.jpg",
+    "nadpis": "Poctivé řemeslo od truhláře, kterého znáte jménem",
+    "odstavce": [
+      "Jsem Martin Šot, truhlář ze Žichlic u Třemošné. Vyrábím nábytek na zakázku – kuchyně, skříně, postele i celé interiéry.",
+      "Nemáte co do činění s call centrem ani s prodejcem. Mluvíte přímo s člověkem, který vám nábytek navrhne, vyrobí a namontuje."
+    ],
+    "fakta": [
+      {
+        "hodnota": "3D",
+        "popis": "návrh před výrobou"
+      },
+      {
+        "hodnota": "Na míru",
+        "popis": "každý kus"
+      },
+      {
+        "hodnota": "1 člověk",
+        "popis": "od návrhu po montáž"
+      }
+    ]
+  },
+  "kontakt_nadpis": "Pošlete poptávku, ozvu se vám",
+  "kontakt_text": "Stačí pár vět a klidně fotka z mobilu. Poradím s řešením a domluvíme se na zaměření.",
+  "form_moznosti": [
+    "Kuchyň na míru",
+    "Vestavěná nebo šatní skříň",
+    "Postel, komoda, stolek",
+    "Pergola, plot, obklad",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. kuchyň do tvaru L, cca 3 × 2 m, dekor dub…",
+  "domena": "nabytek-sot.cz",
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz",
+  "problemy": [
+    "Na mobilu se nedá číst (bez mobilní verze)",
+    "Nezabezpečeno – prohlížeč varuje návštěvníky",
+    "Ve webu je vložený cizí text s reklamou na kasino",
+    "Žádný poptávkový formulář, web z roku 2012"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Zabezpečené HTTPS, bez varování",
+    "Poptávkový formulář i s fotkou prostoru",
+    "Vaše fotky zakázek a služby na první pohled"
+  ],
+  "stary_web": "http://www.nabytek-sot.cz/",
+  "stary_bez_https": true
+}
