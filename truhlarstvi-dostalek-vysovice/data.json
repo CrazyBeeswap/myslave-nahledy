@@ -1,0 +1,196 @@
+{
+  "theme": "remeslo",
+  "barva": "#8A4B1E",
+  "firma": "Truhlářství Dostálek",
+  "znacka": "D",
+  "podtitul": "Schody, nábytek a dveře na míru · Výšovice u Prostějova",
+  "claim": "dřevěná schodiště, kuchyně, skříně a dveře na zakázku",
+  "popis": "Rodinné truhlářství Dostálek z Výšovic u Prostějova. Dřevěná schodiště a zábradlí, kuchyňské linky, vestavěné skříně a interiérové dveře z masivu na zakázku včetně montáže.",
+  "telefon": "731 114 501",
+  "telefon_href": "+420731114501",
+  "dalsi_telefony": [
+    {
+      "kdo": "Druhý mobil",
+      "cislo": "731 114 067",
+      "href": "+420731114067"
+    }
+  ],
+  "email": "info@dostalek-schody.cz",
+  "adresa": "Výšovice 18, 798 09, okr. Prostějov",
+  "adresa_popis": "Dílna poblíž kostela a obecního úřadu",
+  "provozovatel": "Josef Dostálek",
+  "ico": "",
+  "rok": "2026",
+  "cta_horni": "Poptat zakázku",
+  "cta_mobil": "Poptat",
+  "hero": {
+    "eyebrow": "Rodinné truhlářství Dostálek",
+    "nadpis": "Dřevěné schodiště jako <em>dominanta</em> domu",
+    "text": "Vyrábíme na zakázku dřevěná schodiště a zábradlí, kuchyňské linky, vestavěné skříně i interiérové dveře. Vše zaměříme, nakreslíme, vyrobíme v dílně ve Výšovicích a u vás kompletně smontujeme.",
+    "cta": "Poptat schodiště nebo nábytek",
+    "chips": [
+      "Více jak 20 let tradice",
+      "Rodinný podnik",
+      "Doprava a montáž"
+    ],
+    "foto": "https://www.dostalek-schody.cz/image.php?nid=14096&oid=4620270&width=640",
+    "foto_alt": "Samonosné dřevěné schodiště od Truhlářství Dostálek",
+    "foto2": "https://www.dostalek-schody.cz/image.php?nid=14096&oid=4618421&width=640",
+    "badge_nadpis": "Výšovice u Prostějova",
+    "badge_text": "Zakázky po Moravě a Vysočině"
+  },
+  "sluzby_nadpis": "Od schodiště po kuchyň",
+  "sluzby_text": "Nespokojte se sériovou výrobou. Každý kus vyrábíme na zakázku z masivu, lamina nebo jejich kombinace, s povrchovou úpravou podle vašeho přání.",
+  "sluzby": [
+    {
+      "nazev": "Dřevěná schodiště a zábradlí",
+      "text": "Samonosná i obkladová schodiště všech typů a tvarů, z dubu, buku, jasanu, borovice a dalších dřevin. I v kombinaci se sklem nebo kovářskými prvky, s mořením či patinou.",
+      "foto": "https://www.dostalek-schody.cz/image.php?nid=14096&oid=4620317&width=640"
+    },
+    {
+      "nazev": "Kuchyňské linky na míru",
+      "text": "Moderní i rustikální kuchyně z lamina, masivu nebo kombinace, také do srubů, roubenek a chalup. LED osvětlení je součástí, umíme i renovaci výměnou dvířek.",
+      "foto": "https://www.dostalek-schody.cz/image.php?nid=14096&oid=4618417&width=640"
+    },
+    {
+      "nazev": "Vestavěné skříně a šatny",
+      "text": "Skříně s posuvnými dveřmi i v rustikálním stylu. Poradíme s vnitřním uspořádáním, připravíme výkres i 3D vizualizaci a vzorky materiálů si zdarma vezmete domů.",
+      "foto": "https://www.dostalek-schody.cz/image.php?nid=14096&oid=4620340&width=640"
+    },
+    {
+      "nazev": "Interiérové dveře z masivu",
+      "text": "Dveře i zárubně celé ze dřeva – smrk, borovice, buk, dub, olše, javor, jasan. Dřevo necháváme několik let přirozeně vyschnout a dosušujeme ho ve vlastní sušárně.",
+      "foto": "https://www.dostalek-schody.cz/image.php?nid=14096&oid=4618354&width=640"
+    },
+    {
+      "nazev": "Obklady a renovace schodišť",
+      "text": "Obložíme betonové i ocelové schodiště dřevem a renovujeme stará schodiště a zábradlí."
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Sklápěcí postele, stoly a stolky",
+      "Obklady trámů, krbů a krbové římsy",
+      "Vybavení restaurací a kanceláří",
+      "Renovace nábytku",
+      "Masivní nábytek do srubů a chalup",
+      "Posuvné a skládací dveře"
+    ]
+  },
+  "postup_nadpis": "Jak spolu postupujeme",
+  "postup_text": "U každé zakázky je samozřejmostí totéž – od první domluvy až po montáž u vás doma.",
+  "postup": [
+    {
+      "nazev": "Projednání",
+      "text": "Pečlivě probereme vaše požadavky, materiál i povrchovou úpravu."
+    },
+    {
+      "nazev": "Zaměření",
+      "text": "Přijedeme a vše přesně zaměříme přímo na místě."
+    },
+    {
+      "nazev": "Nabídka a výkresy",
+      "text": "Dostanete cenovou nabídku a výkresovou dokumentaci."
+    },
+    {
+      "nazev": "Výroba a montáž",
+      "text": "Vyrobíme v dílně ve Výšovicích, dovezeme a kompletně smontujeme."
+    }
+  ],
+  "galerie_nadpis": "Ukázky naší práce",
+  "galerie_text": "Schodiště, kuchyně, skříně a dveře, které jsme vyrobili pro zákazníky, a pár záběrů z dílny.",
+  "galerie": [
+    {
+      "foto": "https://www.dostalek-schody.cz/image.php?nid=14096&oid=4620271&width=640",
+      "popis": "Samonosné schodiště"
+    },
+    {
+      "foto": "https://www.dostalek-schody.cz/image.php?nid=14096&oid=4620322&width=640",
+      "popis": "Schodiště a zábradlí"
+    },
+    {
+      "foto": "https://www.dostalek-schody.cz/image.php?nid=14096&oid=4618418&width=640",
+      "popis": "Kuchyňská linka"
+    },
+    {
+      "foto": "https://www.dostalek-schody.cz/image.php?nid=14096&oid=4620341&width=640",
+      "popis": "Skříň na míru"
+    },
+    {
+      "foto": "https://www.dostalek-schody.cz/image.php?nid=14096&oid=4618356&width=640",
+      "popis": "Dveře z masivu"
+    },
+    {
+      "foto": "https://www.dostalek-schody.cz/image.php?nid=14096&oid=4620272&width=640",
+      "popis": "Samonosné schodiště"
+    },
+    {
+      "foto": "https://www.dostalek-schody.cz/image.php?nid=14096&oid=4618611&width=640",
+      "popis": "Z naší dílny"
+    },
+    {
+      "foto": "https://www.dostalek-schody.cz/image.php?nid=14096&oid=4618419&width=640",
+      "popis": "Kuchyně na míru"
+    }
+  ],
+  "onas": {
+    "foto": "https://www.dostalek-schody.cz/image.php?nid=14096&oid=4618609&width=640",
+    "nadpis": "Vašemu domu bude slušet nábytek od Dostálků",
+    "odstavce": [
+      "Naše truhlářství je rodinným podnikem s dlouholetou tradicí. Lásku ke dřevu jsme zdědili po otci a umíme splnit téměř každé přání, které se týká dřevěného vybavení domu nebo kanceláře.",
+      "Dáváte-li přednost originalitě, kvalitě a preciznosti před sériovou výrobou velkých obchodních řetězců, u Dostálků ve Výšovicích jste na správné adrese. Dílnu najdete poblíž kostela a obecního úřadu."
+    ],
+    "fakta": [
+      {
+        "hodnota": "20+",
+        "popis": "let tradice"
+      },
+      {
+        "hodnota": "Rodina",
+        "popis": "řemeslo po otci"
+      },
+      {
+        "hodnota": "Na míru",
+        "popis": "každá zakázka"
+      }
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Zaměření a oblast",
+      "odstavce": [
+        "Zaměření kuchyní a vestavěných skříní je bezplatné. Působíme na Moravě a Vysočině.",
+        "Ke kuchyním dodáváme LED osvětlení, na některé typy kování je doživotní záruka."
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Pošlete poptávku, ozveme se",
+  "kontakt_text": "Napište, co potřebujete – schodiště, kuchyň, skříň nebo dveře. Domluvíme se na zaměření a připravíme cenovou nabídku.",
+  "form_moznosti": [
+    "Schodiště a zábradlí",
+    "Kuchyňská linka",
+    "Vestavěná skříň nebo šatna",
+    "Interiérové dveře",
+    "Jiný nábytek",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. dubové schodiště do patra, rovné, se zábradlím…",
+  "stary_web": "https://www.dostalek-schody.cz/",
+  "stary_bez_https": false,
+  "domena": "dostalek-schody.cz",
+  "problemy": [
+    "Na mobilu se stránka jen zmenší (bez mobilní verze)",
+    "E-mail v patičce vede na jinou adresu, než ukazuje",
+    "Fotky v galeriích nemají žádné popisky",
+    "Reference jsou jen řada fotek bez slova"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Poptávkový formulář přímo na váš e-mail",
+    "Schodiště, kuchyně a dveře na první pohled",
+    "Postup od zaměření po montáž jasně popsaný"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

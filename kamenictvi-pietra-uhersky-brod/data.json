@@ -1,0 +1,153 @@
+{
+  "theme": "stavby",
+  "barva": "#4A4F57",
+  "firma": "Kamenictví Pietra",
+  "znacka": "P",
+  "podtitul": "Pomníky a kamenické práce · Uherský Brod",
+  "claim": "návrh, výroba a montáž pomníků a hrobů",
+  "popis": "Kamenictví Pietra z Uherského Brodu – návrh, výroba a montáž žulových, mramorových a pískovcových pomníků, renovace hrobů, písmo a portréty. Zaměření a kalkulace zdarma.",
+  "telefon": "777 545 351",
+  "telefon_href": "+420777545351",
+  "email": "kamenictvipietra@seznam.cz",
+  "adresa": "Vinohradská 370, 687 34 Uherský Brod",
+  "provozovatel": "Robert Josefík",
+  "ico": "69668167",
+  "rok": "2026",
+  "cta_horni": "Kalkulace zdarma",
+  "cta_mobil": "Poptat",
+  "hero": {
+    "eyebrow": "Kamenictví Pietra · Uherský Brod",
+    "nadpis": "Pomníky a hroby <em>přesně na míru</em>",
+    "text": "Navrhneme, vyrobíme a osadíme žulový, mramorový nebo pískovcový pomník – jednohrob, dvojhrob i urnové místo. Staré pomníky opravíme a obnovíme písmo.",
+    "cta": "Poptat pomník",
+    "chips": [
+      "Přes 20 let zkušeností",
+      "Zaměření a kalkulace zdarma",
+      "Široký výběr žuly"
+    ],
+    "foto": "https://www.kamenictvipietra.cz/images/01.jpg",
+    "foto_alt": "Pomník od Kamenictví Pietra",
+    "foto2": "https://www.kamenictvipietra.cz/images/02.jpg",
+    "badge_nadpis": "Uherský Brod",
+    "badge_text": "Zlínský a Jihomoravský kraj i dál"
+  },
+  "sluzby_nadpis": "Co pro vás uděláme",
+  "sluzby_text": "Od návrhu přes výrobu po montáž na hřbitově. Poradíme s tvarem i odstínem kamene a vše předem zaměříme a spočítáme.",
+  "sluzby": [
+    {
+      "nazev": "Nové pomníky na míru",
+      "text": "Kompletní návrh, výroba a montáž žulových pomníků klasických i nestandardních tvarů – jednohroby, dvojhroby i urnová místa."
+    },
+    {
+      "nazev": "Opravy a rekonstrukce",
+      "text": "Oprava, modernizace a rekonstrukce starých pomníků a výroba krycích desek jakéhokoli tvaru a odstínu."
+    },
+    {
+      "nazev": "Písmo a portréty",
+      "text": "Sekání písma a rytí portrétů. Obnova nápisů zlacením 24karátovým plátkovým zlatem, stříbřením, barvením a stínováním."
+    },
+    {
+      "nazev": "Broušení na místě",
+      "text": "Broušení teraca bezprašnou technologií přímo na hřbitově, včetně ošetření proti mechu a lišejníku."
+    },
+    {
+      "nazev": "Kámen do domu i zahrady",
+      "text": "Obklady krbů, parapety, grilovací desky, obklady kuchyní, domů a soklů – do interiéru i exteriéru."
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Betonářské práce, základy a dlažba",
+      "Hřbitovní doplňky – lampy, vázy, urny",
+      "Plastové schránky na urny",
+      "Fotokeramika"
+    ]
+  },
+  "galerie_nadpis": "Ukázky naší práce",
+  "galerie_text": "Pomníky a kamenické práce, které jsme vyrobili a osadili pro naše zákazníky.",
+  "galerie": [
+    {
+      "foto": "https://www.kamenictvipietra.cz/images/03.jpg",
+      "popis": "Kamenická práce"
+    },
+    {
+      "foto": "https://www.kamenictvipietra.cz/images/05.jpg",
+      "popis": "Kamenická práce"
+    },
+    {
+      "foto": "https://www.kamenictvipietra.cz/images/08.jpg",
+      "popis": "Kamenická práce"
+    },
+    {
+      "foto": "https://www.kamenictvipietra.cz/images/12.jpg",
+      "popis": "Kamenická práce"
+    },
+    {
+      "foto": "https://www.kamenictvipietra.cz/images/17.jpg",
+      "popis": "Kamenická práce"
+    },
+    {
+      "foto": "https://www.kamenictvipietra.cz/images/23.jpg",
+      "popis": "Kamenická práce"
+    }
+  ],
+  "onas": {
+    "foto": "https://www.kamenictvipietra.cz/images/04.jpg",
+    "nadpis": "Kamenictví s více než 20 lety zkušeností",
+    "odstavce": [
+      "Specializujeme se na návrh, výrobu a montáž žulových, mramorových a pískovcových jednohrobů, dvojhrobů a pietních míst. Vyrábíme i žulovou deskovinu pro pomníky, podstavce, rámy, krycí desky a sokly.",
+      "Pomníky děláme přesně na míru, s širokým výběrem odstínů žuly, a staráme se i o pozáruční servis. Za naší prací si stojíme."
+    ],
+    "fakta": [
+      {
+        "hodnota": "20+",
+        "popis": "let zkušeností"
+      },
+      {
+        "hodnota": "24 kt",
+        "popis": "plátkové zlato na písmo"
+      },
+      {
+        "hodnota": "Zdarma",
+        "popis": "návrh, zaměření a kalkulace"
+      }
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Kde působíme",
+      "odstavce": [
+        "Hlavně Zlínský a Jihomoravský kraj, dále Moravskoslezský, Olomoucký a Pardubický kraj a Vysočina. Zavolat nám můžete kdykoli."
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Napište nám, spočítáme to zdarma",
+  "kontakt_text": "Popište, o jaký hrob nebo práci jde. Rádi poradíme, přijedeme zaměřit a připravíme cenovou kalkulaci zdarma.",
+  "form_moznosti": [
+    "Nový pomník",
+    "Oprava nebo renovace hrobu",
+    "Písmo, zlacení, portrét",
+    "Krycí deska",
+    "Kámen do domu (parapety, krb, kuchyň)",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. dvojhrob, hřbitov Uherský Brod, chceme novou krycí desku a obnovit písmo…",
+  "stary_web": "https://www.kamenictvipietra.cz/",
+  "stary_bez_https": false,
+  "domena": "kamenictvipietra.cz",
+  "problemy": [
+    "V patičce stále © 2016",
+    "42 fotek bez popisků, nejdou zvětšit",
+    "Sekce „Akce a novinky“ bez jediné novinky",
+    "Fotky nejsou rozdělené podle druhu práce"
+  ],
+  "prinosy": [
+    "Galerie s popisky a zvětšením fotek",
+    "Aktuální údaje bez starých dat",
+    "Poptávkový formulář na kalkulaci",
+    "Pohodlné čtení na mobilu i počítači"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

@@ -1,0 +1,129 @@
+{
+  "theme": "remeslo",
+  "barva": "#6B4423",
+  "firma": "Pila Prachatice",
+  "znacka": "P",
+  "podtitul": "Řezivo, pořez a dřevostavby · Prachatice",
+  "claim": "pilařská výroba, prodej řeziva a pořez kulatiny",
+  "popis": "Pila Prachatice mezi Prachaticemi a Husineckou přehradou. Hranoly, fošny, latě a prkna, pořez vaší kulatiny, krovy, pergoly a zahradní nábytek.",
+  "telefon": "605 706 514",
+  "telefon_href": "+420605706514",
+  "email": "svacha64@gmail.com",
+  "adresa": "Nad Kovárnou 1300, 383 01 Prachatice",
+  "provozovatel": "Jiří Švácha",
+  "ico": "",
+  "rok": "2026",
+  "hero": {
+    "eyebrow": "Pila Prachatice · od roku 2002",
+    "nadpis": "Řezivo z pily <em>u Husinecké přehrady</em>",
+    "text": "Z kulatiny řežeme hranoly, fošny, latě i prkna a nařežeme i vaše vlastní dřevo. Stavíme krovy, pergoly, garáže a přístřešky a vyrábíme zahradní nábytek.",
+    "cta": "Poptat řezivo",
+    "chips": [
+      "Od roku 2002",
+      "Trámy až 12 m",
+      "Pořez klád do průměru 70 cm"
+    ],
+    "foto": "https://www.pilaprachatice.cz/images/200000002-675cd6857f-public/Pila1.JPG?s3=1",
+    "foto_alt": "Pila Prachatice",
+    "foto2": "https://www.pilaprachatice.cz/images/200000007-5039d5133b-public/Prkna1.JPG?s3=1",
+    "badge_nadpis": "Prachatice",
+    "badge_text": "Mezi Prachaticemi a Husineckou přehradou"
+  },
+  "sluzby_nadpis": "Od kulatiny po hotovou pergolu",
+  "sluzby_text": "Kulatinu zpracujeme na řezivo, které si u nás koupíte, nebo vám nařežeme vaše vlastní dřevo. Ze dřeva také stavíme a vyrábíme.",
+  "sluzby": [
+    {
+      "nazev": "Prodej řeziva",
+      "text": "Hranoly, fošny, latě a prkna v několika jakostech. Trámy vyrobíme až do délky 12 metrů.",
+      "foto": "https://www.pilaprachatice.cz/images/200000007-5039d5133b-public/Prkna1.JPG?s3=1"
+    },
+    {
+      "nazev": "Pořez vaší kulatiny",
+      "text": "Přivezte vlastní dřevo a my ho nařežeme podle vašich potřeb. Řežeme klády do průměru 70 cm.",
+      "foto": "https://www.pilaprachatice.cz/images/200000001-e1af9e2a92-public/Kulatina.JPG?s3=1"
+    },
+    {
+      "nazev": "Krovy, pergoly, garáže a přístřešky",
+      "text": "Montáž dřevostaveb – krovy, pergoly, garáže a přístřešky ze dřeva z naší pily.",
+      "foto": "https://www.pilaprachatice.cz/images/200000108-bd41abe3bb-public/1.jpg?s3=1"
+    },
+    {
+      "nazev": "Zahradní nábytek",
+      "text": "Lavice, stoly, zahradní sestavy i dřevěná pískoviště.",
+      "foto": "https://www.pilaprachatice.cz/images/200000050-1c1311d0da-public/Zahradn%C3%AD+komplet1.JPG?s3=1"
+    },
+    {
+      "nazev": "Palivové dřevo",
+      "text": "Odřezky z pily na topení, cca 0,7 m³."
+    }
+  ],
+  "galerie_nadpis": "Z naší pily",
+  "galerie_text": "Pila, řezivo, dřevostavby a zahradní nábytek, který jsme vyrobili.",
+  "galerie": [
+    {"foto": "https://www.pilaprachatice.cz/images/200000002-675cd6857f-public/Pila1.JPG?s3=1", "popis": "Pila"},
+    {"foto": "https://www.pilaprachatice.cz/images/200000001-e1af9e2a92-public/Kulatina.JPG?s3=1", "popis": "Kulatina"},
+    {"foto": "https://www.pilaprachatice.cz/images/200000007-5039d5133b-public/Prkna1.JPG?s3=1", "popis": "Prkna"},
+    {"foto": "https://www.pilaprachatice.cz/images/200000108-bd41abe3bb-public/1.jpg?s3=1", "popis": "Pergoly a dřevostavby"},
+    {"foto": "https://www.pilaprachatice.cz/images/200000050-1c1311d0da-public/Zahradn%C3%AD+komplet1.JPG?s3=1", "popis": "Zahradní komplet"},
+    {"foto": "https://www.pilaprachatice.cz/images/200000003-671e868182-public/Pila2.JPG?s3=1", "popis": "Pila"}
+  ],
+  "onas": {
+    "foto": "https://www.pilaprachatice.cz/images/200000003-671e868182-public/Pila2.JPG?s3=1",
+    "nadpis": "Pila mezi Prachaticemi a Husineckou přehradou",
+    "odstavce": [
+      "Pila Prachatice vznikla v roce 2002. Zabýváme se pilařskou výrobou, tedy zpracováním kulatiny na řezivo, výrobou zahradního nábytku a montáží dřevostaveb.",
+      "Kromě pilařské výroby stavíme krovy, garáže a pergoly a děláme klasické pokrývačské a tesařské práce. S pokrývačskými pracemi se můžete obrátit i na našeho partnera, firmu Raušer."
+    ],
+    "fakta": [
+      {"hodnota": "2002", "popis": "založení pily"},
+      {"hodnota": "12 m", "popis": "maximální délka trámů"},
+      {"hodnota": "70 cm", "popis": "průměr klád k pořezu"}
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Ceník řeziva",
+      "odstavce": [
+        "Ceny bez DPH, od 5. 1. 2013 nejsme plátci DPH. Ceník aktualizovaný k 1. 7. 2022."
+      ],
+      "radky": [
+        ["Hranol 10 × 10 cm, 1 m", "85 Kč"],
+        ["Lať 6 × 4 cm, 1 m", "20 Kč"],
+        ["Prkno 12 × 2,5 cm, 1 m", "16 Kč"],
+        ["Hranoly I. / II. / III. jakost", "8 500 / 7 000 / 6 000 Kč/m³"],
+        ["Fošny I. / II. jakost", "8 000 / 7 000 Kč/m³"],
+        ["Latě 6 × 4 cm I. / II. jakost", "8 200 / 5 000 Kč/m³"],
+        ["Prkna I. / II. / III. jakost", "5 500 / 4 900 / 1 500 Kč/m³"],
+        ["Pořez vlastní kulatiny", "1 600 Kč/m³"],
+        ["Palivové dřevo – odřezky cca 0,7 m³", "150 Kč/m³"]
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Napište nám, co potřebujete nařezat",
+  "kontakt_text": "Pošlete rozměry a množství řeziva nebo popište stavbu, kterou plánujete. Ozveme se vám.",
+  "form_moznosti": [
+    "Řezivo (hranoly, fošny, latě, prkna)",
+    "Pořez vlastní kulatiny",
+    "Krov, pergola, garáž, přístřešek",
+    "Zahradní nábytek",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. hranoly 10 × 10 cm, délka 4 m, 20 kusů…",
+  "stary_web": "https://www.pilaprachatice.cz/home/",
+  "stary_bez_https": false,
+  "domena": "pilaprachatice.cz",
+  "problemy": [
+    "Na mobilu se nedá pohodlně číst (bez mobilní verze)",
+    "Na úvodu visí oznámení o omezení provozu z 5/2025",
+    "E-mail v kontaktu po kliknutí míří na jinou adresu",
+    "V patičce reklama „Vytvořte si vlastní web zdarma!“"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Přehledný ceník řeziva na první pohled",
+    "Poptávkový formulář, který dojde na správný e-mail",
+    "Vaše fotky pily, řeziva a dřevostaveb velké"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

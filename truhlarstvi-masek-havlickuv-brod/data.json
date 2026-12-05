@@ -1,0 +1,175 @@
+{
+  "theme": "remeslo",
+  "barva": "#7A4A1E",
+  "firma": "Truhlářství Mašek",
+  "znacka": "M",
+  "podtitul": "Výrobky ze dřeva · Havlíčkův Brod",
+  "claim": "ruční výrobky ze dřeva z dílny na Vysočině",
+  "popis": "Dřevěné mísy, vařečky, kuchyňské pomůcky, kravaty, motýlky a dekorace z dílny Luboše Maška v Havlíčkově Brodě. Ze švestky, třešně, ořechu, dubu a dalších dřevin.",
+  "telefon": "776 081 739",
+  "telefon_href": "+420776081739",
+  "email": "info@truhlarstvimasek.cz",
+  "adresa": "Strojírenská 700, 580 01 Havlíčkův Brod",
+  "adresa_popis": "Provozovna",
+  "provozovatel": "Luboš Mašek",
+  "ico": "65227042",
+  "rok": "2026",
+  "cta_horni": "Napsat dílně",
+  "cta_mobil": "Napsat",
+  "hero": {
+    "eyebrow": "Truhlářství Luboš Mašek",
+    "nadpis": "Výrobky ze dřeva, které <em>slouží</em> každý den",
+    "text": "Řemeslná dílna z Vysočiny vyrábí praktické i dekorativní věci ze dřeva – mísy, talíře, vařečky, kuchyňské pomůcky, kravaty, motýlky i dřevěné plastiky. Pracujeme se švestkou, třešní, jabloní, ořechem, dubem a mnoha dalšími dřevinami.",
+    "cta": "Zeptat se na výrobek",
+    "chips": [
+      "Mísy, vařečky a kuchyňské pomůcky",
+      "Kravaty a motýlky ze dřeva",
+      "Desítky druhů dřeva"
+    ],
+    "foto": "https://www.truhlarstvimasek.cz/media/images/slider/dreveny-talir-briza-40x35x8-cm.jpg",
+    "foto_alt": "Dřevěný talíř z břízy od Truhlářství Mašek",
+    "foto2": "https://www.truhlarstvimasek.cz/media/images/slider/drevene-varecky-20-120-cm.jpg",
+    "badge_nadpis": "Havlíčkův Brod",
+    "badge_text": "Řemeslná dílna z Vysočiny"
+  },
+  "sluzby_nadpis": "Co v dílně vyrábíme",
+  "sluzby_text": "Sortiment se stále rozšiřuje. Od nádobí a pomůcek do kuchyně po originální módní doplňky a dekorace.",
+  "sluzby": [
+    {
+      "nazev": "Dřevěné mísy a hrnky",
+      "text": "Nesoustružené mísy, talíře a hrnky z ořechu, třešně, jabloně, olše či dubu. Poslouží jako nádobí i jako ozdoba interiéru.",
+      "foto": "https://www.truhlarstvimasek.cz/assets/components/gallery/connector.php?action=web/phpthumb&ctx=web&w=800&h=600&zc=0&far=&q=90&src=%2Fassets%2Fcomponents%2Fgallery%2Ffiles%2F1%2F167.jpg"
+    },
+    {
+      "nazev": "Naběračky, lžíce, lžičky",
+      "text": "Vařečky, lžíce, naběračky a lopatky v mnoha velikostech – vařečky od 20 až do 120 cm.",
+      "foto": "https://www.truhlarstvimasek.cz/media/images/slider/drevene-naberacky-lzice-lzicky.jpg"
+    },
+    {
+      "nazev": "Užitkové věci do kuchyně",
+      "text": "Prkénka, hmoždíř, kvedlačky, louskáček, medonosky, váleček na nudle a další pomocníci – některé vznikly podle nápadů zákazníků.",
+      "foto": "https://www.truhlarstvimasek.cz/assets/components/gallery/connector.php?action=web/phpthumb&ctx=web&w=800&h=600&zc=0&far=&q=90&src=%2Fassets%2Fcomponents%2Fgallery%2Ffiles%2F6%2F172.jpg"
+    },
+    {
+      "nazev": "Dřevěné kravaty a motýlky",
+      "text": "Originální móda ze dřeva – kravaty a motýlci jako netradiční doplněk.",
+      "foto": "https://www.truhlarstvimasek.cz/media/images/slider/drevena-kravata-aro-mesic.jpg"
+    },
+    {
+      "nazev": "Dřevěné plastiky",
+      "text": "Andělé, srdce, kočky, ryby i abstraktní tvary. Dekorační dřevěné kameny a koule různých průměrů.",
+      "foto": "https://www.truhlarstvimasek.cz/media/images/slider/dreveni-andilci.jpg"
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Dřevěné knoflíky a hřebeny",
+      "Krabičky na decoupage",
+      "Dřevěné hodiny a fotografie",
+      "Bedýnky a drobné výrobky",
+      "Hračky: píšťalky, káči, joja, kostky"
+    ]
+  },
+  "galerie_nadpis": "Z naší dílny",
+  "galerie_text": "Ukázky výrobků z různých dřevin – mísy, talíře, kuchyňské pomůcky i módní doplňky.",
+  "galerie": [
+    {
+      "foto": "https://www.truhlarstvimasek.cz/assets/components/gallery/connector.php?action=web/phpthumb&ctx=web&w=800&h=600&zc=0&far=&q=90&src=%2Fassets%2Fcomponents%2Fgallery%2Ffiles%2F1%2F276.jpg",
+      "popis": "Mísa z třešně 42 × 35 × 15 cm"
+    },
+    {
+      "foto": "https://www.truhlarstvimasek.cz/assets/components/gallery/connector.php?action=web/phpthumb&ctx=web&w=800&h=600&zc=0&far=&q=90&src=%2Fassets%2Fcomponents%2Fgallery%2Ffiles%2F1%2F169.jpg",
+      "popis": "Mísa z tesaného dubu"
+    },
+    {
+      "foto": "https://www.truhlarstvimasek.cz/assets/components/gallery/connector.php?action=web/phpthumb&ctx=web&w=800&h=600&zc=0&far=&q=90&src=%2Fassets%2Fcomponents%2Fgallery%2Ffiles%2F1%2F278.jpg",
+      "popis": "Mísa z hrušně 60 cm"
+    },
+    {
+      "foto": "https://www.truhlarstvimasek.cz/assets/components/gallery/connector.php?action=web/phpthumb&ctx=web&w=800&h=600&zc=0&far=&q=90&src=%2Fassets%2Fcomponents%2Fgallery%2Ffiles%2F1%2F279.jpg",
+      "popis": "Okřín z opáleného smrku"
+    },
+    {
+      "foto": "https://www.truhlarstvimasek.cz/assets/components/gallery/connector.php?action=web/phpthumb&ctx=web&w=800&h=600&zc=0&far=&q=90&src=%2Fassets%2Fcomponents%2Fgallery%2Ffiles%2F3%2F115.jpg",
+      "popis": "Dřevěná kravata"
+    },
+    {
+      "foto": "https://www.truhlarstvimasek.cz/assets/components/gallery/connector.php?action=web/phpthumb&ctx=web&w=800&h=600&zc=0&far=&q=90&src=%2Fassets%2Fcomponents%2Fgallery%2Ffiles%2F6%2F175.jpg",
+      "popis": "Louskáček na ořechy"
+    },
+    {
+      "foto": "https://www.truhlarstvimasek.cz/media/images/slider/kuksa.jpg",
+      "popis": "Dřevěná kuksa"
+    },
+    {
+      "foto": "https://www.truhlarstvimasek.cz/media/images/slider/drevena-srdicka-12-cm.jpg",
+      "popis": "Dřevěná srdíčka 12 cm"
+    }
+  ],
+  "onas": {
+    "foto": "https://www.truhlarstvimasek.cz/media/images/slider/drevene-lzice.jpg",
+    "nadpis": "Řemeslná dílna z Vysočiny",
+    "odstavce": [
+      "Jsem Luboš Mašek a v dílně v Havlíčkově Brodě vyrábím praktické i dekorativní výrobky ze dřeva – od mís a vařeček po kravaty, hodiny nebo hračky pro nejmenší.",
+      "Používám švestku, třešeň, jabloň, ořech, hrušeň, olši, buk, dub, smrk, modřín i méně obvyklá dřeva jako rakytník, jilm, kaštan nebo bílý eben. Povrch ošetřuji vosky, oleji, mýdlem nebo řepkovým olejem."
+    ],
+    "fakta": [
+      {
+        "hodnota": "2010",
+        "popis": "v živnostenském rejstříku"
+      },
+      {
+        "hodnota": "25",
+        "popis": "druhů dřeva"
+      },
+      {
+        "hodnota": "Vysočina",
+        "popis": "ruční výroba v dílně"
+      }
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Používané materiály",
+      "odstavce": [
+        "Dřevo: smrk, borovice, modřín, buk, dub, jilm, hrušeň, jabloň, třešeň, švestka, ořech, vrba, škumpa ocetná, zlatý déšť, rakytník, kaštan, olše, topol, lípa, akát, javor, jasan, habr, bříza a bílý eben.",
+        "Povrchová úprava: Osmo vosky, PNZ oleje a vosky, mýdlo, řepkový olej, akrylátové barvy, vodou ředitelné laky a Flüger oleje."
+      ]
+    },
+    {
+      "nadpis": "Kde nás najdete",
+      "radky": [
+        ["Provozovna", "Strojírenská 700, 580 01 Havlíčkův Brod"],
+        ["Sídlo", "Na Výšině 3273, 580 01 Havlíčkův Brod"]
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Napište nám, co hledáte",
+  "kontakt_text": "Zajímá vás konkrétní mísa, vařečka nebo dárek ze dřeva? Napište, o jaký výrobek máte zájem, a domluvíme se.",
+  "form_moznosti": [
+    "Mísa, talíř nebo hrnek",
+    "Vařečky, lžíce, kuchyňské pomůcky",
+    "Kravata nebo motýlek",
+    "Plastika, hodiny, dekorace",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. mísa z ořechu kolem 30 cm jako dárek…",
+  "stary_web": "https://www.truhlarstvimasek.cz/",
+  "stary_bez_https": false,
+  "domena": "truhlarstvimasek.cz",
+  "problemy": [
+    "Na mobilu se nedá pohodlně číst (bez mobilní verze)",
+    "V patičce © 2014, web působí neudržovaně",
+    "Chybí formulář i popis, jak si výrobek objednat",
+    "Novinky jsou bez data – není jasné, co platí"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Výrobky ve velkých fotkách na první pohled",
+    "Poptávkový formulář přímo na webu",
+    "Aktuální, udržovaný vzhled dílny"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

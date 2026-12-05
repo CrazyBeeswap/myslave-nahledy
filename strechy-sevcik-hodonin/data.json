@@ -1,0 +1,159 @@
+{
+  "theme": "stavby",
+  "barva": "#9A3324",
+  "firma": "Střecha Ševčík",
+  "znacka": "Š",
+  "podtitul": "Pokrývačství · klempířství · tesařství · Hodonín",
+  "claim": "pokrývačské, klempířské a tesařské práce, střechy na klíč",
+  "popis": "Pokrývačství, klempířství, tesařství a izolace střech z Hodonína. Na trhu od roku 1995, bezplatné poradenství a předběžný rozpočet, střechy na klíč.",
+  "telefon": "608 724 433",
+  "telefon_href": "+420608724433",
+  "dalsi_telefony": [
+    {
+      "kdo": "Další telefon",
+      "cislo": "776 699 343",
+      "href": "+420776699343"
+    }
+  ],
+  "email": "strechasevcik@seznam.cz",
+  "adresa": "Velkomoravská 87, 695 01 Hodonín",
+  "adresa_popis": "Provozovna – bývalý areál Masokombinátu",
+  "provozovatel": "Střecha Petr Ševčík, s.r.o.",
+  "ico": "07006071",
+  "rok": "2026",
+  "cta_horni": "Nezávazná poptávka",
+  "cta_mobil": "Poptat",
+  "hero": {
+    "eyebrow": "Střecha Ševčík · od roku 1995",
+    "nadpis": "Střecha <em>na klíč</em> od pokrývačů z Hodonína",
+    "text": "Pokrývačské, klempířské a tesařské práce i izolace střech. Poradíme s materiálem, připravíme předběžný rozpočet zdarma a postaráme se o dodávku i montáž.",
+    "cta": "Poptat střechu",
+    "chips": [
+      "V oboru od roku 1995",
+      "Rozpočet zdarma",
+      "Střechy na klíč"
+    ],
+    "foto": "https://www.strechasevcik.cz/wp-content/uploads/DSC_0072.jpg",
+    "foto_alt": "Krov z vazníků a krytina KM Beta – realizace Mikulčice",
+    "foto2": "https://www.strechasevcik.cz/wp-content/uploads/DSC_0010.jpg",
+    "badge_nadpis": "Hodonín",
+    "badge_text": "Hodonínsko, Kyjovsko a okolí"
+  },
+  "sluzby_nadpis": "Všechno pro vaši střechu",
+  "sluzby_text": "Šikmé i rovné střechy, novostavby i rekonstrukce. Od krovu přes krytinu po okapy a izolaci.",
+  "sluzby": [
+    {
+      "nazev": "Pokrývačství",
+      "text": "Střechy všech typů a sklonů: betonové a pálené tašky (Bramac, KM Beta, Tondach, Meindl), vláknocement, asfaltové šindele, plechové krytiny i ploché střechy z PVC fólie a asfaltových pásů.",
+      "foto": "https://www.strechasevcik.cz/wp-content/uploads/DSC_0010.jpg"
+    },
+    {
+      "nazev": "Klempířství",
+      "text": "Žlaby a svody, oplechování komínů, lemování a prostupy, výškové práce. Měď, hliník, titanzinek, pozink i Lindab."
+    },
+    {
+      "nazev": "Tesařství a vazníky",
+      "text": "Montáž krovů a příhradových vazníků, opravy a výměny poškozených prvků, laťování s fóliemi, bednění, podhledy z palubek, pergoly a altány.",
+      "foto": "https://www.strechasevcik.cz/wp-content/uploads/DSC_0029.jpg"
+    },
+    {
+      "nazev": "Izolace rovných střech",
+      "text": "Odolné materiály s dlouhou životností a přesná montáž podle doporučení výrobců a platných norem.",
+      "foto": "https://www.strechasevcik.cz/wp-content/uploads/20131023_155700.jpg"
+    },
+    {
+      "nazev": "Foukaná izolace",
+      "text": "Zateplení střech a stropů bez bourání: izolace se vhání do dutin, vyplní každou mezeru a nevzniká odpad."
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Bezplatné poradenství",
+      "Předběžný rozpočet zdarma",
+      "Dodávka materiálu",
+      "Kompletní střecha na klíč"
+    ]
+  },
+  "galerie_nadpis": "Naše reference",
+  "galerie_text": "Střechy, krovy a izolace, které jsme dělali na Hodonínsku i jinde na Moravě.",
+  "galerie": [
+    {
+      "foto": "https://www.strechasevcik.cz/wp-content/uploads/DSC_0072.jpg",
+      "popis": "Mikulčice – vazník a krytina KM Beta"
+    },
+    {
+      "foto": "https://www.strechasevcik.cz/wp-content/uploads/DSC_0121.jpg",
+      "popis": "Kyjov – betonová bobrovka"
+    },
+    {
+      "foto": "https://www.strechasevcik.cz/wp-content/uploads/20140325_151830.jpg",
+      "popis": "Hodonín – bytový dům"
+    },
+    {
+      "foto": "https://www.strechasevcik.cz/wp-content/uploads/20140312_145515.jpg",
+      "popis": "Betonová krytina KM Beta"
+    },
+    {
+      "foto": "https://www.strechasevcik.cz/wp-content/uploads/20131026_120625.jpg",
+      "popis": "Prostějov – 3000 m², EPS 20 cm"
+    },
+    {
+      "foto": "https://www.strechasevcik.cz/wp-content/uploads/20130911_124147.jpg",
+      "popis": "Sokolovna Čejč"
+    },
+    {
+      "foto": "https://www.strechasevcik.cz/wp-content/uploads/WP_000806.jpg",
+      "popis": "KD Dubňany"
+    }
+  ],
+  "onas": {
+    "foto": "https://www.strechasevcik.cz/wp-content/uploads/DSC_0079.jpg",
+    "nadpis": "Pokrývači z Hodonína s praxí od roku 1995",
+    "odstavce": [
+      "V oboru působíme od roku 1995. Firma vznikla z dlouholetých zkušeností majitele s pokrývačskými pracemi.",
+      "Děláme pokrývačské, klempířské, tesařské a izolační práce z kvalitních materiálů z českého trhu. Zdarma poradíme a připravíme předběžný rozpočet s doporučením nejvhodnějšího materiálu – a střechu vám dodáme kompletně na klíč."
+    ],
+    "fakta": [
+      {
+        "hodnota": "1995",
+        "popis": "v oboru od roku"
+      },
+      {
+        "hodnota": "Zdarma",
+        "popis": "poradenství a předběžný rozpočet"
+      },
+      {
+        "hodnota": "Na klíč",
+        "popis": "od krovu po okapy"
+      }
+    ]
+  },
+  "kontakt_nadpis": "Pošlete poptávku, ozveme se vám",
+  "kontakt_text": "Napište, o jakou střechu jde, a připravíme vám předběžný rozpočet zdarma.",
+  "form_moznosti": [
+    "Nová střecha nebo rekonstrukce",
+    "Klempířské práce",
+    "Krov, vazníky, tesařské práce",
+    "Izolace rovné střechy",
+    "Foukaná izolace",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. rekonstrukce střechy rodinného domu, cca 150 m², stávající eternit…",
+  "stary_web": "https://www.strechasevcik.cz/",
+  "stary_bez_https": false,
+  "domena": "strechasevcik.cz",
+  "problemy": [
+    "Na mobilu se jen zmenšuje (chybí mobilní verze)",
+    "V patičce stále © 2014",
+    "Fotky referencí bez popisků, jen čísla souborů"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Reference s popisky na první pohled",
+    "Poptávka rozpočtu jedním formulářem",
+    "Aktuální, bezpečný a rychlý web"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

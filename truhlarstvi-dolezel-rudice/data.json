@@ -1,0 +1,190 @@
+{
+  "theme": "remeslo",
+  "barva": "#8A4B1F",
+  "firma": "Truhlářství Doležel",
+  "znacka": "D",
+  "podtitul": "Dřevěná schodiště na míru · Rudice",
+  "claim": "dřevěná schodiště, zábradlí a nábytek na zakázku",
+  "popis": "Samonosná, sedlová i točitá schodiště z masivu, obložení a renovace schodů, zábradlí, kuchyně a postele na míru od truhláře Miroslava Doležela z Rudice na Blanensku.",
+  "telefon": "607 549 029",
+  "telefon_href": "+420607549029",
+  "email": "info@drevene-schodiste.cz",
+  "adresa": "Rudice 270, 679 06 Jedovnice",
+  "adresa_popis": "Okres Blansko",
+  "provozovatel": "Miroslav Doležel",
+  "ico": "87867737",
+  "rok": "2026",
+  "cta_horni": "Nezávazná poptávka",
+  "cta_mobil": "Poptat",
+  "hero": {
+    "eyebrow": "Truhlářství Miroslav Doležel",
+    "nadpis": "Dřevěná schodiště <em>na míru</em> z masivu",
+    "text": "Navrhneme, vyrobíme a namontujeme schodiště z buku nebo dubu přesně podle vašeho prostoru. Ještě před výrobou uvidíte detailní grafický model schodiště.",
+    "cta": "Poptat schodiště",
+    "chips": [
+      "Buk i dub",
+      "Grafický model předem",
+      "Dodáváme po celé ČR"
+    ],
+    "foto": "https://www.drevene-schodiste.cz/schody-a-schodiste-z-masivu/schody-a-schodiste-z-masivu.jpg",
+    "foto_alt": "Samonosné schodiště z masivu od Truhlářství Doležel",
+    "foto2": "https://www.drevene-schodiste.cz/images/zabradli.jpg",
+    "badge_nadpis": "Rudice u Jedovnic",
+    "badge_text": "Blanensko, Brno a okolí"
+  },
+  "sluzby_nadpis": "Schody, zábradlí i nábytek ze dřeva",
+  "sluzby_text": "Každý kus děláme na zakázku. Zaměříme, navrhneme a vyrobíme schodiště nebo nábytek podle vašich rozměrů a přání.",
+  "sluzby": [
+    {
+      "nazev": "Samonosná schodiště",
+      "text": "Schodiště z buku nebo dubu, v průběžné spárovce nebo cinku. Povrch přírodní, mořený nebo barevně tónovaný.",
+      "foto": "https://www.drevene-schodiste.cz/schody-a-schodiste-z-masivu/schody-a-schodiste-z-masivu1.jpg"
+    },
+    {
+      "nazev": "Sedlová a točitá schodiště",
+      "text": "Sedlové schody i točitá schodiště, která přizpůsobíme téměř jakémukoli rozměru.",
+      "foto": "https://www.drevene-schodiste.cz/truhlarstvi-rudice/sedlove-schody1.jpg"
+    },
+    {
+      "nazev": "Obložení betonových schodů",
+      "text": "Obklad betonových schodů masivem o síle 20–40 mm s lakem, olejem nebo voskem. Pro novostavby i rekonstrukce starých schodů.",
+      "foto": "https://www.drevene-schodiste.cz/images/oblozeni.jpg"
+    },
+    {
+      "nazev": "Renovace schodišť",
+      "text": "Staré schody a schodiště opravíme tak, aby zase vypadaly jako nové.",
+      "foto": "https://www.drevene-schodiste.cz/images/renovace-new.jpg"
+    },
+    {
+      "nazev": "Zábradlí",
+      "text": "Přímá, lomená, vřetenová i točená zábradlí z masivu, i v kombinaci s nerezem a sklem. Vyrobíme i atypický tvar.",
+      "foto": "https://www.drevene-schodiste.cz/images/zabradli2.jpg"
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Kuchyně a kuchyňské linky na zakázku",
+      "Dřevěné postele z masivu, i dětské",
+      "Stoly, lavice, skříně a police",
+      "Vestavěné skříně"
+    ]
+  },
+  "postup_nadpis": "Jak schodiště vzniká",
+  "postup_text": "Od zaměření až po montáž u vás doma.",
+  "postup": [
+    {
+      "nazev": "Zaměření",
+      "text": "Přijedeme a prostor osobně zaměříme."
+    },
+    {
+      "nazev": "Návrh",
+      "text": "Připravíme detailní grafický model schodiště."
+    },
+    {
+      "nazev": "Úpravy podle vás",
+      "text": "Návrh doladíme podle vašich přání – dřevo, spoje, povrch."
+    },
+    {
+      "nazev": "Výroba a montáž",
+      "text": "Schodiště vyrobíme v dílně a namontujeme u vás."
+    }
+  ],
+  "galerie_nadpis": "Ukázky naší práce",
+  "galerie_text": "Schodiště, zábradlí a nábytek, které jsme vyrobili pro zákazníky.",
+  "galerie": [
+    {
+      "foto": "https://www.drevene-schodiste.cz/schody-a-schodiste-z-masivu/schody-a-schodiste-z-masivu2.jpg",
+      "popis": "Schodiště z masivu"
+    },
+    {
+      "foto": "https://www.drevene-schodiste.cz/images/tocite-schodiste.jpg",
+      "popis": "Točité schodiště"
+    },
+    {
+      "foto": "https://www.drevene-schodiste.cz/images/zakazka.jpg",
+      "popis": "Schody na zakázku"
+    },
+    {
+      "foto": "https://www.drevene-schodiste.cz/images/oblozeni2.jpg",
+      "popis": "Obložení betonových schodů"
+    },
+    {
+      "foto": "https://www.drevene-schodiste.cz/images/zabradli3.jpg",
+      "popis": "Zábradlí ke schodišti"
+    },
+    {
+      "foto": "https://www.drevene-schodiste.cz/images/kuchyne.jpg",
+      "popis": "Kuchyň na zakázku"
+    },
+    {
+      "foto": "https://www.drevene-schodiste.cz/truhlarstvi-rudice/postel.jpg",
+      "popis": "Postel z masivu"
+    }
+  ],
+  "onas": {
+    "foto": "https://www.drevene-schodiste.cz/images/zakazka2.jpg",
+    "nadpis": "Truhlář z Rudice, se kterým mluvíte napřímo",
+    "odstavce": [
+      "Jsem Miroslav Doležel a v Rudici na Blanensku vyrábím dřevěná schodiště, zábradlí a nábytek na zakázku.",
+      "Schodiště navrhuji přesně podle vašich rozměrů a ručím za kvalitu výroby i montáže. Působím v celém okrese Blansko a schodiště dodávám po celé České republice."
+    ],
+    "fakta": [
+      {
+        "hodnota": "Buk a dub",
+        "popis": "masivní dřevo"
+      },
+      {
+        "hodnota": "Na míru",
+        "popis": "každé schodiště"
+      },
+      {
+        "hodnota": "Celá ČR",
+        "popis": "dodání schodišť"
+      }
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Kde působíme",
+      "odstavce": [
+        "Celý okres Blansko a okolí – Brno, Boskovice, Letovice, Tišnov, Vyškov, Olomouc a jižní Morava. Schodiště a zábradlí dodáváme po celé České republice."
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Pošlete poptávku, ozvu se vám",
+  "kontakt_text": "Napište, co potřebujete, a přibližné rozměry. Domluvíme se na zaměření a připravím návrh.",
+  "form_moznosti": [
+    "Schodiště z masivu",
+    "Obložení nebo renovace schodů",
+    "Zábradlí",
+    "Kuchyň na zakázku",
+    "Postel nebo jiný nábytek",
+    "Něco jiného"
+  ],
+  "form_pole": [
+    {
+      "label": "Obec",
+      "placeholder": "Např. Blansko",
+      "full": false
+    }
+  ],
+  "form_placeholder": "Např. samonosné schodiště z dubu do patra, výška cca 2,7 m…",
+  "stary_web": "https://www.drevene-schodiste.cz/",
+  "stary_bez_https": false,
+  "domena": "drevene-schodiste.cz",
+  "problemy": [
+    "Na mobilu se jen zmenšuje (chybí mobilní verze)",
+    "Úvodní stránka nemá jedinou fotku vaší práce",
+    "V prosinci web pořád láká na „letní slevy“",
+    "Podstránky mají v patičce © 2011–2019"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Fotky schodišť hned na úvodní stránce",
+    "Poptávkový formulář na jedno kliknutí",
+    "Aktuální texty bez starých akcí"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

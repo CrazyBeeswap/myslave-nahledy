@@ -1,0 +1,128 @@
+{
+  "theme": "stavby",
+  "barva": "#4A5563",
+  "firma": "Kamenictví Horký",
+  "znacka": "H",
+  "podtitul": "Kamenictví a kamenosochařství · Poděbrady",
+  "claim": "hroby, pomníky a nápisy na hroby v Poděbradech a okolí",
+  "popis": "Kamenictví Zdeněk Horký z Poděbrad: výstavba hrobů, výroba pomníků, nápisy a renovace. Nymburk, Kolín, Kutná Hora i Praha.",
+  "telefon": "777 620 278",
+  "telefon_href": "+420777620278",
+  "email": "horky.kamenictvi@seznam.cz",
+  "adresa": "Na Dláždění 100, 290 01 Poděbrady",
+  "provozovatel": "Zdeněk Horký",
+  "ico": "71596429",
+  "rok": "2026",
+  "hero": {
+    "eyebrow": "Kamenictví a kamenosochařství Zdeněk Horký",
+    "nadpis": "Hroby a pomníky, které <em>vydrží generace</em>",
+    "text": "Postavíme hrob na klíč, vyrobíme pomník, doplníme nápis nebo obnovíme starý hrob. Pracujeme v Poděbradech, na Nymbursku, Kolínsku, Kutnohorsku i v Praze.",
+    "cta": "Domluvit konzultaci",
+    "chips": [
+      "Kamenictví od roku 2002",
+      "Rodinná tradice přes 60 let",
+      "Konzultace a nabídka zdarma"
+    ],
+    "foto": "https://www.horky-kamenictvi.cz/images/200000010-c9c33cabc6-public/P1170341.JPG?s3=1",
+    "foto_alt": "Jednohrob se zákrytem ze tří desek od Kamenictví Horký",
+    "foto2": "https://www.horky-kamenictvi.cz/images/200000002-d9755da6f4-public/P1170288.JPG?s3=1",
+    "badge_nadpis": "Poděbrady",
+    "badge_text": "Nymburk, Kolín, Kutná Hora, Praha"
+  },
+  "sluzby_nadpis": "Od nového hrobu po nápis",
+  "sluzby_text": "Postaráme se o celou zakázku: od nabídky přes výběr materiálu až po výrobu a osazení. Žulu si můžete vybrat přímo u nás v dílně.",
+  "sluzby": [
+    {
+      "nazev": "Výstavba hrobů",
+      "text": "Jednohroby, urnové hroby i hrobky na klíč, včetně zákrytů. Dodáváme i českou žulu.",
+      "foto": "https://www.horky-kamenictvi.cz/images/200000017-40f5f41ef8-public/P1170365.JPG?s3=1"
+    },
+    {
+      "nazev": "Výroba pomníků",
+      "text": "Pomníky podle vašeho přání a místa na hřbitově. Žulu si vyberete osobně v dílně.",
+      "foto": "https://www.horky-kamenictvi.cz/images/200000002-d9755da6f4-public/P1170288.JPG?s3=1"
+    },
+    {
+      "nazev": "Nápisy a dopisování jmen",
+      "text": "Nová písma, dopsání jména a data i oprava starých nápisů přímo na místě, bez demontáže a odvozu pomníku.",
+      "foto": "https://www.horky-kamenictvi.cz/images/200000001-bb36ebc30b-public/P1030628.JPG?s3=1"
+    },
+    {
+      "nazev": "Renovace a broušení pomníků",
+      "text": "Obnovíme starý pomník a vrátíme kameni vzhled."
+    },
+    {
+      "nazev": "Skleněné desky",
+      "text": "Výroba desek z černého skla s nápisem.",
+      "foto": "https://www.horky-kamenictvi.cz/images/200000004-3468c35631-public/P1170301.JPG?s3=1"
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Kamenosochařská práce",
+      "Výroba umělého kamene",
+      "Doplňky z kamene a nerezu",
+      "Rekonstrukce hrobů"
+    ]
+  },
+  "galerie_nadpis": "Ukázky naší práce",
+  "galerie_text": "Hroby, hrobky, písma a skleněné desky z naší dílny.",
+  "galerie": [
+    {"foto": "https://www.horky-kamenictvi.cz/images/200000010-c9c33cabc6-public/P1170341.JPG?s3=1", "popis": "Jednohrob se zákrytem ze 3 desek"},
+    {"foto": "https://www.horky-kamenictvi.cz/images/200000017-40f5f41ef8-public/P1170365.JPG?s3=1", "popis": "Hrobka"},
+    {"foto": "https://www.horky-kamenictvi.cz/images/200000002-d9755da6f4-public/P1170288.JPG?s3=1", "popis": "Urnový hrob 80 × 110"},
+    {"foto": "https://www.horky-kamenictvi.cz/images/200000007-f2c91f3c37-public/P1170320.JPG?s3=1", "popis": "Plastické písmo"},
+    {"foto": "https://www.horky-kamenictvi.cz/images/200000020-8068e8161e-public/P1170372.JPG?s3=1", "popis": "Skleněné desky"},
+    {"foto": "https://www.horky-kamenictvi.cz/images/200000187-7bc9a7dbd5-public/17102012.jpg?s3=1", "popis": "Opaxitová deska"}
+  ],
+  "onas": {
+    "foto": "https://www.horky-kamenictvi.cz/images/200000012-0d43d0e3e4-public/P1170344.JPG?s3=1",
+    "nadpis": "Rodinné řemeslo s tradicí přes 60 let",
+    "odstavce": [
+      "Kamenictví v Poděbradech vedu od roku 2002 a navazuji tak na více než šedesátiletou tradici naší rodiny.",
+      "Mým cílem je práce, která vydrží generace. Samozřejmostí je bezplatná konzultace a individuální nabídka na místě."
+    ],
+    "fakta": [
+      {"hodnota": "2002", "popis": "vlastní kamenictví"},
+      {"hodnota": "60+ let", "popis": "rodinné tradice"},
+      {"hodnota": "Zdarma", "popis": "konzultace a nabídka"}
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Kde působíme",
+      "odstavce": ["Poděbrady, okresy Nymburk, Kolín, Kutná Hora a Praha. Po domluvě rádi přijedeme i dál."]
+    }
+  ],
+  "kontakt_nadpis": "Napište nám nebo zavolejte",
+  "kontakt_text": "Popište, co potřebujete – nový hrob, pomník, dopsání jména nebo opravu. Domluvíme se na konzultaci a připravíme nabídku.",
+  "form_moznosti": [
+    "Nový hrob nebo pomník",
+    "Nápis, dopsání jména",
+    "Renovace nebo oprava hrobu",
+    "Skleněná deska, doplňky",
+    "Něco jiného"
+  ],
+  "form_pole": [
+    {"label": "Předmět", "placeholder": "Např. dopsání jména – hřbitov Poděbrady", "full": true}
+  ],
+  "form_placeholder": "Např. urnový hrob z české žuly, hřbitov v Nymburce…",
+  "stary_web": "https://www.horky-kamenictvi.cz/",
+  "stary_bez_https": false,
+  "domena": "horky-kamenictvi.cz",
+  "problemy": [
+    "Na mobilu se nedá pohodlně číst",
+    "V patičce je © 2012",
+    "Formulář chce opisovat kontrolní kód",
+    "Odkaz „Tisk“ v patičce nikam nevede"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Hroby a pomníky na první pohled",
+    "Jednoduchý formulář bez opisování kódů",
+    "Celá oblast působnosti přehledně"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

@@ -1,0 +1,128 @@
+{
+  "theme": "kov",
+  "barva": "#2F5D7C",
+  "firma": "Zámečnictví Kohuš",
+  "znacka": "K",
+  "podtitul": "Zámečnictví a kovovýroba · Liberec",
+  "claim": "zámečnictví, kovovýroba a nouzové otevírání zámků v Liberci",
+  "popis": "Zámečnictví Pavel Kohuš v Liberci od roku 1998: brány, ploty, zábradlí, schodiště a ocelové konstrukce na zakázku. Opravy zámků a SOS otevírání zámků nonstop.",
+  "telefon": "602 153 077",
+  "telefon_href": "+420602153077",
+  "dalsi_telefony": [
+    {"kdo": "SOS servis – nouzové otevírání zámků (nonstop)", "cislo": "776 544 664", "href": "+420776544664"}
+  ],
+  "email": "pavel.kohus@seznam.cz",
+  "adresa": "Květinová 701/6, Liberec 1",
+  "adresa_popis": "Sídlo firmy a prodejna",
+  "provozovatel": "Pavel Kohuš",
+  "ico": "15648681",
+  "rok": "2026",
+  "hero": {
+    "eyebrow": "Zámečnictví a kovovýroba Pavel Kohuš",
+    "nadpis": "Brány, zábradlí a schodiště <em>z Liberce</em>",
+    "text": "Vyrábíme a montujeme brány, ploty, zábradlí, schodiště i ocelové konstrukce na zakázku. Když se zabouchnete, otevřeme vám byt, auto i trezor – nonstop.",
+    "cta": "Poptat zámečnickou práci",
+    "chips": [
+      "Od roku 1998",
+      "Výroba i montáž",
+      "SOS otevírání nonstop"
+    ],
+    "foto": "https://www.zamecnictvi-lbc.cz/wp-content/uploads/2012/02/20140815_144104.jpg",
+    "foto_alt": "Zakázka Zámečnictví Kohuš Liberec",
+    "foto2": "https://www.zamecnictvi-lbc.cz/wp-content/gallery/schodiste/dsc01035.jpg",
+    "badge_nadpis": "Téměř v centru Liberce",
+    "badge_text": "Liberec a okolí"
+  },
+  "sluzby_nadpis": "Zámečnictví, kovovýroba i zámky",
+  "sluzby_text": "Od zábradlí na balkon přes posuvnou bránu po výměnu zámku. Kovové výrobky vyrobíme na zakázku a namontujeme.",
+  "sluzby": [
+    {
+      "nazev": "Brány, vrata a ploty",
+      "text": "Kovové ploty, brány a branky, pojezdové brány s pohonem a garážová vrata – výroba i montáž.",
+      "foto": "https://www.zamecnictvi-lbc.cz/wp-content/gallery/galerie/dsc00953.jpg"
+    },
+    {
+      "nazev": "Zábradlí a schodiště",
+      "text": "Balkonová zábradlí a vnitřní i venkovní kovová schodiště na míru.",
+      "foto": "https://www.zamecnictvi-lbc.cz/wp-content/gallery/schodiste/dsc01081.jpg"
+    },
+    {
+      "nazev": "Kovovýroba a svařování",
+      "text": "Ocelové konstrukce, mříže, regály, stříšky s polykarbonátem i reklamní poutače. Svařujeme elektrodou, CO2, TIG i plamenem.",
+      "foto": "https://www.zamecnictvi-lbc.cz/wp-content/uploads/2012/02/DSC009541.jpg"
+    },
+    {
+      "nazev": "Opravy a výměny zámků",
+      "text": "Opravy zámků všeho druhu, přeskládání zámku na jiný klíč a sjednocení více zámků na jeden klíč."
+    },
+    {
+      "nazev": "SOS otevírání zámků nonstop",
+      "text": "Nouzové otevření bytu, auta i trezoru. Výroba klíčů, autoklíče, systémy generálního klíče a renovace trezorů."
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Bezpečnostní vložky TITAN",
+      "Bezpečnostní dveře BEDEX (DOM)",
+      "Žárové zinkování, komaxit, nátěry",
+      "Kovové regály a mříže"
+    ]
+  },
+  "galerie_nadpis": "Ukázky naší práce",
+  "galerie_text": "Schodiště, zábradlí a další zámečnické zakázky z naší dílny.",
+  "galerie": [
+    {"foto": "https://www.zamecnictvi-lbc.cz/wp-content/gallery/schodiste/dsc01035.jpg", "popis": "Kovové schodiště"},
+    {"foto": "https://www.zamecnictvi-lbc.cz/wp-content/gallery/schodiste/dsc01668.jpg", "popis": "Schodiště na zakázku"},
+    {"foto": "https://www.zamecnictvi-lbc.cz/wp-content/gallery/schodiste/dsc01062.jpg", "popis": "Schodiště"},
+    {"foto": "https://www.zamecnictvi-lbc.cz/wp-content/gallery/galerie/dsc00720.jpg", "popis": "Zámečnická zakázka"},
+    {"foto": "https://www.zamecnictvi-lbc.cz/wp-content/gallery/galerie/dsc00733.jpg", "popis": "Kovovýroba"},
+    {"foto": "https://www.zamecnictvi-lbc.cz/wp-content/gallery/galerie/dsc00830.jpg", "popis": "Ukázka z dílny"}
+  ],
+  "onas": {
+    "foto": "https://www.zamecnictvi-lbc.cz/wp-content/gallery/schodiste/dsc01696.jpg",
+    "nadpis": "Zámečnictví téměř v centru Liberce",
+    "odstavce": [
+      "Naše firma působí od roku 1998 téměř v centru Liberce a pracuje v ní 4 až 6 zaměstnanců.",
+      "Zakázkově vyrábíme ocelové konstrukce, vrata, brány, balkonová zábradlí, kované mříže, branky, ploty i pojezdové brány. Na prodejně v Květinové ulici nabízíme zámky, bezpečnostní vložky a klíče."
+    ],
+    "fakta": [
+      {"hodnota": "1998", "popis": "rok založení"},
+      {"hodnota": "4–6", "popis": "zaměstnanců"},
+      {"hodnota": "Nonstop", "popis": "SOS otevírání zámků"}
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Povrchové úpravy",
+      "odstavce": ["Kovové výrobky dodáváme se žárovým zinkováním, komaxitem nebo nátěrem."]
+    }
+  ],
+  "kontakt_nadpis": "Napište nám, co potřebujete vyrobit",
+  "kontakt_text": "Popište zakázku a klidně přiložte rozměry nebo fotku místa. Ozveme se vám s řešením. Když jste se zabouchli, volejte SOS linku 776 544 664.",
+  "form_moznosti": [
+    "Brána, plot, vrata",
+    "Zábradlí nebo schodiště",
+    "Ocelová konstrukce, stříška, mříže",
+    "Oprava nebo výměna zámku",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. balkonové zábradlí, délka cca 4 m, pozinkované…",
+  "stary_web": "https://www.zamecnictvi-lbc.cz/",
+  "stary_bez_https": false,
+  "domena": "zamecnictvi-lbc.cz",
+  "problemy": [
+    "Na mobilu se nedá pohodlně číst",
+    "Galerie odkazuje na dávno zrušený PicLens",
+    "U vložek uvádí patent do 11/2024",
+    "Chybí poptávkový formulář"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Zakázky a služby na první pohled",
+    "Poptávkový formulář i s fotkou místa",
+    "SOS linka nonstop vždy po ruce"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

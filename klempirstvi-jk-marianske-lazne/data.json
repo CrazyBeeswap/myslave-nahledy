@@ -1,0 +1,185 @@
+{
+  "theme": "stavby",
+  "barva": "#8A4B2A",
+  "firma": "J+K klempířství",
+  "znacka": "J",
+  "podtitul": "Střechy a klempířské práce · Mariánské Lázně",
+  "claim": "pokrývačské a klempířské práce, rekonstrukce střech",
+  "popis": "Pokrývačské a klempířské práce z Mariánských Lázní od počátku devadesátých let. Nové střechy, opravy a rekonstrukce, oplechování a klempířské prvky na míru.",
+  "telefon": "606 129 658",
+  "telefon_href": "+420606129658",
+  "dalsi_telefony": [
+    {
+      "kdo": "Jan Kugel",
+      "cislo": "602 863 485",
+      "href": "+420602863485"
+    }
+  ],
+  "email": "ianu@seznam.cz",
+  "adresa": "Na Třešňovce 612/4, Mariánské Lázně",
+  "provozovatel": "Jan Janů a Jan Kugel",
+  "ico": "",
+  "rok": "2026",
+  "hero": {
+    "eyebrow": "J+K klempířství · Mariánské Lázně",
+    "nadpis": "Střechy a oplechování, které <em>vydrží</em>",
+    "text": "Stavíme nové střechy, opravujeme a rekonstruujeme staré a vyrábíme klempířské prvky na míru. V Mariánských Lázních pracujeme od počátku devadesátých let.",
+    "cta": "Poptat střechu",
+    "chips": [
+      "Od počátku 90. let",
+      "Všechny druhy krytin",
+      "Poradenství a nabídka zdarma"
+    ],
+    "foto": "https://www.strechy-jk.cz/pics/fotogalerie/1-1478800616-big.jpg",
+    "foto_alt": "Střecha s krytinou Prefa, dům Horizont v Mariánských Lázních",
+    "foto2": "https://www.strechy-jk.cz/pics/fotogalerie/1-1362914403-big.jpg",
+    "badge_nadpis": "Mariánské Lázně",
+    "badge_text": "Chebsko, Sokolovsko, Karlovarsko a Plzeňský kraj"
+  },
+  "sluzby_nadpis": "Od krytiny po poslední lem",
+  "sluzby_text": "Pokrýváme všechny typy střešních krytin, nové i tradiční, a klempířské prvky si vyrábíme sami. Cenovou nabídku podle vašeho přání a poradenství děláme zdarma a nezávazně.",
+  "sluzby": [
+    {
+      "nazev": "Nové střechy a pokrývačské práce",
+      "text": "Krytí střech všemi druhy krytin – taškové, plechové šablony, trapézové plechy, šindele. Pracujeme s krytinami Bramac, Tondach, Tegola, Lindab a dalšími.",
+      "foto": "https://www.strechy-jk.cz/pics/fotogalerie/1-1288446340-big.jpg"
+    },
+    {
+      "nazev": "Opravy a rekonstrukce šikmých střech",
+      "text": "Výměna staré krytiny za novou včetně tesařských prací a demontáže staré krytiny s odvozem na skládku.",
+      "foto": "https://www.strechy-jk.cz/pics/fotogalerie/1-1288446555-big.jpg"
+    },
+    {
+      "nazev": "Střechy panelových domů",
+      "text": "Kompletní rekonstrukce střech panelových domů.",
+      "foto": "https://www.strechy-jk.cz/pics/fotogalerie/1-1288446282-big.jpg"
+    },
+    {
+      "nazev": "Klempířské prvky a oplechování",
+      "text": "Výroba a montáž klempířských prvků, oplechování fasád a střech, lemování komínů. Z pozinkovaného plechu, mědi, hliníku, titanzinku i plastu.",
+      "foto": "https://www.strechy-jk.cz/pics/fotogalerie/1-1306553369-big.jpg"
+    },
+    {
+      "nazev": "Ozdobné klempířské prvky",
+      "text": "Výroba ozdobných klempířských prvků, které dodají střeše i fasádě charakter."
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Montáž střešních oken",
+      "Prosvětlení z polykarbonátových desek",
+      "Eternitové střechy a šindele",
+      "Drobné zednické práce"
+    ]
+  },
+  "galerie_nadpis": "Střechy, které jsme udělali",
+  "galerie_text": "Ukázky naší práce z Mariánských Lázní a okolí – rodinné domy, hotely, panelové domy i zvonice.",
+  "galerie": [
+    {
+      "foto": "https://www.strechy-jk.cz/pics/fotogalerie/1-1478800616-big.jpg",
+      "popis": "Krytina Prefa – dům Horizont, Mariánské Lázně"
+    },
+    {
+      "foto": "https://www.strechy-jk.cz/pics/fotogalerie/1-1362914403-big.jpg",
+      "popis": "Hotel Siven, Prefa šablona / PREFALZ"
+    },
+    {
+      "foto": "https://www.strechy-jk.cz/pics/fotogalerie/1-1288446555-big.jpg",
+      "popis": "Komplex Esplanade – Hubertus, Tondach a měď"
+    },
+    {
+      "foto": "https://www.strechy-jk.cz/pics/fotogalerie/1-1306553369-big.jpg",
+      "popis": "Opláštění zvonice Nový Dvůr, titanzinek"
+    },
+    {
+      "foto": "https://www.strechy-jk.cz/pics/fotogalerie/1-1288446340-big.jpg",
+      "popis": "Rodinný dům Planá, krytina Bramac"
+    },
+    {
+      "foto": "https://www.strechy-jk.cz/pics/fotogalerie/1-1385625811-big.jpg",
+      "popis": "Restaurace na Voře, krytina Prefa"
+    },
+    {
+      "foto": "https://www.strechy-jk.cz/pics/fotogalerie/1-1288446282-big.jpg",
+      "popis": "Panelový dům, krytina Lindab"
+    }
+  ],
+  "onas": {
+    "foto": "https://www.strechy-jk.cz/pics/fotogalerie/1-1288446555-big.jpg",
+    "nadpis": "Dva klempíři z Mariánských Lázní",
+    "odstavce": [
+      "J+K klempířství jsou Jan Janů a Jan Kugel. Pokrývačské a klempířské práce děláme v Mariánských Lázních od počátku devadesátých let.",
+      "Pracujeme po celé republice, nejčastěji v okresech Sokolov, Karlovy Vary, Cheb, Tachov, Plzeň, Domažlice, Klatovy a Rokycany."
+    ],
+    "fakta": [
+      {
+        "hodnota": "90. léta",
+        "popis": "pracujeme od počátku"
+      },
+      {
+        "hodnota": "8 okresů",
+        "popis": "kde působíme nejčastěji"
+      },
+      {
+        "hodnota": "Zdarma",
+        "popis": "nabídka a poradenství"
+      }
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Kde pracujeme",
+      "odstavce": [
+        "Po celé České republice, především v okresech Sokolov, Karlovy Vary, Cheb, Tachov, Plzeň, Domažlice, Klatovy a Rokycany."
+      ]
+    },
+    {
+      "nadpis": "Materiály a značky",
+      "odstavce": [
+        "Krytiny: Bramac, Tondach, Cembrit, Isola, KM Beta, Tegola, Rannila, OnduSteel, Onduline, Lindab.",
+        "Klempířské prvky: pozinkovaný plech, měď, hliník, Lindab, titanzinek, plast."
+      ]
+    },
+    {
+      "nadpis": "Kontakty",
+      "radky": [
+        [
+          "Jan Janů",
+          "606 129 658 · ianu@seznam.cz"
+        ],
+        [
+          "Jan Kugel",
+          "602 863 485 · jkkp@centrum.cz"
+        ]
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Pošlete nám poptávku",
+  "kontakt_text": "Napište, o jakou střechu jde, a klidně přiložte fotku. Cenovou nabídku a poradenství děláme zdarma a nezávazně.",
+  "form_moznosti": [
+    "Nová střecha",
+    "Oprava nebo rekonstrukce střechy",
+    "Klempířské prvky a oplechování",
+    "Střešní okna",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. výměna krytiny na rodinném domě, cca 150 m², Mariánské Lázně…",
+  "stary_web": "https://www.strechy-jk.cz/cs/",
+  "stary_bez_https": false,
+  "domena": "strechy-jk.cz",
+  "problemy": [
+    "Na mobilu se nedá pohodlně číst (bez mobilní verze)",
+    "V patičce © 2010 – web působí neaktuálně",
+    "Žádný poptávkový formulář, jen telefon a e-mail",
+    "Popisky fotek v galerii jsou useknuté „[...]“"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Vaše realizace velké a s celými popisky",
+    "Poptávkový formulář i s fotkou střechy",
+    "Služby a kontakty na obou z vás na první pohled"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

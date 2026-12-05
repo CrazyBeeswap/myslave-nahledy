@@ -1,0 +1,187 @@
+{
+  "theme": "remeslo",
+  "barva": "#6B4423",
+  "firma": "Truhlářství Kasal a Teml",
+  "znacka": "KT",
+  "podtitul": "Kuchyně a nábytek na míru · Přibyslav",
+  "claim": "zakázková výroba kuchyňských linek a nábytku",
+  "popis": "Kuchyňské linky na zakázku, skříně, obývací stěny, postele i schody od truhlářů Petra Kasala a Michala Temla z Přibyslavi. Od 3D návrhu po montáž.",
+  "telefon": "605 210 505",
+  "telefon_href": "+420605210505",
+  "dalsi_telefony": [
+    {
+      "kdo": "Michal Teml",
+      "cislo": "732 646 384",
+      "href": "+420732646384"
+    }
+  ],
+  "email": "petrkasal@seznam.cz",
+  "adresa": "Žižkova 111, 582 22 Přibyslav",
+  "adresa_popis": "Provozovna",
+  "provozovatel": "Petr Kasal a Michal Teml",
+  "ico": "71570870",
+  "rok": "2026",
+  "cta_horni": "Nezávazná poptávka",
+  "cta_mobil": "Poptat",
+  "hero": {
+    "eyebrow": "Truhlářství KT · Přibyslav",
+    "nadpis": "Kuchyňská linka <em>na zakázku</em> od návrhu po montáž",
+    "text": "Od roku 2006 vyrábíme v Přibyslavi kuchyňské linky a nábytek na míru. Připravíme 3D návrh, vyrobíme a namontujeme vlastními silami. Cenovou nabídku zpracujeme bez poplatku.",
+    "cta": "Poptat kuchyň na míru",
+    "chips": [
+      "3D návrh předem",
+      "Montáž vlastními silami",
+      "Cenová nabídka bez poplatku"
+    ],
+    "foto": "https://www.truhlarstvi-kt.cz/images/200001770-8308e84ff6-public/P1320044.jpg?s3=1",
+    "foto_alt": "Kuchyňská linka od Truhlářství Kasal a Teml",
+    "foto2": "https://www.truhlarstvi-kt.cz/images/200001771-ea6d7eb675-public/IMG_7762u1.jpg?s3=1",
+    "badge_nadpis": "Přibyslav",
+    "badge_text": "Truhlárna na Vysočině"
+  },
+  "sluzby_nadpis": "Co pro vás vyrobíme",
+  "sluzby_text": "Hlavně kuchyňské linky na zakázku, ale i další nábytek a dřevěné prvky do domácností i firem.",
+  "sluzby": [
+    {
+      "nazev": "Kuchyňské linky na zakázku",
+      "text": "Kompletní služba od 3D návrhu až po závěrečnou montáž. Korpusy převážně z laminované desky, bohatý výběr dvířek, pracovních desek, kování a dřezů.",
+      "foto": "https://www.truhlarstvi-kt.cz/images/200001772-388d03982a-public/Kasal+a+Teml+Kuchy%C5%88+2_1.JPG?s3=1"
+    },
+    {
+      "nazev": "Skříně",
+      "text": "Skříně vyrobené na zakázku.",
+      "foto": "https://www.truhlarstvi-kt.cz/images/200001783-4db0d4ea8f-public/WP_20130502_005.jpg?s3=1"
+    },
+    {
+      "nazev": "Stěny do obývacího pokoje",
+      "text": "Obývací stěny vyrobené na zakázku.",
+      "foto": "https://www.truhlarstvi-kt.cz/images/200001791-43fe244fae-public/P1040776.JPG?s3=1"
+    },
+    {
+      "nazev": "Postele",
+      "text": "Postele vyrobené na zakázku.",
+      "foto": "https://www.truhlarstvi-kt.cz/images/200001797-08cea09cbd-public/P1040774.JPG?s3=1"
+    },
+    {
+      "nazev": "Schody a zábradlí",
+      "text": "Schody a zábradlí na zakázku.",
+      "foto": "https://www.truhlarstvi-kt.cz/images/200001801-d1d32d2d02-public/Kasal+a+Teml+Schody+a+zabradl%C3%AD+1_1.jpg?s3=1"
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Dodávka spotřebičů a zajištění jejich uvedení do provozu",
+      "Kování, drátěný program, dřezy a doplňky",
+      "Interiérové i exteriérové prvky na zakázku",
+      "Výroba pro domácnosti i firmy"
+    ]
+  },
+  "galerie_nadpis": "Ukázky naší práce",
+  "galerie_text": "Kuchyně, skříně, obývací stěny, postele i schody, které jsme vyrobili pro zákazníky.",
+  "galerie": [
+    {
+      "foto": "https://www.truhlarstvi-kt.cz/images/200001770-8308e84ff6-public/P1320044.jpg?s3=1",
+      "popis": "Kuchyňská linka"
+    },
+    {
+      "foto": "https://www.truhlarstvi-kt.cz/images/200001771-ea6d7eb675-public/IMG_7762u1.jpg?s3=1",
+      "popis": "Kuchyň na míru"
+    },
+    {
+      "foto": "https://www.truhlarstvi-kt.cz/images/200001774-03749046ca-public/DSC00406.JPG?s3=1",
+      "popis": "Kuchyňská linka"
+    },
+    {
+      "foto": "https://www.truhlarstvi-kt.cz/images/200001783-4db0d4ea8f-public/WP_20130502_005.jpg?s3=1",
+      "popis": "Skříň"
+    },
+    {
+      "foto": "https://www.truhlarstvi-kt.cz/images/200001791-43fe244fae-public/P1040776.JPG?s3=1",
+      "popis": "Stěna v obývacím pokoji"
+    },
+    {
+      "foto": "https://www.truhlarstvi-kt.cz/images/200001801-d1d32d2d02-public/Kasal+a+Teml+Schody+a+zabradl%C3%AD+1_1.jpg?s3=1",
+      "popis": "Schody a zábradlí"
+    }
+  ],
+  "onas": {
+    "foto": "https://www.truhlarstvi-kt.cz/images/200001774-03749046ca-public/DSC00406.JPG?s3=1",
+    "nadpis": "Dva truhláři z Přibyslavi",
+    "odstavce": [
+      "Truhlářství vzniklo v roce 2006 v Přibyslavi jako společné podnikání dvou živnostníků – Petra Kasala a Michala Temla.",
+      "Zaměřujeme se hlavně na kuchyňské linky na zakázku. Navrhneme je ve 3D, vyrobíme a namontujeme vlastními silami. Zajistíme i dodávku spotřebičů a firmu, která je uvede do provozu."
+    ],
+    "fakta": [
+      {
+        "hodnota": "2006",
+        "popis": "založení v Přibyslavi"
+      },
+      {
+        "hodnota": "3D",
+        "popis": "návrh před výrobou"
+      },
+      {
+        "hodnota": "Bez poplatku",
+        "popis": "cenová nabídka"
+      }
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Materiál a vybavení",
+      "odstavce": [
+        "Korpusy vyrábíme převážně z laminované desky. Vybrat si můžete korpusy, dvířka, pracovní desky, zádové a obkladové desky, kování, drátěný program, dřezy, spotřebiče a další doplňky."
+      ]
+    },
+    {
+      "nadpis": "Fakturační údaje",
+      "radky": [
+        [
+          "Fakturační adresa",
+          "Petr Kasal, Žižkova 112, 582 22 Přibyslav"
+        ],
+        [
+          "IČ",
+          "71570870"
+        ],
+        [
+          "DIČ",
+          "CZ7612282975"
+        ],
+        [
+          "Provozovna",
+          "Žižkova 111, 582 22 Přibyslav"
+        ]
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Pošlete poptávku, ozveme se",
+  "kontakt_text": "Popište, co potřebujete – kuchyň, skříň nebo jiný nábytek. Cenovou nabídku zpracujeme bez poplatku.",
+  "form_moznosti": [
+    "Kuchyňská linka",
+    "Skříň",
+    "Obývací stěna",
+    "Postel",
+    "Schody a zábradlí",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. kuchyňská linka do tvaru L, cca 3 × 2 m, včetně spotřebičů…",
+  "stary_web": "https://www.truhlarstvi-kt.cz/",
+  "stary_bez_https": false,
+  "domena": "truhlarstvi-kt.cz",
+  "problemy": [
+    "Na mobilu se nedá pohodlně číst (bez mobilní verze)",
+    "Odkaz na e-mail v kontaktu je rozbitý",
+    "V patičce © 2014 a reklama „web zdarma“",
+    "Stránky Materiál a Vybavení jsou bez obsahu"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Funkční poptávkový formulář na váš e-mail",
+    "Vaše kuchyně a nábytek ve velkých fotkách",
+    "Bez cizí reklamy, s vaší vlastní značkou"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

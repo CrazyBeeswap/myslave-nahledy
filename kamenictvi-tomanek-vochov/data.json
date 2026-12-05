@@ -1,0 +1,117 @@
+{
+  "theme": "stavby",
+  "barva": "#3F4A55",
+  "firma": "Kamenictví Tománek",
+  "znacka": "T",
+  "podtitul": "Hroby a náhrobky · Vochov u Plzně",
+  "claim": "výroba a montáž hrobů, nápisy a přípisy",
+  "popis": "Rodinné kamenictví založené v roce 1993, od roku 2018 ve Vochově 2 km od Plzně. Výroba, montáž a opravy hrobů, nápisy, přípisy a ukládání uren.",
+  "telefon": "605 100 381",
+  "telefon_href": "+420605100381",
+  "email": "akkon@seznam.cz",
+  "adresa": "Vochov 14 (statek u fotbalového hřiště), 330 23 Plzeň-sever",
+  "adresa_popis": "Provozovna",
+  "provozovatel": "David Tománek",
+  "ico": "04275314",
+  "rok": "2026",
+  "hero": {
+    "eyebrow": "Kamenictví Tománek · Vochov",
+    "nadpis": "Hroby a náhrobky s <em>rodinnou tradicí</em>",
+    "text": "Vyrábíme a montujeme hroby, opravujeme a přebrušujeme starší, sekáme písmo a doplňujeme přípisy. Jsme rodinná firma, kterou v roce 1993 založil Honza Zoubek.",
+    "cta": "Poptat hrob nebo nápis",
+    "chips": [
+      "Rodinná firma od roku 1993",
+      "Vochov, 2 km od Plzně",
+      "Přípisy v jakémkoli písmu"
+    ],
+    "foto": "https://www.kamenictvizoubek.cz/images/200000180-540285402a-public/IMG_20201215_133951_9.jpg?s3=1",
+    "foto_alt": "Práce Kamenictví Tománek",
+    "foto2": "https://www.kamenictvizoubek.cz/images/200000023-7ebe67fbc2-public/DSC_0197.jpg?s3=1",
+    "badge_nadpis": "Vochov u Plzně",
+    "badge_text": "Provozovna na statku u fotbalového hřiště"
+  },
+  "sluzby_nadpis": "Všechno kolem hrobu na jednom místě",
+  "sluzby_text": "Od nového hrobu přes opravu starého až po přípis na desku. Cenu domluvíme podle toho, co přesně potřebujete.",
+  "sluzby": [
+    {
+      "nazev": "Výroba a montáž hrobů",
+      "text": "Nové hroby a náhrobky z kamene, vyrobené a usazené na místě.",
+      "foto": "https://www.kamenictvizoubek.cz/images/200000181-9d0749d076-public/IMG_20201214_132223_3.jpg?s3=1"
+    },
+    {
+      "nazev": "Opravy a přebrušování hrobů",
+      "text": "Opravy a přebroušení starších hrobů."
+    },
+    {
+      "nazev": "Ukládání uren",
+      "text": "Ukládání uren i příprava hrobu k uložení rakve. Vyrábíme i urnové hroby.",
+      "foto": "https://www.kamenictvizoubek.cz/images/200000023-7ebe67fbc2-public/DSC_0197.jpg?s3=1"
+    },
+    {
+      "nazev": "Nápisy a přípisy",
+      "text": "Nové sklodesky s nápisy, přípisy na starší popsané desky v jakémkoli tvaru původního písma a sekání písma do kamene."
+    },
+    {
+      "nazev": "Pamětní desky a skaliny",
+      "text": "Výroba pamětních desek a skalin, řezání a leštění kamene."
+    }
+  ],
+  "galerie_nadpis": "Z naší práce",
+  "galerie_text": "Ukázky hrobů a kamenických prací z fotogalerie.",
+  "galerie": [
+    {"foto": "https://www.kamenictvizoubek.cz/images/200000180-540285402a-public/IMG_20201215_133951_9.jpg?s3=1", "popis": "Z naší práce"},
+    {"foto": "https://www.kamenictvizoubek.cz/images/200000023-7ebe67fbc2-public/DSC_0197.jpg?s3=1", "popis": "Urnový hrob 80 × 100 cm"},
+    {"foto": "https://www.kamenictvizoubek.cz/images/200000181-9d0749d076-public/IMG_20201214_132223_3.jpg?s3=1", "popis": "Z naší práce"},
+    {"foto": "https://www.kamenictvizoubek.cz/images/200000042-1ea781fa52-public/DSCF0251.JPG?s3=1", "popis": "Z naší práce"},
+    {"foto": "https://www.kamenictvizoubek.cz/images/200000044-986e8996ba-public/IMG_0120.JPG?s3=1", "popis": "Z naší práce"},
+    {"foto": "https://www.kamenictvizoubek.cz/images/200000183-7935a7935c-public/IMG_20190702_140916.jpg?s3=1", "popis": "Z naší práce"}
+  ],
+  "onas": {
+    "foto": "https://www.kamenictvizoubek.cz/images/200000182-8603186033-public/IMG_20201214_132111_9.jpg?s3=1",
+    "nadpis": "Rodinná firma s dlouholetou tradicí",
+    "odstavce": [
+      "Kamenictví založil Honza Zoubek v Červeném Hrádku v roce 1993. Hlavní náplní naší práce je výroba kamenných hrobů a náhrobků.",
+      "V roce 2018 jsme přestěhovali provozovnu do obce Vochov, 2 km od Plzně. Najdete nás na statku u fotbalového hřiště."
+    ],
+    "fakta": [
+      {"hodnota": "1993", "popis": "založení firmy"},
+      {"hodnota": "2018", "popis": "provozovna ve Vochově"},
+      {"hodnota": "2 km", "popis": "od Plzně"}
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Ceník",
+      "odstavce": [
+        "Každá zakázka je jiná, proto cenu výroby a stavby hrobu i dalších prací domlouváme individuálně. Zavolejte nám nebo napište a společně najdeme řešení."
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Napište nám, s čím potřebujete pomoct",
+  "kontakt_text": "Popište, o jaký hrob nebo nápis jde, a klidně přiložte fotku. Ozveme se a domluvíme se na řešení i ceně.",
+  "form_moznosti": [
+    "Nový hrob nebo náhrobek",
+    "Oprava nebo přebroušení hrobu",
+    "Nápis nebo přípis na desku",
+    "Uložení urny",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. přípis na starší desku, hřbitov v Plzni, původní písmo zlacené…",
+  "stary_web": "https://www.kamenictvizoubek.cz/",
+  "stary_bez_https": false,
+  "domena": "kamenictvizoubek.cz",
+  "problemy": [
+    "Na mobilu se nedá pohodlně číst (bez mobilní verze)",
+    "© 2014 a poslední novinka z července 2014",
+    "47 % v anketě na webu „nenašlo, co hledalo“",
+    "Žádný poptávkový formulář, ceník bez cen"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Služby a kontakt přehledně na první pohled",
+    "Poptávkový formulář i s fotkou hrobu",
+    "Vaše realizace velké a s popisky"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

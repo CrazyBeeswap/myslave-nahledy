@@ -1,0 +1,190 @@
+{
+  "theme": "stavby",
+  "barva": "#5E5246",
+  "firma": "Kamenictví Veverka",
+  "znacka": "V",
+  "podtitul": "Kamenictví a kamenosochařství · Miletín",
+  "claim": "pomníky, obklady, zdi, krby a renovace kamene",
+  "popis": "Rodinné kamenictví Veverka z Miletína: pomníky a hroby, obklady a dlažby, kamenné zdi, schody, krby i renovace a čištění kamene. Projekce, výroba i montáž.",
+  "telefon": "737 832 174",
+  "telefon_href": "+420737832174",
+  "dalsi_telefony": [
+    {
+      "kdo": "Pomníková výroba – Jaromír Veverka",
+      "cislo": "603 484 779",
+      "href": "+420603484779"
+    },
+    {
+      "kdo": "Projektant – Ing. Marián Veverka",
+      "cislo": "603 319 802",
+      "href": "+420603319802"
+    },
+    {
+      "kdo": "Telefon a fax",
+      "cislo": "493 693 469",
+      "href": "+420493693469"
+    }
+  ],
+  "email": "info@kamenictvi.net",
+  "adresa": "Barákova 250, 507 71 Miletín",
+  "provozovatel": "KAMENICTVÍ VEVERKA, s.r.o.",
+  "ico": "27509982",
+  "rok": "2026",
+  "hero": {
+    "eyebrow": "Kamenictví a kamenosochařství Veverka",
+    "nadpis": "Kámen, který vydrží <em>generace</em>",
+    "text": "Navrhneme, vyrobíme a osadíme pomníky, obklady, dlažby, schody, kamenné zdi i krby. Opravujeme a čistíme kamenná díla přímo na místě. Pracujeme s přírodním kamenem i terasem.",
+    "cta": "Poptat kamenické práce",
+    "chips": [
+      "Projekce, výroba i montáž",
+      "Přírodní kámen i teraso",
+      "Renovace a čištění kamene"
+    ],
+    "foto": "https://kamenictvi.net/obr/chata1.jpg",
+    "foto_alt": "Žulový obklad horské chaty od Kamenictví Veverka",
+    "foto2": "https://kamenictvi.net/obr/u1.jpg",
+    "badge_nadpis": "Miletín",
+    "badge_text": "Kamenictví z Podkrkonoší"
+  },
+  "sluzby_nadpis": "Od pomníku po kamennou zeď",
+  "sluzby_text": "Kamenické práce zajistíme od návrhu a kalkulace přes výrobu až po osazení na místě.",
+  "sluzby": [
+    {
+      "nazev": "Pomníky a hroby",
+      "text": "Urnové pomníky, jednohroby, dvojhroby a hrobky z přírodního kamene i z terasa, pamětní desky a nápisy.",
+      "foto": "https://kamenictvi.net/obr/u3.jpg"
+    },
+    {
+      "nazev": "Obklady a dlažby",
+      "text": "Kamenné obklady domů a chat, soklů a podezdívek, dlažby a schodiště – projekce, realizace i osazení.",
+      "foto": "https://kamenictvi.net/obr/chata3.jpg"
+    },
+    {
+      "nazev": "Kamenné zdi a podezdívky",
+      "text": "Zdi z lomového kamene, pískovcové podezdívky a další stavební a zahradní prvky z kamene.",
+      "foto": "https://www.kamenictvi.net/obr/k2.jpg"
+    },
+    {
+      "nazev": "Krby",
+      "text": "Kamenné krby a obestavby krbových vložek, mimo jiné z pískovce.",
+      "foto": "https://www.kamenictvi.net/obr/krb4.jpg"
+    },
+    {
+      "nazev": "Renovace a čištění kamene",
+      "text": "Opravy písma, zlacení a stříbření nápisů, čištění, přebrušování a konzervace pomníků bez rozebírání, opravy soch, schodů a parapetů."
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Schody a schodiště",
+      "Kuchyňské a koupelnové desky",
+      "Sochy, plastiky a vázy",
+      "Fontány a kašny",
+      "Obklady bazénů",
+      "Parapety, římsy, sokly, lavičky",
+      "Rovnání a přemístění pomníků, otevírání hrobek",
+      "Montáž lamp, váz a křížků"
+    ]
+  },
+  "galerie_nadpis": "Ukázky naší práce",
+  "galerie_text": "Obklady, podezdívky, krby a pomníky, které jsme vyrobili a osadili.",
+  "galerie": [
+    {
+      "foto": "https://kamenictvi.net/obr/chata1.jpg",
+      "popis": "Žulový obklad chaty v Orlických horách"
+    },
+    {
+      "foto": "https://www.kamenictvi.net/obr/k1.jpg",
+      "popis": "Pískovcová podezdívka"
+    },
+    {
+      "foto": "https://www.kamenictvi.net/obr/krb4.jpg",
+      "popis": "Pískovcový krb"
+    },
+    {
+      "foto": "https://kamenictvi.net/obr/u7.jpg",
+      "popis": "Urnový pomník, Nero Impala"
+    },
+    {
+      "foto": "https://kamenictvi.net/obr/chata5.jpg",
+      "popis": "Obklad chaty z žuly"
+    },
+    {
+      "foto": "https://www.kamenictvi.net/obr/k5.jpg",
+      "popis": "Podezdívka z pískovce"
+    },
+    {
+      "foto": "https://www.kamenictvi.net/obr/krb1.jpg",
+      "popis": "Kamenný krb"
+    },
+    {
+      "foto": "https://kamenictvi.net/obr/u2.jpg",
+      "popis": "Urnový pomník, vahlovická žula"
+    }
+  ],
+  "onas": {
+    "foto": "https://kamenictvi.net/obr/u1.jpg",
+    "nadpis": "Rodinné kamenictví z Miletína",
+    "odstavce": [
+      "Jsme kamenictví a kamenosochařství z Miletína. Zabýváme se projekcí, výrobou a montáží kamenických prací – od pomníků a hrobů přes obklady, dlažby, schody a zdi až po krby, fontány a zahradní architekturu.",
+      "Kromě nové výroby opravujeme a renovujeme kamenná díla: čistíme a konzervujeme pomníky, opravujeme písmo, sochy, schody i podezdívky. Pracovali jsme mimo jiné na renovaci podlah v hotelu Neruda v Praze, opravě jezů v Peci pod Sněžkou nebo čištění schodů na Ministerstvu životního prostředí."
+    ],
+    "fakta": [
+      {
+        "hodnota": "3",
+        "popis": "Veverkové v týmu: zakázky, projekce, pomníky"
+      },
+      {
+        "hodnota": "Kámen i teraso",
+        "popis": "přírodní i umělý kámen"
+      },
+      {
+        "hodnota": "Na místě",
+        "popis": "čištění pomníků bez rozebírání"
+      }
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Vybrané reference",
+      "odstavce": [
+        "Renovace podlah v hotelu Neruda (Praha 1, Nerudova ulice) · stavba parčíku s fontánou pro Pražské služby · obklad vodojemu v Březí · obklad pískovcem pro STAKO HK · oprava jezů v Peci pod Sněžkou · čištění schodů na MŽP ČR · výstavba rodinného domu."
+      ]
+    },
+    {
+      "nadpis": "Ceníky",
+      "odstavce": [
+        "Máme ceníky urnových pomníků z přírodního kamene i z terasa včetně doplňků (šachta na urny, lampy, vázy, nápisy) a montáže. Aktuální cenu vám rádi spočítáme na míru."
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Napište nám, co potřebujete",
+  "kontakt_text": "Popište, o jakou práci jde – nový pomník, obklad, zeď nebo oprava. Připravíme projekt a kalkulaci.",
+  "form_moznosti": [
+    "Pomník nebo hrob",
+    "Renovace, čištění, nápis",
+    "Obklad, dlažba, schody",
+    "Kamenná zeď nebo podezdívka",
+    "Krb",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. urnový pomník z žuly, hřbitov v Miletíně, nápis zlacený…",
+  "stary_web": "https://kamenictvi.net/",
+  "stary_bez_https": false,
+  "domena": "kamenictvi.net",
+  "problemy": [
+    "Na mobilu se stránka jen zmenšuje, chybí mobilní verze",
+    "Poslední aktualita je z ledna 2015",
+    "Žádný poptávkový formulář",
+    "Menu z obrázků, stránka postavená z tabulek"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Fotky vašich prací na první pohled",
+    "Poptávkový formulář přímo na webu",
+    "Správná čeština ve vyhledávačích"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}
