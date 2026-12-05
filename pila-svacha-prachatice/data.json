@@ -60,12 +60,30 @@
   "galerie_nadpis": "Z naší pily",
   "galerie_text": "Pila, řezivo, dřevostavby a zahradní nábytek, který jsme vyrobili.",
   "galerie": [
-    {"foto": "https://329b8be902.cbaul-cdnwnd.com/8c32c0e2fc45956c651f2b0237b5a6d7/200000002-675cd6857f-public/Pila1.JPG", "popis": "Pila"},
-    {"foto": "https://329b8be902.cbaul-cdnwnd.com/8c32c0e2fc45956c651f2b0237b5a6d7/200000001-e1af9e2a92-public/Kulatina.JPG", "popis": "Kulatina"},
-    {"foto": "https://329b8be902.cbaul-cdnwnd.com/8c32c0e2fc45956c651f2b0237b5a6d7/200000007-5039d5133b-public/Prkna1.JPG", "popis": "Prkna"},
-    {"foto": "https://329b8be902.cbaul-cdnwnd.com/8c32c0e2fc45956c651f2b0237b5a6d7/200000108-bd41abe3bb-public/1.jpg", "popis": "Pergoly a dřevostavby"},
-    {"foto": "https://329b8be902.cbaul-cdnwnd.com/8c32c0e2fc45956c651f2b0237b5a6d7/200000050-1c1311d0da-public/Zahradn%C3%AD%20komplet1.JPG", "popis": "Zahradní komplet"},
-    {"foto": "https://329b8be902.cbaul-cdnwnd.com/8c32c0e2fc45956c651f2b0237b5a6d7/200000003-671e868182-public/Pila2.JPG", "popis": "Pila"}
+    {
+      "foto": "https://329b8be902.cbaul-cdnwnd.com/8c32c0e2fc45956c651f2b0237b5a6d7/200000002-675cd6857f-public/Pila1.JPG",
+      "popis": "Pila"
+    },
+    {
+      "foto": "https://329b8be902.cbaul-cdnwnd.com/8c32c0e2fc45956c651f2b0237b5a6d7/200000001-e1af9e2a92-public/Kulatina.JPG",
+      "popis": "Kulatina"
+    },
+    {
+      "foto": "https://329b8be902.cbaul-cdnwnd.com/8c32c0e2fc45956c651f2b0237b5a6d7/200000007-5039d5133b-public/Prkna1.JPG",
+      "popis": "Prkna"
+    },
+    {
+      "foto": "https://329b8be902.cbaul-cdnwnd.com/8c32c0e2fc45956c651f2b0237b5a6d7/200000108-bd41abe3bb-public/1.jpg",
+      "popis": "Pergoly a dřevostavby"
+    },
+    {
+      "foto": "https://329b8be902.cbaul-cdnwnd.com/8c32c0e2fc45956c651f2b0237b5a6d7/200000050-1c1311d0da-public/Zahradn%C3%AD%20komplet1.JPG",
+      "popis": "Zahradní komplet"
+    },
+    {
+      "foto": "https://329b8be902.cbaul-cdnwnd.com/8c32c0e2fc45956c651f2b0237b5a6d7/200000003-671e868182-public/Pila2.JPG",
+      "popis": "Pila"
+    }
   ],
   "onas": {
     "foto": "https://329b8be902.cbaul-cdnwnd.com/8c32c0e2fc45956c651f2b0237b5a6d7/200000003-671e868182-public/Pila2.JPG",
@@ -75,9 +93,18 @@
       "Kromě pilařské výroby stavíme krovy, garáže a pergoly a děláme klasické pokrývačské a tesařské práce. S pokrývačskými pracemi se můžete obrátit i na našeho partnera, firmu Raušer."
     ],
     "fakta": [
-      {"hodnota": "2002", "popis": "založení pily"},
-      {"hodnota": "12 m", "popis": "maximální délka trámů"},
-      {"hodnota": "70 cm", "popis": "průměr klád k pořezu"}
+      {
+        "hodnota": "2002",
+        "popis": "založení pily"
+      },
+      {
+        "hodnota": "12 m",
+        "popis": "maximální délka trámů"
+      },
+      {
+        "hodnota": "70 cm",
+        "popis": "průměr klád k pořezu"
+      }
     ]
   },
   "info": [
@@ -87,15 +114,42 @@
         "Ceny bez DPH, od 5. 1. 2013 nejsme plátci DPH. Ceník aktualizovaný k 1. 7. 2022."
       ],
       "radky": [
-        ["Hranol 10 × 10 cm, 1 m", "85 Kč"],
-        ["Lať 6 × 4 cm, 1 m", "20 Kč"],
-        ["Prkno 12 × 2,5 cm, 1 m", "16 Kč"],
-        ["Hranoly I. / II. / III. jakost", "8 500 / 7 000 / 6 000 Kč/m³"],
-        ["Fošny I. / II. jakost", "8 000 / 7 000 Kč/m³"],
-        ["Latě 6 × 4 cm I. / II. jakost", "8 200 / 5 000 Kč/m³"],
-        ["Prkna I. / II. / III. jakost", "5 500 / 4 900 / 1 500 Kč/m³"],
-        ["Pořez vlastní kulatiny", "1 600 Kč/m³"],
-        ["Palivové dřevo – odřezky cca 0,7 m³", "150 Kč/m³"]
+        [
+          "Hranol 10 × 10 cm, 1 m",
+          "85 Kč"
+        ],
+        [
+          "Lať 6 × 4 cm, 1 m",
+          "20 Kč"
+        ],
+        [
+          "Prkno 12 × 2,5 cm, 1 m",
+          "16 Kč"
+        ],
+        [
+          "Hranoly I. / II. / III. jakost",
+          "8 500 / 7 000 / 6 000 Kč/m³"
+        ],
+        [
+          "Fošny I. / II. jakost",
+          "8 000 / 7 000 Kč/m³"
+        ],
+        [
+          "Latě 6 × 4 cm I. / II. jakost",
+          "8 200 / 5 000 Kč/m³"
+        ],
+        [
+          "Prkna I. / II. / III. jakost",
+          "5 500 / 4 900 / 1 500 Kč/m³"
+        ],
+        [
+          "Pořez vlastní kulatiny",
+          "1 600 Kč/m³"
+        ],
+        [
+          "Palivové dřevo – odřezky cca 0,7 m³",
+          "150 Kč/m³"
+        ]
       ]
     }
   ],
@@ -113,7 +167,6 @@
   "stary_bez_https": false,
   "domena": "pilaprachatice.cz",
   "problemy": [
-    "Na mobilu se nedá pohodlně číst (bez mobilní verze)",
     "Na úvodu visí oznámení o omezení provozu z 5/2025",
     "E-mail v kontaktu po kliknutí míří na jinou adresu",
     "V patičce reklama „Vytvořte si vlastní web zdarma!“"

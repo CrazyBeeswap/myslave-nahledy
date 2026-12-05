@@ -69,12 +69,30 @@
   "galerie_nadpis": "Ukázky naší práce",
   "galerie_text": "Hroby, hrobky, písma a skleněné desky z naší dílny.",
   "galerie": [
-    {"foto": "https://87f24e3e34.clvaw-cdnwnd.com/e1880250e5fc9e6e62a31e6121c27594/200000010-c9c33cabc6-public/P1170341.JPG", "popis": "Jednohrob se zákrytem ze 3 desek"},
-    {"foto": "https://87f24e3e34.clvaw-cdnwnd.com/e1880250e5fc9e6e62a31e6121c27594/200000017-40f5f41ef8-public/P1170365.JPG", "popis": "Hrobka"},
-    {"foto": "https://87f24e3e34.clvaw-cdnwnd.com/e1880250e5fc9e6e62a31e6121c27594/200000002-d9755da6f4-public/P1170288.JPG", "popis": "Urnový hrob 80 × 110"},
-    {"foto": "https://87f24e3e34.clvaw-cdnwnd.com/e1880250e5fc9e6e62a31e6121c27594/200000007-f2c91f3c37-public/P1170320.JPG", "popis": "Plastické písmo"},
-    {"foto": "https://87f24e3e34.clvaw-cdnwnd.com/e1880250e5fc9e6e62a31e6121c27594/200000020-8068e8161e-public/P1170372.JPG", "popis": "Skleněné desky"},
-    {"foto": "https://87f24e3e34.clvaw-cdnwnd.com/e1880250e5fc9e6e62a31e6121c27594/200000187-7bc9a7dbd5-public/17102012.jpg", "popis": "Opaxitová deska"}
+    {
+      "foto": "https://87f24e3e34.clvaw-cdnwnd.com/e1880250e5fc9e6e62a31e6121c27594/200000010-c9c33cabc6-public/P1170341.JPG",
+      "popis": "Jednohrob se zákrytem ze 3 desek"
+    },
+    {
+      "foto": "https://87f24e3e34.clvaw-cdnwnd.com/e1880250e5fc9e6e62a31e6121c27594/200000017-40f5f41ef8-public/P1170365.JPG",
+      "popis": "Hrobka"
+    },
+    {
+      "foto": "https://87f24e3e34.clvaw-cdnwnd.com/e1880250e5fc9e6e62a31e6121c27594/200000002-d9755da6f4-public/P1170288.JPG",
+      "popis": "Urnový hrob 80 × 110"
+    },
+    {
+      "foto": "https://87f24e3e34.clvaw-cdnwnd.com/e1880250e5fc9e6e62a31e6121c27594/200000007-f2c91f3c37-public/P1170320.JPG",
+      "popis": "Plastické písmo"
+    },
+    {
+      "foto": "https://87f24e3e34.clvaw-cdnwnd.com/e1880250e5fc9e6e62a31e6121c27594/200000020-8068e8161e-public/P1170372.JPG",
+      "popis": "Skleněné desky"
+    },
+    {
+      "foto": "https://87f24e3e34.clvaw-cdnwnd.com/e1880250e5fc9e6e62a31e6121c27594/200000187-7bc9a7dbd5-public/17102012.jpg",
+      "popis": "Opaxitová deska"
+    }
   ],
   "onas": {
     "foto": "https://87f24e3e34.clvaw-cdnwnd.com/e1880250e5fc9e6e62a31e6121c27594/200000012-0d43d0e3e4-public/P1170344.JPG",
@@ -84,15 +102,26 @@
       "Mým cílem je práce, která vydrží generace. Samozřejmostí je bezplatná konzultace a individuální nabídka na místě."
     ],
     "fakta": [
-      {"hodnota": "2002", "popis": "vlastní kamenictví"},
-      {"hodnota": "60+ let", "popis": "rodinné tradice"},
-      {"hodnota": "Zdarma", "popis": "konzultace a nabídka"}
+      {
+        "hodnota": "2002",
+        "popis": "vlastní kamenictví"
+      },
+      {
+        "hodnota": "60+ let",
+        "popis": "rodinné tradice"
+      },
+      {
+        "hodnota": "Zdarma",
+        "popis": "konzultace a nabídka"
+      }
     ]
   },
   "info": [
     {
       "nadpis": "Kde působíme",
-      "odstavce": ["Poděbrady, okresy Nymburk, Kolín, Kutná Hora a Praha. Po domluvě rádi přijedeme i dál."]
+      "odstavce": [
+        "Poděbrady, okresy Nymburk, Kolín, Kutná Hora a Praha. Po domluvě rádi přijedeme i dál."
+      ]
     }
   ],
   "kontakt_nadpis": "Napište nám nebo zavolejte",
@@ -105,14 +134,17 @@
     "Něco jiného"
   ],
   "form_pole": [
-    {"label": "Předmět", "placeholder": "Např. dopsání jména – hřbitov Poděbrady", "full": true}
+    {
+      "label": "Předmět",
+      "placeholder": "Např. dopsání jména – hřbitov Poděbrady",
+      "full": true
+    }
   ],
   "form_placeholder": "Např. urnový hrob z české žuly, hřbitov v Nymburce…",
   "stary_web": "https://www.horky-kamenictvi.cz/",
   "stary_bez_https": false,
   "domena": "horky-kamenictvi.cz",
   "problemy": [
-    "Na mobilu se nedá pohodlně číst",
     "V patičce je © 2012",
     "Formulář chce opisovat kontrolní kód",
     "Odkaz „Tisk“ v patičce nikam nevede"

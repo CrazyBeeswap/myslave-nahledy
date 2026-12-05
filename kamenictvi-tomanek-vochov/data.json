@@ -59,12 +59,30 @@
   "galerie_nadpis": "Z naší práce",
   "galerie_text": "Ukázky hrobů a kamenických prací z fotogalerie.",
   "galerie": [
-    {"foto": "https://980ccf8f36.cbaul-cdnwnd.com/4ec1bc9f101a7c13467c92ebe04f3d7c/200000180-540285402a-public/IMG_20201215_133951_9.jpg", "popis": "Z naší práce"},
-    {"foto": "https://980ccf8f36.cbaul-cdnwnd.com/4ec1bc9f101a7c13467c92ebe04f3d7c/200000023-7ebe67fbc2-public/DSC_0197.jpg", "popis": "Urnový hrob 80 × 100 cm"},
-    {"foto": "https://980ccf8f36.cbaul-cdnwnd.com/4ec1bc9f101a7c13467c92ebe04f3d7c/200000181-9d0749d076-public/IMG_20201214_132223_3.jpg", "popis": "Z naší práce"},
-    {"foto": "https://980ccf8f36.cbaul-cdnwnd.com/4ec1bc9f101a7c13467c92ebe04f3d7c/200000042-1ea781fa52-public/DSCF0251.JPG", "popis": "Z naší práce"},
-    {"foto": "https://980ccf8f36.cbaul-cdnwnd.com/4ec1bc9f101a7c13467c92ebe04f3d7c/200000044-986e8996ba-public/IMG_0120.JPG", "popis": "Z naší práce"},
-    {"foto": "https://980ccf8f36.cbaul-cdnwnd.com/4ec1bc9f101a7c13467c92ebe04f3d7c/200000183-7935a7935c-public/IMG_20190702_140916.jpg", "popis": "Z naší práce"}
+    {
+      "foto": "https://980ccf8f36.cbaul-cdnwnd.com/4ec1bc9f101a7c13467c92ebe04f3d7c/200000180-540285402a-public/IMG_20201215_133951_9.jpg",
+      "popis": "Z naší práce"
+    },
+    {
+      "foto": "https://980ccf8f36.cbaul-cdnwnd.com/4ec1bc9f101a7c13467c92ebe04f3d7c/200000023-7ebe67fbc2-public/DSC_0197.jpg",
+      "popis": "Urnový hrob 80 × 100 cm"
+    },
+    {
+      "foto": "https://980ccf8f36.cbaul-cdnwnd.com/4ec1bc9f101a7c13467c92ebe04f3d7c/200000181-9d0749d076-public/IMG_20201214_132223_3.jpg",
+      "popis": "Z naší práce"
+    },
+    {
+      "foto": "https://980ccf8f36.cbaul-cdnwnd.com/4ec1bc9f101a7c13467c92ebe04f3d7c/200000042-1ea781fa52-public/DSCF0251.JPG",
+      "popis": "Z naší práce"
+    },
+    {
+      "foto": "https://980ccf8f36.cbaul-cdnwnd.com/4ec1bc9f101a7c13467c92ebe04f3d7c/200000044-986e8996ba-public/IMG_0120.JPG",
+      "popis": "Z naší práce"
+    },
+    {
+      "foto": "https://980ccf8f36.cbaul-cdnwnd.com/4ec1bc9f101a7c13467c92ebe04f3d7c/200000183-7935a7935c-public/IMG_20190702_140916.jpg",
+      "popis": "Z naší práce"
+    }
   ],
   "onas": {
     "foto": "https://980ccf8f36.cbaul-cdnwnd.com/4ec1bc9f101a7c13467c92ebe04f3d7c/200000182-8603186033-public/IMG_20201214_132111_9.jpg",
@@ -74,9 +92,18 @@
       "V roce 2018 jsme přestěhovali provozovnu do obce Vochov, 2 km od Plzně. Najdete nás na statku u fotbalového hřiště."
     ],
     "fakta": [
-      {"hodnota": "1993", "popis": "založení firmy"},
-      {"hodnota": "2018", "popis": "provozovna ve Vochově"},
-      {"hodnota": "2 km", "popis": "od Plzně"}
+      {
+        "hodnota": "1993",
+        "popis": "založení firmy"
+      },
+      {
+        "hodnota": "2018",
+        "popis": "provozovna ve Vochově"
+      },
+      {
+        "hodnota": "2 km",
+        "popis": "od Plzně"
+      }
     ]
   },
   "info": [
@@ -101,7 +128,6 @@
   "stary_bez_https": false,
   "domena": "kamenictvizoubek.cz",
   "problemy": [
-    "Na mobilu se nedá pohodlně číst (bez mobilní verze)",
     "© 2014 a poslední novinka z července 2014",
     "47 % v anketě na webu „nenašlo, co hledalo“",
     "Žádný poptávkový formulář, ceník bez cen"

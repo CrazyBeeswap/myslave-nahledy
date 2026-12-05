@@ -1,7 +1,7 @@
 {
   "theme": "kov",
   "barva": "#7A3B1C",
-  "firma": "Umělecké kovářství a zámečnictví Zlámalík",
+  "firma": "Kovářství Zlámalík",
   "znacka": "Z",
   "podtitul": "Brány, ploty, mříže a kované doplňky · Kunín u Nového Jičína",
   "claim": "umělecké kovářství a zámečnictví od roku 1992",
@@ -9,7 +9,11 @@
   "telefon": "732 933 272",
   "telefon_href": "+420732933272",
   "dalsi_telefony": [
-    {"kdo": "Pevná linka", "cislo": "556 749 718", "href": "+420556749718"}
+    {
+      "kdo": "Pevná linka",
+      "cislo": "556 749 718",
+      "href": "+420556749718"
+    }
   ],
   "email": "petrzlamalik@seznam.cz",
   "adresa": "Kunín 305, 742 53 Nový Jičín",
@@ -78,13 +82,34 @@
   "galerie_nadpis": "Z naší dílny",
   "galerie_text": "Ukázky bran, mříží, zábradlí a dalších kovaných prací pro zákazníky.",
   "galerie": [
-    {"foto": "https://ab3f844ac0.cbaul-cdnwnd.com/93501a4dc1f05edf703357446919e9a0/200000009-51fc852f6b-public/Brany_ploty_0014.jpg", "popis": "Kovaná brána"},
-    {"foto": "https://ab3f844ac0.cbaul-cdnwnd.com/93501a4dc1f05edf703357446919e9a0/200000011-4ad6d4bd11-public/Brany_ploty_0036.jpg", "popis": "Brána a plot"},
-    {"foto": "https://ab3f844ac0.cbaul-cdnwnd.com/93501a4dc1f05edf703357446919e9a0/200000431-4f37d50316-public/Mrize_0022.jpg", "popis": "Okenní mříž"},
-    {"foto": "https://ab3f844ac0.cbaul-cdnwnd.com/93501a4dc1f05edf703357446919e9a0/200001111-9266393608-public/Zabradli_0016.jpg", "popis": "Kované zábradlí"},
-    {"foto": "https://ab3f844ac0.cbaul-cdnwnd.com/93501a4dc1f05edf703357446919e9a0/200000869-6cc0c6dbaa-public/Stity_0005.JPG", "popis": "Vývěsní štít"},
-    {"foto": "https://ab3f844ac0.cbaul-cdnwnd.com/93501a4dc1f05edf703357446919e9a0/200000250-eda6aeea07-public/Drzaky_na_kvetiny_0001.jpg", "popis": "Držák na květiny"},
-    {"foto": "https://ab3f844ac0.cbaul-cdnwnd.com/93501a4dc1f05edf703357446919e9a0/200001145-6c0b56d056-public/Ostatni_0001.jpg", "popis": "Kovaná dekorace"}
+    {
+      "foto": "https://ab3f844ac0.cbaul-cdnwnd.com/93501a4dc1f05edf703357446919e9a0/200000009-51fc852f6b-public/Brany_ploty_0014.jpg",
+      "popis": "Kovaná brána"
+    },
+    {
+      "foto": "https://ab3f844ac0.cbaul-cdnwnd.com/93501a4dc1f05edf703357446919e9a0/200000011-4ad6d4bd11-public/Brany_ploty_0036.jpg",
+      "popis": "Brána a plot"
+    },
+    {
+      "foto": "https://ab3f844ac0.cbaul-cdnwnd.com/93501a4dc1f05edf703357446919e9a0/200000431-4f37d50316-public/Mrize_0022.jpg",
+      "popis": "Okenní mříž"
+    },
+    {
+      "foto": "https://ab3f844ac0.cbaul-cdnwnd.com/93501a4dc1f05edf703357446919e9a0/200001111-9266393608-public/Zabradli_0016.jpg",
+      "popis": "Kované zábradlí"
+    },
+    {
+      "foto": "https://ab3f844ac0.cbaul-cdnwnd.com/93501a4dc1f05edf703357446919e9a0/200000869-6cc0c6dbaa-public/Stity_0005.JPG",
+      "popis": "Vývěsní štít"
+    },
+    {
+      "foto": "https://ab3f844ac0.cbaul-cdnwnd.com/93501a4dc1f05edf703357446919e9a0/200000250-eda6aeea07-public/Drzaky_na_kvetiny_0001.jpg",
+      "popis": "Držák na květiny"
+    },
+    {
+      "foto": "https://ab3f844ac0.cbaul-cdnwnd.com/93501a4dc1f05edf703357446919e9a0/200001145-6c0b56d056-public/Ostatni_0001.jpg",
+      "popis": "Kovaná dekorace"
+    }
   ],
   "onas": {
     "foto": "https://ab3f844ac0.cbaul-cdnwnd.com/93501a4dc1f05edf703357446919e9a0/200001622-1ccd71dc77/Brany_ploty_0038.jpg",
@@ -95,15 +120,29 @@
       "Jsme vlastníky certifikované regionální značky Moravské Kravařsko. Naše práce najdete v Německu, Itálii, na Slovensku, ve Francii a v Polsku, ale také v USA a Kanadě."
     ],
     "fakta": [
-      {"hodnota": "1992", "popis": "založení"},
-      {"hodnota": "USA i Kanada", "popis": "kam až míří naše práce"},
-      {"hodnota": "Moravské Kravařsko", "popis": "regionální značka"}
+      {
+        "hodnota": "1992",
+        "popis": "založení"
+      },
+      {
+        "hodnota": "USA i Kanada",
+        "popis": "kam až míří naše práce"
+      },
+      {
+        "hodnota": "Moravské Kravařsko",
+        "popis": "regionální značka"
+      }
     ]
   },
   "info": [
     {
       "nadpis": "Otevírací doba",
-      "radky": [["Po–Pá", "7.00–11.00, 12.00–16.00"]]
+      "radky": [
+        [
+          "Po–Pá",
+          "7.00–11.00, 12.00–16.00"
+        ]
+      ]
     },
     {
       "nadpis": "Výstavy a předváděcí akce",
@@ -123,7 +162,11 @@
     "Něco jiného"
   ],
   "form_pole": [
-    {"label": "Předmět", "placeholder": "Např. posuvná brána", "full": true}
+    {
+      "label": "Předmět",
+      "placeholder": "Např. posuvná brána",
+      "full": true
+    }
   ],
   "form_placeholder": "Např. kovaná posuvná brána s brankou, šířka vjezdu cca 4 m…",
   "stary_web": "https://www.kovarstvizlamalik.cz/",
@@ -132,7 +175,6 @@
   "problemy": [
     "V poradně „Otázky a odpovědi“ je ruský spam",
     "Patička © 2011, výstavy končí rokem 2007",
-    "Na mobilu se nedá číst (bez mobilní verze)",
     "Na webu visí reklama Webnode „web zdarma“"
   ],
   "prinosy": [
