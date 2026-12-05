@@ -26,11 +26,14 @@ jobs:
       - uses: actions/checkout@v4
       - name: Které firmy
         id: s
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           if [ -n "${{ github.event.inputs.slugs }}" ]; then
             echo "list=${{ github.event.inputs.slugs }}" >> "$GITHUB_OUTPUT"
           else
-            list=$(jq -r '[.commits[] | (.added + .modified)[]] | map(select(test("^[^/]+/data\\.json$"))) | map(split("/")[0]) | unique | join(" ")' "$GITHUB_EVENT_PATH")
+            files=$(gh api "repos/${{ github.repository }}/compare/${{ github.event.before }}...${{ github.sha }}" --jq '.files[].filename' 2>/dev/null || ls */data.json)
+            list=$(printf '%s\n' $files | grep -E '^[^/]+/data\.json$' | cut -d/ -f1 | sort -u | tr '\n' ' ')
             echo "list=$list" >> "$GITHUB_OUTPUT"
           fi
       - uses: actions/setup-python@v5
