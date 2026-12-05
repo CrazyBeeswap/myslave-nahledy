@@ -1,0 +1,166 @@
+{
+  "theme": "kov",
+  "barva": "#B0440C",
+  "firma": "METAL Zámečnictví",
+  "znacka": "M",
+  "podtitul": "Zámečnictví a kovovýroba · Volyně",
+  "claim": "zakázková výroba ze železa a nerezu",
+  "popis": "Vrata a brány, nerezové zábradlí, schodiště, ocelové formy i jednoúčelové stroje na zakázku. METAL Zámečnictví s.r.o. z Volyně, zakázky ve Strakonicích, Vimperku, Prachaticích, Písku a okolí.",
+  "telefon": "702 026 897",
+  "telefon_href": "+420702026897",
+  "email": "info@metalzamecnictvi.cz",
+  "adresa": "Na Hrázi 706, 387 01 Volyně",
+  "provozovatel": "METAL Zámečnictví s.r.o.",
+  "ico": "26041553",
+  "rok": "2026",
+  "cta_horni": "Nezávazná poptávka",
+  "cta_mobil": "Poptat",
+  "hero": {
+    "eyebrow": "METAL Zámečnictví s.r.o. · Volyně",
+    "nadpis": "Zakázková výroba ze železa a <em>nerezu</em>",
+    "text": "Vyrobíme a namontujeme vrata a brány, zábradlí z nerezu i samonosná schodiště. Pro firmy děláme ocelové formy, jednoúčelové stroje a kusové obrábění na konvenčních strojích.",
+    "cta": "Poptat výrobu na míru",
+    "chips": [
+      "Výroba na míru",
+      "Železo i nerez",
+      "Kusové obrábění"
+    ],
+    "foto": "https://www.metalzamecnictvi.cz/img/82-56dd6cbde2688.jpg",
+    "foto_alt": "Z výroby METAL Zámečnictví ve Volyni",
+    "foto2": "https://www.metalzamecnictvi.cz/foto/5/full/28.jpg",
+    "badge_nadpis": "Volyně",
+    "badge_text": "Strakonicko, Prachaticko, Písecko"
+  },
+  "sluzby_nadpis": "Vyrobíme na míru, podle vašich představ",
+  "sluzby_text": "Od vjezdové brány po jednoúčelový stroj. Vše vyrobíme na míru a podle vašich přání. Rádi zpracujeme cenovou nabídku a poradíme.",
+  "sluzby": [
+    {
+      "nazev": "Vrata a brány",
+      "text": "Garážová a průmyslová vrata, brány s pojezdem i bez, plotové dílce ze železa a nerezu. Ovládání ručně nebo elektrickým pohonem.",
+      "foto": "https://www.metalzamecnictvi.cz/img/82-56dd6cc67e408.jpg"
+    },
+    {
+      "nazev": "Zábradlí z nerezu",
+      "text": "Zábradlí ke schodištím, na balkóny a terasy. Pomůžeme vybrat takové, které bude bezpečné a bude i dobře vypadat.",
+      "foto": "https://www.metalzamecnictvi.cz/img/82-56dd6cc932e4f.jpg"
+    },
+    {
+      "nazev": "Samonosná schodiště",
+      "text": "Konstrukce schodišť v nejrůznějších provedeních podle zadání.",
+      "foto": "https://www.metalzamecnictvi.cz/foto/5/full/28.jpg"
+    },
+    {
+      "nazev": "Ocelové formy",
+      "text": "Formy pro výrobu betonových prefabrikátů – tvárnic, obrubníků, dlažby nebo žlabů.",
+      "foto": "https://www.metalzamecnictvi.cz/img/82-56dd6ccc2be01.jpg"
+    },
+    {
+      "nazev": "Jednoúčelové stroje",
+      "text": "Stroje na montáž, tvarování, měření či lisování. Od návrhu po instalaci a zaškolení obsluhy.",
+      "foto": "https://www.metalzamecnictvi.cz/img/82-56dd6ccf5329a.jpg"
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Renovace strojů a strojních zařízení",
+      "Kusové obrábění na konvenčních strojích",
+      "Strojní součásti",
+      "Schůdky a plotové části"
+    ]
+  },
+  "galerie_nadpis": "Z naší výroby",
+  "galerie_text": "Ukázky zakázek z naší fotogalerie – od zábradlí a schodišť po formy a stroje.",
+  "galerie": [
+    {
+      "foto": "https://www.metalzamecnictvi.cz/foto/8/full/45.jpg",
+      "popis": "Zábradlí"
+    },
+    {
+      "foto": "https://www.metalzamecnictvi.cz/foto/5/full/29.jpg",
+      "popis": "Schodiště"
+    },
+    {
+      "foto": "https://www.metalzamecnictvi.cz/foto/3/full/10.jpg",
+      "popis": "Plotové části"
+    },
+    {
+      "foto": "https://www.metalzamecnictvi.cz/foto/9/full/01.jpg",
+      "popis": "Kovovýroba"
+    },
+    {
+      "foto": "https://www.metalzamecnictvi.cz/foto/1/full/01.jpg",
+      "popis": "Ocelové formy"
+    },
+    {
+      "foto": "https://www.metalzamecnictvi.cz/foto/2/full/01.jpg",
+      "popis": "Jednoúčelové stroje"
+    },
+    {
+      "foto": "https://www.metalzamecnictvi.cz/foto/4/full/01.jpg",
+      "popis": "Renovace strojů"
+    },
+    {
+      "foto": "https://www.metalzamecnictvi.cz/foto/7/full/01.jpg",
+      "popis": "Strojní součásti"
+    }
+  ],
+  "onas": {
+    "foto": "https://www.metalzamecnictvi.cz/img/82-56dd6cc0d18d8.jpg",
+    "nadpis": "Zámečnictví, kde vaše přání bereme vážně",
+    "odstavce": [
+      "V oblasti zámečnictví máme opravdu bohaté zkušenosti. Klademe velký důraz na kvalitu a precizní zpracování našich výrobků.",
+      "Rádi si vyslechneme a pokusíme se zrealizovat všechna vaše přání a požadavky. Na přání zpracujeme cenovou nabídku a poskytneme odborné poradenství."
+    ],
+    "fakta": [
+      {
+        "hodnota": "Železo",
+        "popis": "i nerez"
+      },
+      {
+        "hodnota": "12",
+        "popis": "měst v okolí, kde realizujeme"
+      },
+      {
+        "hodnota": "Na míru",
+        "popis": "každá zakázka"
+      }
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Kde realizujeme zakázky",
+      "odstavce": [
+        "Volyně, Strakonice, Vimperk, Prachatice, Vodňany, Písek, Horažďovice, Sušice, Kašperské Hory, Blatná, Protivín, Netolice a okolí."
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Napište nám, co potřebujete vyrobit",
+  "kontakt_text": "Stačí pár vět, rozměry nebo fotka. Rádi zpracujeme cenovou nabídku a poradíme s řešením.",
+  "form_moznosti": [
+    "Vrata, brána nebo plot",
+    "Zábradlí",
+    "Schodiště",
+    "Ocelové formy",
+    "Stroj nebo renovace stroje",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. posuvná brána s pohonem, šířka vjezdu cca 4 m…",
+  "stary_web": "https://www.metalzamecnictvi.cz/",
+  "stary_bez_https": false,
+  "domena": "metalzamecnictvi.cz",
+  "problemy": [
+    "Žádný poptávkový formulář",
+    "Fotky v galerii bez jediného popisku",
+    "Překlep už na úvodní stránce",
+    "E-mail jen na stránce Kontakty"
+  ],
+  "prinosy": [
+    "Poptávka jedním formulářem i s fotkou",
+    "Služby a fotky zakázek na první pohled",
+    "Pohodlně se čte na mobilu i počítači",
+    "Popsané ukázky práce, které prodávají"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

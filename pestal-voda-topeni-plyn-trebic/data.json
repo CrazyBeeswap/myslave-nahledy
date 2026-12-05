@@ -1,0 +1,155 @@
+{
+  "theme": "voda",
+  "barva": "#A32B2B",
+  "firma": "Peštál, s.r.o.",
+  "znacka": "P",
+  "podtitul": "Voda · topení · plyn · Třebíč",
+  "claim": "instalatérské práce – voda, topení, plyn, solární systémy",
+  "popis": "Peštál, s.r.o. z Třebíče od roku 1996 provádí vodoinstalace, topení, plynoinstalace a solární systémy. Revize a servis plynových zařízení, projektová dokumentace.",
+  "telefon": "603 830 719",
+  "telefon_href": "+420603830719",
+  "dalsi_telefony": [
+    {"kdo": "Technická a obchodní asistentka – Simona Bajgarová", "cislo": "775 558 901", "href": "+420775558901"},
+    {"kdo": "Kancelář", "cislo": "568 422 213", "href": "+420568422213"}
+  ],
+  "email": "pestal@vtpservis.cz",
+  "adresa": "Cyrilometodějská 593/28, 674 01 Třebíč",
+  "adresa_popis": "Kancelář v areálu JMP",
+  "provozovatel": "Peštál, s.r.o. – jednatel Jiří Peštál",
+  "ico": "29216290",
+  "rok": "2026",
+  "cta_horni": "Nezávazná poptávka",
+  "cta_mobil": "Poptat",
+  "hero": {
+    "eyebrow": "Peštál, s.r.o. · Třebíč",
+    "nadpis": "Voda, topení a plyn <em>od roku 1996</em>",
+    "text": "Instalatérské, topenářské a plynařské práce pro rodinné domy, obce, školy i firmy. Dodáme materiál, provedeme montáž, revize i servis a zpracujeme projektovou dokumentaci.",
+    "cta": "Poptat instalatérské práce",
+    "chips": [
+      "Od roku 1996",
+      "Oprávnění TIČR pro plyn",
+      "Dodavatel Zelená úsporám"
+    ],
+    "foto": "https://www.vtpservis.cz/gfx/reference/11.jpg",
+    "foto_alt": "Kotelna nad 50 kW – reference firmy Peštál",
+    "foto2": "https://www.vtpservis.cz/gfx/reference/51.jpg",
+    "badge_nadpis": "Třebíč",
+    "badge_text": "Návštěva na místě po dohodě"
+  },
+  "sluzby_nadpis": "Co pro vás uděláme",
+  "sluzby_text": "Dodávka materiálu, montáž, revize i servis – od rozvodů vody po kotelnu a solární ohřev.",
+  "sluzby": [
+    {
+      "nazev": "Voda a kanalizace",
+      "text": "Vodoinstalace, přípojky, ležatá kanalizace, odpady, zařizovací předměty, úprava vody a ohřev TUV.",
+      "foto": "https://www.vtpservis.cz/gfx/reference/71.jpg"
+    },
+    {
+      "nazev": "Topení a kotelny",
+      "text": "Ústřední a podlahové vytápění, kotle a kotelny, teplovzdušné a sálavé vytápění, regulace topení.",
+      "foto": "https://www.vtpservis.cz/gfx/reference/41.jpg"
+    },
+    {
+      "nazev": "Plyn, revize a servis",
+      "text": "Domovní a průmyslové plynovody, dopojení plynových kotlů, revize, servis a opravy plynových spotřebičů.",
+      "foto": "https://www.vtpservis.cz/gfx/reference/01.jpg"
+    },
+    {
+      "nazev": "Solární systémy",
+      "text": "Dodávka a proškolená montáž solárních kolektorů pro ohřev vody. Jsme v seznamu odborných dodavatelů programu Zelená úsporám.",
+      "foto": "https://www.vtpservis.cz/gfx/reference/51.jpg"
+    },
+    {
+      "nazev": "Projektová dokumentace",
+      "text": "Zpracování projektové dokumentace a poradenství k instalacím vody, topení a plynu."
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Centrální vysavače",
+      "Krby, kouřovody a vložkování komínů",
+      "Čerpadla a odvodňovací systémy",
+      "Drobná elektroinstalace",
+      "Zednické a obkladačské práce"
+    ]
+  },
+  "galerie_nadpis": "Z našich zakázek",
+  "galerie_text": "Kotelny, rozvody, podlahové topení i solární ohřev – fotky z prací pro naše zákazníky.",
+  "galerie": [
+    {"foto": "https://www.vtpservis.cz/gfx/reference/11.jpg", "popis": "Kotelna nad 50 kW"},
+    {"foto": "https://www.vtpservis.cz/gfx/reference/01.jpg", "popis": "Dopojení plynových kotlů"},
+    {"foto": "https://www.vtpservis.cz/gfx/reference/41.jpg", "popis": "Podlahové topení"},
+    {"foto": "https://www.vtpservis.cz/gfx/reference/51.jpg", "popis": "Solární ohřev TUV"},
+    {"foto": "https://www.vtpservis.cz/gfx/reference/61.jpg", "popis": "Sprchy a sauna"},
+    {"foto": "https://www.vtpservis.cz/gfx/reference/21.jpg", "popis": "Ležatá kanalizace"},
+    {"foto": "https://www.vtpservis.cz/gfx/reference/31.jpg", "popis": "Parovod"},
+    {"foto": "https://www.vtpservis.cz/gfx/reference/12.jpg", "popis": "Kotelna nad 50 kW"}
+  ],
+  "onas": {
+    "foto": "https://www.vtpservis.cz/gfx/reference/13.jpg",
+    "nadpis": "Třebíčská firma s praxí od roku 1996",
+    "odstavce": [
+      "Peštál, s.r.o. poskytuje služby v oboru voda, topení a plyn od roku 1996. Vznikla osamostatněním firmy Peštál - Vejtasa, spol. s r.o. Majitelem a jednatelem je Jiří Peštál.",
+      "Pracovali jsme pro rodinné domy, obce, školy, sportovní haly i firmy – mimo jiné pro výjezdové stanoviště ZZS kraje Vysočina, TJ Spartak Třebíč, Hotel Dukla ve Vyškově nebo kostel Povýšení sv. Kříže v Jihlavě.",
+      "Navštívit nás můžete v kanceláři na Cyrilometodějské ulici v Třebíči (areál JMP), nebo po dohodě přijedeme přímo na místo."
+    ],
+    "fakta": [
+      {"hodnota": "1996", "popis": "v oboru od roku"},
+      {"hodnota": "8", "popis": "zaměstnanců"},
+      {"hodnota": "TIČR", "popis": "oprávnění pro plynová zařízení"}
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Oprávnění a certifikace",
+      "odstavce": [
+        "Oprávnění k montáži a opravám vyhrazených plynových zařízení (TIČR).",
+        "Zápis v seznamu odborných dodavatelů programu Zelená úsporám.",
+        "Zapsáni v obchodním rejstříku u Krajského soudu v Brně, oddíl C, vložka 66334."
+      ]
+    },
+    {
+      "nadpis": "Značky, se kterými pracujeme",
+      "odstavce": [
+        "Mimo jiné Vaillant, Protherm, Baxi, Viessmann, Dakon, Atmos, Ferroli, Regulus, Dražice, Grundfos, Wilo, Jika, Ravak, Grohe, Kludi, Laufen, Heimeier, Wavin-Osma, Pipelife, Ekoplastik a další."
+      ]
+    },
+    {
+      "nadpis": "Fakturační údaje",
+      "radky": [
+        ["IČ", "29216290"],
+        ["DIČ", "CZ29216290"],
+        ["Číslo účtu", "236676656/0300"]
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Napište nám, co potřebujete",
+  "kontakt_text": "Popište zakázku pár větami. Ozveme se vám a domluvíme se na návštěvě přímo na místě.",
+  "form_moznosti": [
+    "Voda a kanalizace",
+    "Topení, kotel, kotelna",
+    "Plyn – montáž, revize, servis",
+    "Solární systém",
+    "Projektová dokumentace",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. výměna plynového kotle v rodinném domě, Třebíč…",
+  "stary_web": "https://www.vtpservis.cz/",
+  "stary_bez_https": false,
+  "domena": "vtpservis.cz",
+  "problemy": [
+    "Telefon ani e-mail nejsou na úvodní stránce",
+    "Chybí poptávkový formulář",
+    "Fotky zakázek jen jako malé náhledy v referencích",
+    "Žádné datum ani novinky – nevíte, co je aktuální"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Telefon a poptávka hned na první obrazovce",
+    "Fotky vašich zakázek na první pohled",
+    "Služby, reference a oprávnění přehledně"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

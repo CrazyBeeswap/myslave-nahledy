@@ -1,0 +1,178 @@
+{
+  "theme": "stavby",
+  "barva": "#A63D24",
+  "firma": "Střechy Novák",
+  "znacka": "N",
+  "podtitul": "Pokrývačství a klempířství · Chotoviny u Tábora",
+  "claim": "pokrývačské, klempířské a tesařské práce",
+  "popis": "Nové střechy, opravy a rekonstrukce, klempířské prvky i tesařské práce. Pavel Novák, Chotoviny u Tábora – Tábor, Jindřichův Hradec, Benešov, Milevsko a Praha.",
+  "telefon": "606 893 136",
+  "telefon_href": "+420606893136",
+  "email": "pnovak74@volny.cz",
+  "adresa": "Hlinická 74, 391 37 Chotoviny",
+  "provozovatel": "Pavel Novák",
+  "ico": "69093393",
+  "rok": "2026",
+  "cta_horni": "Nezávazná poptávka",
+  "cta_mobil": "Poptat",
+  "hero": {
+    "eyebrow": "Pokrývačství a klempířství Pavel Novák",
+    "nadpis": "Nová střecha i oprava <em>od krovu po okap</em>",
+    "text": "Pokládáme nové i tradiční střešní krytiny, opravujeme a rekonstruujeme šikmé střechy a klempířské prvky vyrábíme sami. Pracujeme na Táborsku, Benešovsku, Jindřichohradecku i v Praze.",
+    "cta": "Poptat střechu",
+    "chips": [
+      "Poradenství zdarma",
+      "Pokrývači, klempíři i tesaři",
+      "Doprava a odvoz krytiny"
+    ],
+    "foto": "https://www.novak-strechy.cz/img/velke/1212-st-echy-003.JPG",
+    "foto_alt": "Střecha, kterou realizovaly Střechy Novák",
+    "foto2": "https://www.novak-strechy.cz/img/velke/strechy-200911-108.jpg",
+    "badge_nadpis": "Chotoviny u Tábora",
+    "badge_text": "Tábor, J. Hradec, Benešov, Milevsko, Praha"
+  },
+  "sluzby_nadpis": "Všechno kolem střechy",
+  "sluzby_text": "Od výběru krytiny přes krov a klempířinu až po odvoz staré střechy. Ještě před potvrzením spolupráce vám zdarma poradíme, jakou krytinu zvolit a jak postupovat.",
+  "sluzby": [
+    {
+      "nazev": "Nové střešní krytiny",
+      "text": "Pokládka nových i tradičních krytin od různých výrobců – Bramac, Tondach, Cembrit, KM Beta, Lindab, Ranilla a další.",
+      "foto": "https://www.novak-strechy.cz/img/velke/strechy-2008-016.jpg"
+    },
+    {
+      "nazev": "Opravy a rekonstrukce střech",
+      "text": "Opravy a rekonstrukce šikmých střech včetně demontáže staré krytiny a jejího odvozu, oprav krovů, zateplení a nátěrů.",
+      "foto": "https://www.novak-strechy.cz/img/velke/strechy-2008-022.jpg"
+    },
+    {
+      "nazev": "Klempířské práce",
+      "text": "Výroba a montáž klempířských prvků z různých materiálů, oplechování fasád a střech, lemování komínů i ozdobné prvky.",
+      "foto": "https://www.novak-strechy.cz/img/velke/klemp_1.jpg"
+    },
+    {
+      "nazev": "Tesařské práce",
+      "text": "Stavba nových i oprava stávajících střech s našimi zkušenými tesaři. Stavíme nové krovy a pokládáme dřevěné šindele."
+    },
+    {
+      "nazev": "Autodoprava",
+      "text": "Doprava materiálu autem s hydraulickou rukou, po dohodě odvoz staré krytiny a přistavení kontejneru.",
+      "foto": "https://www.novak-strechy.cz/img/velke/unor-2009-049.jpg"
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Montáž střešních oken Velux a Fakro",
+      "Zateplení a nátěry střech",
+      "Drobnější zednické práce",
+      "Práce s vysokozdvižnou plošinou"
+    ]
+  },
+  "galerie_nadpis": "Ukázky naší práce",
+  "galerie_text": "Střechy a klempířské práce, které jsme realizovali pro zákazníky.",
+  "galerie": [
+    {
+      "foto": "https://www.novak-strechy.cz/img/velke/1212-st-echy-004.JPG",
+      "popis": "Realizace střechy"
+    },
+    {
+      "foto": "https://www.novak-strechy.cz/img/velke/1212-st-echy-005.JPG",
+      "popis": "Realizace střechy"
+    },
+    {
+      "foto": "https://www.novak-strechy.cz/img/velke/pokr_8.jpg",
+      "popis": "Pokrývačské práce"
+    },
+    {
+      "foto": "https://www.novak-strechy.cz/img/velke/071.jpg",
+      "popis": "Pokrývačské práce"
+    },
+    {
+      "foto": "https://www.novak-strechy.cz/img/velke/klemp_2.jpg",
+      "popis": "Klempířské práce"
+    },
+    {
+      "foto": "https://www.novak-strechy.cz/img/velke/strechy-200911-074.jpg",
+      "popis": "Klempířské práce"
+    },
+    {
+      "foto": "https://www.novak-strechy.cz/img/velke/klemp_3.jpg",
+      "popis": "Klempířské práce"
+    },
+    {
+      "foto": "https://www.novak-strechy.cz/img/velke/unor-2009-050.jpg",
+      "popis": "Autodoprava"
+    }
+  ],
+  "onas": {
+    "foto": "https://www.novak-strechy.cz/img/velke/1212-st-echy-005.JPG",
+    "nadpis": "Spolehliví řemeslníci a osvědčené postupy",
+    "odstavce": [
+      "Zaměstnáváme spolehlivé a zručné řemeslníky, používáme kvalitní a osvědčené materiály i postupy a zaručujeme dobře odvedenou práci.",
+      "Rádi vám ještě před potvrzením spolupráce zdarma poradíme, jaký typ střešní krytiny zvolit a jak při stavbě či rekonstrukci střechy postupovat."
+    ],
+    "fakta": [
+      {
+        "hodnota": "Zdarma",
+        "popis": "poradenství před zakázkou"
+      },
+      {
+        "hodnota": "3 řemesla",
+        "popis": "pokrývači, klempíři, tesaři"
+      },
+      {
+        "hodnota": "Vlastní auto",
+        "popis": "s hydraulickou rukou"
+      }
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Kde pracujeme",
+      "odstavce": [
+        "Sídlíme v Chotovinách u Tábora. Zakázky přijímáme hlavně v oblasti Tábor – Jindřichův Hradec – Benešov – Milevsko – Praha a okolí."
+      ]
+    },
+    {
+      "nadpis": "Projekt spolufinancovaný EU",
+      "odstavce": [
+        "Za podpory Evropské unie jsme pořídili ohýbací stroj, rotační nůžky a užitkové vozidlo. Díky tomu pracujeme rychleji a efektivněji."
+      ]
+    },
+    {
+      "nadpis": "Nabídka práce",
+      "odstavce": [
+        "Přijmu klempíře a pomocného dělníka."
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Napište nám nebo zavolejte",
+  "kontakt_text": "Popište, co potřebujete, a domluvíme se na prohlídce. Poradenství je samozřejmě zdarma.",
+  "form_moznosti": [
+    "Nová střecha nebo krytina",
+    "Oprava či rekonstrukce střechy",
+    "Klempířské prvky, okapy",
+    "Tesařské práce, krov",
+    "Střešní okna",
+    "Doprava, odvoz, kontejner",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. rekonstrukce střechy rodinného domu, cca 150 m², výměna krytiny a okapů…",
+  "stary_web": "http://www.novak-strechy.cz/",
+  "stary_bez_https": true,
+  "domena": "novak-strechy.cz",
+  "problemy": [
+    "Úvodní stránka bez HTTPS – „Nezabezpečeno“",
+    "Chybí poptávkový formulář, jen telefon a e-mail",
+    "Rubrika Novinky neobsahuje žádné novinky",
+    "Stránka Autodoprava bez textu, na webu překlepy"
+  ],
+  "prinosy": [
+    "Zabezpečené HTTPS, bez varování",
+    "Poptávkový formulář přímo na webu",
+    "Vaše realizace střech na první pohled",
+    "Všechny služby a oblasti přehledně na jednom místě"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

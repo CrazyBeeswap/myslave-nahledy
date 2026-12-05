@@ -1,0 +1,176 @@
+{
+  "theme": "remeslo",
+  "barva": "#7A3E1D",
+  "firma": "Truhlářství Petr Stropnický",
+  "znacka": "S",
+  "podtitul": "Nábytek na míru · Strakonice",
+  "claim": "výroba nábytku na míru, návrh a montáž",
+  "popis": "Kuchyně, obývací pokoje, skříně, schody i pergoly na míru od truhláře Petra Stropnického ze Strakonic. Návrh, cenová kalkulace, výroba, doprava i montáž.",
+  "telefon": "728 755 966",
+  "telefon_href": "+420728755966",
+  "email": "firma@truhlarstvi-stropnicky.cz",
+  "adresa": "Zadní Zborovice 5, 386 01 Strakonice",
+  "adresa_popis": "Provozovna",
+  "provozovatel": "Petr Stropnický",
+  "ico": "",
+  "rok": "2026",
+  "cta_horni": "Nezávazná poptávka",
+  "cta_mobil": "Poptat",
+  "hero": {
+    "eyebrow": "Truhlářství Petr Stropnický",
+    "nadpis": "Nábytek na míru <em>ze Strakonic</em>",
+    "text": "Zařizujeme interiéry rodinných domů, bytů i firem – kuchyně, obývací pokoje, ložnice, vestavěné skříně a schody. Venku stavíme pergoly, zahradní domky a zástřeší teras.",
+    "cta": "Poptat nábytek na míru",
+    "chips": [
+      "Návrh a cenová kalkulace",
+      "Interiéry i exteriéry",
+      "Doprava a montáž"
+    ],
+    "foto": "https://www.truhlarstvi-stropnicky.cz/images/200001178-5b9ea5c988-public/Fotografie-0001.jpg?s3=1",
+    "foto_alt": "Kuchyně na míru od Truhlářství Petr Stropnický",
+    "foto2": "https://www.truhlarstvi-stropnicky.cz/images/200001475-ed91aef85a-public/IMG_2128.JPG?s3=1",
+    "badge_nadpis": "Zadní Zborovice",
+    "badge_text": "Provozovna u Strakonic"
+  },
+  "sluzby_nadpis": "Od návrhu po montáž",
+  "sluzby_text": "S vaším návrhem probereme konstrukci a materiál, nebo návrh připravíme podle vašeho zadání. Po cenové nabídce se rozhodnete, jestli ještě něco upravit, nebo začít vyrábět.",
+  "sluzby": [
+    {
+      "nazev": "Návrh a cenová kalkulace",
+      "text": "Grafický návrh s technickou specifikací a cenovou nabídkou. Máte vlastní nákres? Probereme konstrukci a doporučíme vhodný materiál.",
+      "foto": "https://d958874de6.clvaw-cdnwnd.com/2c99c5ca663f843de701735fc4436d5d/200002247-0de560ee00/kuchyn%C4%9B.jpg"
+    },
+    {
+      "nazev": "Kuchyně a jídelny",
+      "text": "Kuchyně a jídelny vyrobené podle dohodnutého návrhu, z moderních materiálů i z masivu.",
+      "foto": "https://www.truhlarstvi-stropnicky.cz/images/200000577-74994768d4-public/Fotografie-0066.jpg?s3=1"
+    },
+    {
+      "nazev": "Obývací pokoje, ložnice a skříně",
+      "text": "Obývací stěny, postele, komody, pracovní stoly a vestavěné skříně do domů i bytů.",
+      "foto": "https://www.truhlarstvi-stropnicky.cz/images/200002487-c5d4bc7a39-public/P1010074.JPG?s3=1"
+    },
+    {
+      "nazev": "Pergoly a exteriéry",
+      "text": "Pergoly, zahradní domky a zástřeší teras.",
+      "foto": "https://www.truhlarstvi-stropnicky.cz/images/200002057-dcd48dec8b-public/Fotografie-0207.jpg?s3=1"
+    },
+    {
+      "nazev": "Doprava a montáž",
+      "text": "Hotový nábytek dovezeme a namontujeme v dohodnutém termínu. Smontujeme i nábytek koupený v obchodním řetězci – levně a bez starostí."
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Dveře a schody",
+      "Stoly",
+      "Obchody, kanceláře a laboratoře",
+      "Montáž nábytku z obchodních řetězců"
+    ]
+  },
+  "galerie_nadpis": "Ukázky naší práce",
+  "galerie_text": "Výběr z realizací – kuchyně, skříně, obývací pokoje, schody i exteriéry.",
+  "galerie": [
+    {
+      "foto": "https://www.truhlarstvi-stropnicky.cz/images/200001178-5b9ea5c988-public/Fotografie-0001.jpg?s3=1",
+      "popis": "Kuchyně na míru"
+    },
+    {
+      "foto": "https://www.truhlarstvi-stropnicky.cz/images/200000577-74994768d4-public/Fotografie-0066.jpg?s3=1",
+      "popis": "Kuchyně a jídelna"
+    },
+    {
+      "foto": "https://www.truhlarstvi-stropnicky.cz/images/200002681-48bfb49b90-public/IMG_8445.JPG?s3=1",
+      "popis": "Kuchyně"
+    },
+    {
+      "foto": "https://www.truhlarstvi-stropnicky.cz/images/200001475-ed91aef85a-public/IMG_2128.JPG?s3=1",
+      "popis": "Skříň na míru"
+    },
+    {
+      "foto": "https://www.truhlarstvi-stropnicky.cz/images/200002487-c5d4bc7a39-public/P1010074.JPG?s3=1",
+      "popis": "Obývací pokoj"
+    },
+    {
+      "foto": "https://d958874de6.clvaw-cdnwnd.com/2c99c5ca663f843de701735fc4436d5d/system_preview_detail_200000130-53fbb54f54-public/schody%20026.jpg",
+      "popis": "Schody"
+    },
+    {
+      "foto": "https://www.truhlarstvi-stropnicky.cz/images/200002057-dcd48dec8b-public/Fotografie-0207.jpg?s3=1",
+      "popis": "Exteriér"
+    }
+  ],
+  "onas": {
+    "foto": "https://www.truhlarstvi-stropnicky.cz/images/200002681-48bfb49b90-public/IMG_8445.JPG?s3=1",
+    "nadpis": "Kvalitní výroba a poctivá montáž",
+    "odstavce": [
+      "Zařizujeme interiéry rodinných domů a bytů, ale i obchody, kanceláře a laboratoře. Venku stavíme pergoly, zahradní domky a zástřeší teras.",
+      "Pracujeme s moderními materiály – LTD, lakovanou MDF a dýhovanými deskami – i s tradičním masivem. Zakládáme si na vysoké kvalitě výroby a montáže, zodpovědném přístupu, seriózním jednání a rozumné ceně."
+    ],
+    "fakta": [
+      {
+        "hodnota": "Masiv i LTD",
+        "popis": "tradiční i moderní materiály"
+      },
+      {
+        "hodnota": "Návrh",
+        "popis": "s cenovou nabídkou předem"
+      },
+      {
+        "hodnota": "Termín",
+        "popis": "dodržíme dohodnutý plán"
+      }
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Materiály",
+      "odstavce": [
+        "LTD, lakovaná MDF, dýhované desky i masiv."
+      ]
+    },
+    {
+      "nadpis": "Adresy",
+      "radky": [
+        ["Provozovna", "Zadní Zborovice 5, 386 01 Strakonice"],
+        ["Soukromá adresa", "P. Bezruče 639, 386 01 Strakonice"]
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Napište nám, co potřebujete",
+  "kontakt_text": "Popište, co chcete vyrobit, nebo pošlete vlastní nákres. Probereme řešení a připravíme cenovou nabídku.",
+  "form_moznosti": [
+    "Kuchyně nebo jídelna",
+    "Obývací pokoj, ložnice, skříně",
+    "Dveře, schody, stoly",
+    "Pergola nebo exteriér",
+    "Montáž nábytku",
+    "Něco jiného"
+  ],
+  "form_pole": [
+    {
+      "label": "Předmět",
+      "placeholder": "Např. kuchyň na míru",
+      "full": true
+    }
+  ],
+  "form_placeholder": "Např. kuchyň do tvaru L, cca 3 × 2 m, lakovaná MDF…",
+  "stary_web": "https://www.truhlarstvi-stropnicky.cz/home/",
+  "stary_bez_https": false,
+  "domena": "truhlarstvi-stropnicky.cz",
+  "problemy": [
+    "Na mobilu se zobrazuje zmenšeně (chybí mobilní verze)",
+    "V patičce © 2011, poslední novinka je z roku 2016",
+    "Google nemá popis webu, fotky jsou bez popisků",
+    "Formulář chce po zákazníkovi opisovat kód"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Fotky realizací velké a přehledné",
+    "Poptávka na pár kliknutí, bez opisování kódu",
+    "Aktuální vzhled, který působí důvěryhodně"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

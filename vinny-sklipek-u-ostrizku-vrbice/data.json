@@ -1,0 +1,225 @@
+{
+  "theme": "remeslo",
+  "barva": "#6D1F35",
+  "firma": "Vinný sklípek u Ostřížků",
+  "znacka": "O",
+  "podtitul": "Ubytování ve vinném sklepě · Vrbice",
+  "claim": "ubytování ve vinném sklepě a degustace vín",
+  "popis": "Celý vinný sklep ve Vrbici na jižní Moravě až pro 8 osob. Podzemní vinotéka s více než 100 lahvemi, presúz s krbem a degustace s moravským pohoštěním.",
+  "telefon": "777 340 978",
+  "telefon_href": "+420777340978",
+  "email": "info@uostrizku.cz",
+  "adresa": "Na sklepách 446, 691 09 Vrbice",
+  "adresa_popis": "Sklep asi 150 m pod restaurací na kruhovém objezdu, u parkoviště nad sklepem",
+  "provozovatel": "Václav Vyhňák",
+  "ico": "72378581",
+  "rok": "2026",
+  "cta_horni": "Zeptat se na termín",
+  "cta_mobil": "Rezervovat",
+  "hero": {
+    "eyebrow": "Vinný sklípek u Ostřížků · Vrbice",
+    "nadpis": "Spaní přímo <em>nad vinným sklepem</em>",
+    "text": "Pronajměte si celý vinný sklep ve Vrbici až pro 8 osob. V podzemní vinotéce čeká přes 100 lahví a koštovat můžete po celý pobyt – víno zaplatíte až při odjezdu.",
+    "cta": "Zeptat se na volný termín",
+    "chips": [
+      "Celý objekt až pro 8 osob",
+      "Přes 100 lahví, min. 15 odrůd",
+      "Presúz s lisem z roku 1871"
+    ],
+    "foto": "https://www.uostrizku.cz/images/gal_11_Presuz.JPG",
+    "foto_alt": "Degustační místnost (presúz) ve sklípku u Ostřížků",
+    "foto2": "https://www.uostrizku.cz/images/gal_8_Sklipek_U_Ostrizku.jpg",
+    "badge_nadpis": "Vrbice · Modré hory",
+    "badge_text": "asi 15 km od dálnice D2"
+  },
+  "sluzby_nadpis": "Sklep, víno a moravské pohoštění",
+  "sluzby_text": "Celý objekt je během pobytu jen váš – včetně degustační místnosti a podzemní vinotéky s posezením.",
+  "sluzby": [
+    {
+      "nazev": "Ubytování ve vinném sklepě",
+      "text": "Podkrovní apartmán se 4 lůžky ve dvou pokojích a 2 přistýlkami, v přízemí malý dvoulůžkový pokoj. Dvě koupelny, kuchyňský kout, TV, DVD a wi-fi zdarma. Nekuřácký objekt.",
+      "foto": "https://www.uostrizku.cz/images/gal_22_P1110477.jpg"
+    },
+    {
+      "nazev": "Degustace s pohoštěním",
+      "text": "Čtyři menu od dvouhodinového koštu až po celovečerní posezení s teplou večeří a domácími pálenkami. Ve Vrbici až pro 20 osob a dalších 15 v podzemí.",
+      "foto": "https://www.uostrizku.cz/images/gal_11_P1040202.JPG"
+    },
+    {
+      "nazev": "Vinotéka a posezení v podzemí",
+      "text": "Více než 100 lahví nejméně 15 odrůd od nás i od jiných vinařů. Ochutnávejte po celý pobyt a při odjezdu zaplaťte jen to, co jste vypili nebo si odvážíte.",
+      "foto": "https://www.uostrizku.cz/images/gal_12_P1040672.JPG"
+    },
+    {
+      "nazev": "Naše rodinné víno",
+      "text": "Selská, suchá a přírodní vína bez chemických přísad a stabilizátorů. Většina zraje ve starých akátových a dubových sudech.",
+      "foto": "https://www.uostrizku.cz/images/gal_5_nas_vinohrad_na_jare.jpg"
+    },
+    {
+      "nazev": "Snídaně pro hosty",
+      "text": "Po domluvě za 130 Kč na osobu: obložená mísa, domácí marmeláda a pomazánka, pečivo, káva, čaj a džus.",
+      "foto": "https://www.uostrizku.cz/images/gal_23_IMG_20160528_073024.jpg"
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Sklep v sousedních Bořeticích – posezení mezi sudy",
+      "Terasa s posezením a venkovním grilem",
+      "Krb, dřevo po domluvě zdarma",
+      "Parkování pro 3 auta a úschova kol"
+    ]
+  },
+  "postup_nadpis": "Jak probíhá degustace",
+  "postup_text": "Vinař je s vámi u koštu, pak už je sklep celý váš.",
+  "postup": [
+    {
+      "nazev": "Přivítání a ubytování",
+      "text": "Ubytujete se přímo nad sklepem, kde máte po celý pobyt k dispozici celý objekt."
+    },
+    {
+      "nazev": "Teplá večeře",
+      "text": "Podle zvoleného menu společná večeře – guláš, pečené kuře, řízek nebo jitrnice s jelitem."
+    },
+    {
+      "nazev": "Degustace s vinařem",
+      "text": "Košt vín v podzemí za přítomnosti vinaře, s povídáním o odrůdách a ročnících."
+    },
+    {
+      "nazev": "Posezení dle libosti",
+      "text": "Vinař připraví vína a dál už pokračujete sami – u krbu nebo dole v podzemí."
+    }
+  ],
+  "galerie_nadpis": "Podívejte se k nám do sklepa",
+  "galerie_text": "Sklípek, presúz s krbem, vinotéka v podzemí i sklep v Bořeticích, kde víno zraje.",
+  "galerie": [
+    {
+      "foto": "https://www.uostrizku.cz/images/gal_8_Sklipek_U_Ostrizku.jpg",
+      "popis": "Náš sklípek"
+    },
+    {
+      "foto": "https://www.uostrizku.cz/images/gal_29_IMG_20191010_102950.jpg",
+      "popis": "Posezení v podzemí"
+    },
+    {
+      "foto": "https://www.uostrizku.cz/images/gal_11_Presuz2.JPG",
+      "popis": "Degustační místnost – presúz"
+    },
+    {
+      "foto": "https://www.uostrizku.cz/images/gal_12_P1040673.JPG",
+      "popis": "Vinotéka"
+    },
+    {
+      "foto": "https://www.uostrizku.cz/images/gal_30_IMG_20210811_072106.jpg",
+      "popis": "Vinný sklep v Bořeticích"
+    },
+    {
+      "foto": "https://www.uostrizku.cz/images/gal_8_Terasa.JPG",
+      "popis": "Terasa"
+    },
+    {
+      "foto": "https://www.uostrizku.cz/images/gal_22_P1110473.jpg",
+      "popis": "Pokoj v přízemí"
+    },
+    {
+      "foto": "https://www.uostrizku.cz/images/gal_5_hrozen_v_kvetnu.jpg",
+      "popis": "Náš vinohrad v květnu"
+    }
+  ],
+  "onas": {
+    "foto": "https://www.uostrizku.cz/images/gal_30_IMG_20210811_072138.jpg",
+    "nadpis": "Malé rodinné vinařství, víno je náš koníček",
+    "odstavce": [
+      "Obhospodařujeme 7 odrůd na zhruba 1 300 hlavách vinic, asi pětinu hroznů kupujeme od rodiny a známých. Víno se vyrábí a zraje v našem sklepě v sousedních Bořeticích.",
+      "Děláme selská, suchá a přírodní vína bez chemických přísad, konzervantů a stabilizátorů, s minimem SO2. Většina zraje ve starých akátových a dubových sudech, část bílých v demižonech a nerezu. Sladká vína nepodáváme."
+    ],
+    "fakta": [
+      {
+        "hodnota": "1871",
+        "popis": "rok výroby lisu v presúzu"
+      },
+      {
+        "hodnota": "100+",
+        "popis": "lahví ve vinotéce"
+      },
+      {
+        "hodnota": "7",
+        "popis": "odrůd ve vlastní vinici"
+      }
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Ceník ubytování (celý objekt)",
+      "odstavce": [
+        "Celý objekt jen pro vás: 6 lůžek + 2 přistýlky, lůžkoviny a ručníky v ceně. Elektřina 8 Kč/kWh, poplatek obci 25 Kč za osobu a noc.",
+        "K týdennímu pobytu dostanete karton vína (6 lahví)."
+      ],
+      "radky": [
+        ["Týden (sobota–sobota)", "14 000 Kč"],
+        ["2 noci (víkend, 6 osob)", "7 000 Kč"],
+        ["3 noci", "8 500 Kč"],
+        ["4 noci", "10 000 Kč"],
+        ["5 nocí", "11 500 Kč"],
+        ["6 nocí", "13 000 Kč"],
+        ["Přistýlka", "350 Kč / noc"]
+      ]
+    },
+    {
+      "nadpis": "Degustační menu",
+      "odstavce": [
+        "Každé menu upravíme podle vašich přání. V sezoně i burčák."
+      ],
+      "radky": [
+        ["Menu č. 1 – košt cca 2 hodiny, min. 6 odrůd", "300 Kč / os."],
+        ["Menu č. 2 – celovečerní posezení (6 hodin)", "700 Kč / os."],
+        ["Menu č. 3 – jako č. 2 + teplá večeře", "850 Kč / os."],
+        ["Menu č. 4 – 7 hodin, starší vína, pálenky, kachna, 2 láhve s sebou", "1 200 Kč / os."],
+        ["Snídaně po domluvě", "130 Kč / os."]
+      ]
+    },
+    {
+      "nadpis": "Podmínky pobytu",
+      "odstavce": [
+        "Minimální délka pobytu jsou 2 noci (kromě pobytů s degustací). Minimální cena za objekt je 2 500 Kč za noc v pracovní dny a 3 500 Kč o víkendu.",
+        "V hlavní sezóně (červen–srpen) upřednostňujeme týdenní pobyty. Při rezervaci se platí záloha 50 %, doplatek nejpozději týden před příjezdem.",
+        "Topí se přímotopy a krbem, který vytopí celý objekt – dřevo je zdarma. Po 22. hodině prosíme venku o noční klid kvůli sousedům."
+      ]
+    },
+    {
+      "nadpis": "Naše vína – ročník 2023",
+      "radky": [
+        ["Bílá", "Chardonnay, Hibernal, Müller Thurgau, Neuburské, Veltlínské zelené, Ryzlink vlašský, Pálava"],
+        ["Růžová", "Rosé"],
+        ["Červená", "Modrý Portugal, Cabernet Moravia, CM Barrique, Frankovka a starší červená vína"]
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Zeptejte se na volný termín",
+  "kontakt_text": "Napište, kdy byste chtěli přijet, na kolik nocí a kolik vás bude. Případně jaké degustační menu vás láká.",
+  "form_moznosti": [
+    "Víkendový pobyt",
+    "Týdenní pobyt",
+    "Degustace s pohoštěním",
+    "Pobyt s degustací",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. 3 noci od pátku 12. 6., 6 osob, k tomu menu č. 2…",
+  "stary_web": "https://www.uostrizku.cz/",
+  "stary_bez_https": false,
+  "domena": "uostrizku.cz",
+  "problemy": [
+    "V patičce pořád © 2012, web působí opuštěně",
+    "Pro Google chybí popis stránek (meta description)",
+    "Mezi partnery odkazy na obuv a dveře",
+    "Galerie jen z malých náhledů rozházených po albech"
+  ],
+  "prinosy": [
+    "Pohodlně se čte i rezervuje z mobilu",
+    "Ceník a degustační menu na první pohled",
+    "Velké fotky sklepa, vinotéky a pokojů",
+    "Moderní vzhled, který láká na víkend u vína"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

@@ -1,0 +1,175 @@
+{
+  "theme": "remeslo",
+  "barva": "#8A1818",
+  "firma": "Řeznictví a uzenářství u Brožů",
+  "znacka": "B",
+  "podtitul": "Maso a uzeniny z vlastní výroby · Trnava u Boharyně",
+  "claim": "maso z českých chovů a uzeniny z vlastní výroby",
+  "popis": "Rodinné řeznictví a uzenářství v Trnavě u Boharyně. Maso z českých chovů a uzeniny z vlastní výroby podle starých prověřených receptur, bez náhražek a zlevňujících složek.",
+  "telefon": "776 763 232",
+  "telefon_href": "+420776763232",
+  "dalsi_telefony": [
+    {"kdo": "Další telefon", "cislo": "608 479 134", "href": "+420608479134"}
+  ],
+  "email": "karolina.modra@seznam.cz",
+  "adresa": "Trnava 33, 503 15 Boharyně",
+  "adresa_popis": "Výrobna a prodejna",
+  "provozovatel": "Přemysl Brož",
+  "ico": "",
+  "rok": "2026",
+  "cta_horni": "Objednat uzené",
+  "cta_mobil": "Objednat",
+  "hero": {
+    "eyebrow": "Rodinné řeznictví od roku 2011",
+    "nadpis": "Uzeniny z vlastní výroby, <em>bez náhražek</em>",
+    "text": "V malé vesničce Trnava u Boharyně máme vlastní výrobnu i prodejnu. Prodáváme maso z českých chovů a uzeniny, které vyrábíme podle starých prověřených receptur.",
+    "cta": "Objednat uzené maso",
+    "chips": [
+      "Maso z českých chovů",
+      "Vlastní výroba uzenin",
+      "Většina výrobků bez lepku"
+    ],
+    "foto": "https://b4cca24b7c.cbaul-cdnwnd.com/a866611e939468456ef34497ef9531da/200000456-edfadef6dd/uzenina4%20020.JPG",
+    "foto_alt": "Uzeniny z výroby Řeznictví u Brožů",
+    "foto2": "https://b4cca24b7c.cbaul-cdnwnd.com/a866611e939468456ef34497ef9531da/200002137-a4208a420b/d%C3%A1rkov%C3%A9%20ko%C5%A1e.jpg",
+    "badge_nadpis": "Trnava 33, Boharyně",
+    "badge_text": "Výrobna a prodejna"
+  },
+  "sluzby_nadpis": "Co u nás koupíte",
+  "sluzby_text": "Čerstvé maso z českých chovů a uzeninu výhradně z naší vlastní výroby. Na přání připravíme i maso na gril nebo dárkový koš.",
+  "sluzby": [
+    {
+      "nazev": "Hovězí z mladého býka",
+      "text": "Zadní, přední, vysoký roštěnec na steaky, váleček, žebro na polévku a kližka. Svíčkovou, líčka a další na objednávku."
+    },
+    {
+      "nazev": "Vepřové a kuřecí",
+      "text": "Vepřové výhradně z českých chovů – kýta, plec, bůček, kotleta, krkovice, panenka, koleno. Vodňanské kuře celé i dělené."
+    },
+    {
+      "nazev": "Uzeniny z vlastní výroby",
+      "text": "Salámy, šunky výběrové a nejvyšší jakosti, klobásy, párky a uzené maso nakládané tradičně bez nástřiku.",
+      "foto": "https://b4cca24b7c.cbaul-cdnwnd.com/a866611e939468456ef34497ef9531da/200000457-b0b94b2baa/uzenina4%20039.JPG"
+    },
+    {
+      "nazev": "Paštiky a zavařené",
+      "text": "Játrovka, mandlová paštika, paštika se sušenými rajčaty nebo s brusinkami, vepřové ve vlastní šťávě a další."
+    },
+    {
+      "nazev": "Na gril a rožeň",
+      "text": "Kýty na gril nasolené, předvařené nebo předuzené, celé sele na rožeň a maso marinované podle vašeho přání."
+    },
+    {
+      "nazev": "Dárkové koše a tácy",
+      "text": "Koše z vybraných uzenin v hodnotě, jakou si určíte, tácy s uzeninou a dárkové poukazy v libovolné hodnotě.",
+      "foto": "https://b4cca24b7c.cbaul-cdnwnd.com/a866611e939468456ef34497ef9531da/200002139-81ed581ed9/d%C3%A1rkov%C3%BD%20ko%C5%A12.jpg"
+    }
+  ],
+  "galerie_nadpis": "Z naší výrobny",
+  "galerie_text": "Uzeniny, které u nás vyrábíme, a dárkové koše a tácy pro vaše oslavy.",
+  "galerie": [
+    {
+      "foto": "https://b4cca24b7c.cbaul-cdnwnd.com/a866611e939468456ef34497ef9531da/200000457-b0b94b2baa/uzenina4%20039.JPG",
+      "popis": "Uzeniny z naší výroby"
+    },
+    {
+      "foto": "https://b4cca24b7c.cbaul-cdnwnd.com/a866611e939468456ef34497ef9531da/200000459-c5be5c66c4/uzenina4%20035.JPG",
+      "popis": "Uzeniny z naší výroby"
+    },
+    {
+      "foto": "https://b4cca24b7c.cbaul-cdnwnd.com/a866611e939468456ef34497ef9531da/200000460-9db38a039b/uzenina4%20022.JPG",
+      "popis": "Uzeniny z naší výroby"
+    },
+    {
+      "foto": "https://b4cca24b7c.cbaul-cdnwnd.com/a866611e939468456ef34497ef9531da/200002137-a4208a420b/d%C3%A1rkov%C3%A9%20ko%C5%A1e.jpg",
+      "popis": "Dárkové koše"
+    },
+    {
+      "foto": "https://b4cca24b7c.cbaul-cdnwnd.com/a866611e939468456ef34497ef9531da/200002141-1424b1424e/m%C3%ADsy2-edit-20230201182439.jpg",
+      "popis": "Tácy s uzeninou"
+    },
+    {
+      "foto": "https://b4cca24b7c.cbaul-cdnwnd.com/a866611e939468456ef34497ef9531da/200002139-81ed581ed9/d%C3%A1rkov%C3%BD%20ko%C5%A12.jpg",
+      "popis": "Dárkový koš"
+    }
+  ],
+  "onas": {
+    "foto": "https://b4cca24b7c.cbaul-cdnwnd.com/a866611e939468456ef34497ef9531da/200000458-beb19bfd94/uzenina4%20021.JPG",
+    "nadpis": "Rodinné řeznictví z Trnavy",
+    "odstavce": [
+      "Rodinnou firmu založil na jaře roku 2011 Přemysl Brož. Od začátku se specializujeme na prodej kvalitního masa z českých chovů a uzenin z vlastní výroby.",
+      "Vyrábíme podle starých prověřených receptur. Naše výrobky obsahují pouze kvalitní maso, nepoužíváme žádné náhražky ani zlevňující složky. Výrobna i prodejna je v malé vesničce Trnava."
+    ],
+    "fakta": [
+      {"hodnota": "2011", "popis": "založení firmy"},
+      {"hodnota": "Bez nástřiku", "popis": "tradičně nakládané uzené"},
+      {"hodnota": "Bez lepku", "popis": "většina uzenin"}
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Vánoce a Silvestr 2026",
+      "odstavce": [
+        "Přijímáme objednávky na uzené maso a vinnou klobásu.",
+        "Prodejna bude do 9. ledna uzavřena."
+      ],
+      "radky": [
+        ["22. 12.", "15–18 h"],
+        ["23. 12.", "9–18 h"],
+        ["24. 12.", "zavřeno"],
+        ["29. 12.", "15–18 h"],
+        ["30. 12.", "15–18 h, prodej uzeného"],
+        ["31. 12.", "zavřeno"]
+      ]
+    },
+    {
+      "nadpis": "Kdy je co čerstvé",
+      "odstavce": [
+        "Objednávky na páteční uzené maso přijímáme nejpozději ve čtvrtek."
+      ],
+      "radky": [
+        ["Úterý", "jitrnice, prejt (mimo letní sezónu)"],
+        ["Středa", "tlačenka"],
+        ["Pátek", "uzené maso"],
+        ["Čt–So", "grilovací klobása (v grilovací sezóně)"],
+        ["Mimo sobotu", "teplá sekaná"]
+      ]
+    },
+    {
+      "nadpis": "V prodejně dále najdete",
+      "odstavce": [
+        "Pivo Konrád Vratislavice 10° a 11°, víno z Kobylí, minerální vody a dětské džusy.",
+        "Sýry Alpener, Eidam, Gouda, Lovecký, Niva Dolní Přím a provázky.",
+        "Denně čerstvé pečivo: úterý až pátek z Pekárny Měník Obešlo, v sobotu z Pekárny Nopek Hořice.",
+        "Platit můžete kartou, stravenkami i e-stravenkami."
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Objednejte si u nás",
+  "kontakt_text": "Napište nám, co si chcete objednat – uzené maso, maso na gril, výrobky na zakázku nebo dárkový koš. Objednávky přijímáme i na telefonu 776 763 232.",
+  "form_moznosti": [
+    "Uzené maso",
+    "Čerstvé maso",
+    "Maso na gril nebo sele na rožeň",
+    "Dárkový koš, tác nebo poukaz",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. 1 kg uzené krkovice na pátek a dárkový koš s uzeninou…",
+  "stary_web": "https://www.reznictviubrozu.cz/home/",
+  "stary_bez_https": false,
+  "domena": "reznictviubrozu.cz",
+  "problemy": [
+    "V patičce stále © 2015",
+    "Stránka „Dárkové koše, tácy“ je prázdná",
+    "Žádný formulář pro objednávku přes web",
+    "Na webu reklama „Vytvořeno službou Webnode“"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Objednávka uzeného jedním formulářem",
+    "Sortiment a otevírací doba na první pohled",
+    "Vaše fotky uzenin a dárkových košů naplno"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

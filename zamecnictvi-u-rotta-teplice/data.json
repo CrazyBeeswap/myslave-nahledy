@@ -1,0 +1,190 @@
+{
+  "theme": "kov",
+  "barva": "#8A6508",
+  "firma": "Zámečnictví u Rotta",
+  "znacka": "R",
+  "podtitul": "Klíče, zámky, vrata a brány · Teplice",
+  "claim": "klíče, zámky, zabezpečení, vrata a brány v Teplicích",
+  "popis": "Zámečnictví u Rotta v Teplicích od roku 1990: klíče a zámky, generální klíčové systémy, garážová vrata a brány, bezpečnostní dveře, alarmy a nonstop nouzové otevírání bytů, aut i trezorů.",
+  "telefon": "724 264 256",
+  "telefon_href": "+420724264256",
+  "dalsi_telefony": [
+    {
+      "kdo": "Technik – prodej, montáže a servis",
+      "cislo": "602 345 508",
+      "href": "+420602345508"
+    }
+  ],
+  "email": "u-rotta@seznam.cz",
+  "adresa": "Masarykova 331/111, 415 01 Teplice",
+  "adresa_popis": "Hlavní provozovna",
+  "provozovatel": "Zámečnictví u Rotta s.r.o.",
+  "ico": "03758648",
+  "rok": "2026",
+  "cta_horni": "Nezávazná poptávka",
+  "cta_mobil": "Poptat",
+  "hero": {
+    "eyebrow": "Zámečnictví u Rotta · od roku 1990",
+    "nadpis": "Zámky, vrata a brány, které <em>ochrání</em> váš majetek",
+    "text": "Klíče a zámky, generální klíčové systémy, garážová vrata, brány, bezpečnostní dveře i alarmy. Prodáváme, montujeme a servisujeme v Teplicích a okolí. Když se zabouchnete, otevřeme byt, auto i trezor – nonstop.",
+    "cta": "Poptat zámečnickou práci",
+    "chips": [
+      "Od roku 1990",
+      "Nonstop nouzové otevírání",
+      "Provozovny v Teplicích i u OBI"
+    ],
+    "foto": "https://urotta-tp.cz/images/brana1.JPG",
+    "foto_alt": "Brána od Zámečnictví u Rotta",
+    "foto2": "https://urotta-tp.cz/images/lposuv.JPG",
+    "badge_nadpis": "Masarykova 111, Teplice",
+    "badge_text": "Teplice a sousední okresy"
+  },
+  "sluzby_nadpis": "Od klíče po celou bránu",
+  "sluzby_text": "Prodáváme, dodáváme a montujeme zabezpečení pro byty, domy, firmy i průmysl. Přijedeme na místo, vyměříme a nabídneme řešení.",
+  "sluzby": [
+    {
+      "nazev": "Zámky, vložky a klíče",
+      "text": "Cylindrické vložky Guard, Mul-T-Lock, EVVA, FAB a KABA-GeGe, bezpečnostní kování a zámky. Klíče vyrábíme na plně automatickém stroji UNOCODE."
+    },
+    {
+      "nazev": "Garážová vrata, brány a pohony",
+      "text": "Sekční a výklopná vrata, posuvné brány, pohony až do 4 000 kg, automatické závory, rolovací mříže a markýzy. Dodací lhůta 2–3 týdny.",
+      "foto": "https://urotta-tp.cz/images/brana2.JPG"
+    },
+    {
+      "nazev": "Bezpečnostní dveře BEDEX",
+      "text": "Prodej a montáž bezpečnostních dveří s požární odolností i bez ní, plechových dveří a zárubní.",
+      "foto": "https://urotta-tp.cz/images/dvere1.JPG"
+    },
+    {
+      "nazev": "Zámečnická výroba",
+      "text": "Výroba a opravy vrat, bran, plotů a mříží, svařování a ocelové konstrukce, například prodejní stánky nebo rekreační chatky.",
+      "foto": "https://urotta-tp.cz/images/konst1.JPG"
+    },
+    {
+      "nazev": "Autoklíče a autoalarmy",
+      "text": "Autoklíče s čipem pro imobilizér, dálková ovládání, centrální zamykání a autoalarmy Jablotron. Při ztrátě vyrobíme nový klíč dle zámku či databáze."
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Klíčové generální systémy – více zámků na jeden klíč",
+      "Přístupové systémy pro domy i průmysl",
+      "Kamerové systémy a alarmy Jablotron",
+      "Opravy zámků, dveří a trezorů",
+      "Broušení nožů a gravírované štítky"
+    ]
+  },
+  "galerie_nadpis": "Foto z našich montáží",
+  "galerie_text": "Brány, vrata, konstrukce a renovace, které jsme vyrobili a namontovali na Teplicku.",
+  "galerie": [
+    {
+      "foto": "https://urotta-tp.cz/images/krupka/1.JPG",
+      "popis": "Montáž – Krupka"
+    },
+    {
+      "foto": "https://urotta-tp.cz/images/novosedlice/1.JPG",
+      "popis": "Montáž – Novosedlice"
+    },
+    {
+      "foto": "https://urotta-tp.cz/images/montaze/4.JPG",
+      "popis": "Olympia Teplice"
+    },
+    {
+      "foto": "https://urotta-tp.cz/images/montaze/9.JPG",
+      "popis": "Montáž – Hudcov"
+    },
+    {
+      "foto": "https://urotta-tp.cz/images/montaze/15.JPG",
+      "popis": "Renovace"
+    },
+    {
+      "foto": "https://urotta-tp.cz/images/lposuv2.JPG",
+      "popis": "Posuvná brána"
+    },
+    {
+      "foto": "https://urotta-tp.cz/images/konst2.JPG",
+      "popis": "Ocelová konstrukce"
+    },
+    {
+      "foto": "https://urotta-tp.cz/images/brana3.JPG",
+      "popis": "Brána"
+    }
+  ],
+  "onas": {
+    "foto": "https://urotta-tp.cz/images/stroje/hl1.JPG",
+    "nadpis": "Rodinná živnost z Teplic od roku 1990",
+    "odstavce": [
+      "V roce 1990 otevřel zakladatel živnosti Jan Rott prodejnu v budově OD Prior (dnes Krušnohor) na Náměstí Svobody v Teplicích. Prodávaly se tu klíče, zámky, kování a další zboží k mechanickému zabezpečení majetku.",
+      "Postupně přibyly montáže zámků, uzamykací systémy a nouzové otevírání bytů, aut i trezorů – často v součinnosti s Policií ČR a s hasičským sborem při záchranných pracích. Patříme do Sdružení pro nouzové otevírání bytů a aut."
+    ],
+    "fakta": [
+      {
+        "hodnota": "1990",
+        "popis": "založení živnosti"
+      },
+      {
+        "hodnota": "Nonstop",
+        "popis": "nouzové otevírání"
+      },
+      {
+        "hodnota": "UNOCODE",
+        "popis": "automatická výroba klíčů"
+      }
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Provozovny a otevírací doba",
+      "radky": [
+        ["Hlavní provozovna, Masarykova 331/111, Teplice", "Po–Pá 9:00–17:00"],
+        ["Pobočka u OBI Teplice, Masarykova ul.", "Po–Ne 8:00–20:00"],
+        ["U OBI Ústí nad Labem, Tyršova 885, Trmice", "Po–So 8:00–19:00"],
+        ["Dílna, Dubská 1635, Teplice", "Po–Ne 8:00–17:00"]
+      ]
+    },
+    {
+      "nadpis": "Nonstop nouzové otevírání",
+      "odstavce": [
+        "Otevřeme zabouchnutý byt, auto i trezor. Volejte 602 345 508 nebo 724 264 256.",
+        "Jsme členem Sdružení pro nouzové otevírání bytů a aut."
+      ]
+    },
+    {
+      "nadpis": "Dobré vědět",
+      "odstavce": [
+        "Na autoalarmy Jablotron je při montáži záruka 5 let, u systémů Jablotron – JabloPCB garance 60 měsíců.",
+        "Broušení nožů a gravírování přijímáme na našich provozovnách, gravírovaný štítek je hotový do týdne."
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Napište nám nebo zavolejte",
+  "kontakt_text": "Popište, co potřebujete zabezpečit nebo namontovat. Přijedeme na místo, vyměříme a nabídneme řešení.",
+  "form_moznosti": [
+    "Zámky, vložky, klíče",
+    "Garážová vrata, brána, pohon",
+    "Bezpečnostní dveře",
+    "Alarm, kamery, přístupový systém",
+    "Autoklíč nebo autoalarm",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. výměna vložky za bezpečnostní, sekční vrata 2,5 × 2,2 m…",
+  "stary_web": "https://urotta-tp.cz/",
+  "stary_bez_https": false,
+  "domena": "urotta-tp.cz",
+  "problemy": [
+    "Bez mobilní verze – na telefonu se špatně čte",
+    "Název firmy se ve vyhledávači ukazuje rozsypaně",
+    "V patičce © 2011, web se roky neaktualizuje",
+    "Odkazy, které nikam nevedou, a rozbité znaky"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Nonstop linka a provozovny na první pohled",
+    "Poptávkový formulář přímo na webu",
+    "Fotky vašich montáží a služby přehledně"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

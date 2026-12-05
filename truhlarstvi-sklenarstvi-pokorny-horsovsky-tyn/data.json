@@ -1,0 +1,136 @@
+{
+  "theme": "remeslo",
+  "barva": "#8A4B1F",
+  "firma": "Truhlářství a sklenářství Pokorný",
+  "znacka": "P",
+  "podtitul": "Nábytek, okna a sklo · Horšovský Týn",
+  "claim": "zakázková výroba nábytku, oken a sklenářské práce",
+  "popis": "Kuchyně, nábytek na zakázku, dřevěná okna a eurookna od Jaroslava Pokorného z Horšovského Týna. Zasklíváme okna, dveře, balkony i skleníky, rámujeme a prodáváme zrcadla.",
+  "telefon": "606 880 629",
+  "telefon_href": "+420606880629",
+  "dalsi_telefony": [
+    {"kdo": "Druhý mobil", "cislo": "605 338 734", "href": "+420605338734"}
+  ],
+  "email": "j.pokorny@wo.cz",
+  "adresa": "Domažlická 45, 346 01 Horšovský Týn",
+  "adresa_popis": "Dílna a provozovna",
+  "provozovatel": "Jaroslav Pokorný",
+  "ico": "64351068",
+  "rok": "2026",
+  "cta_horni": "Cenová nabídka zdarma",
+  "cta_mobil": "Poptat",
+  "hero": {
+    "eyebrow": "Truhlářství a sklenářství Jaroslav Pokorný",
+    "nadpis": "Nábytek, okna i sklo <em>z jedné dílny</em>",
+    "text": "Vyrábíme kuchyně, eurookna, klasická okna a další nábytek pro domácnosti i firmy. Zasklíváme okna, dveře, balkony i skleníky a rámujeme. Dílnu najdete v Domažlické ulici v Horšovském Týně.",
+    "cta": "Chci cenovou nabídku",
+    "chips": [
+      "Cenová nabídka zdarma",
+      "Truhlářství i sklenářství",
+      "Po–Pá 8–16 h"
+    ],
+    "foto": "https://drevosklo.cz/wp-content/gallery/fotogalerie/P1261719-1.jpg",
+    "foto_alt": "Kuchyně z dílny Jaroslava Pokorného",
+    "foto2": "https://drevosklo.cz/wp-content/gallery/fotogalerie/P3112574.JPG",
+    "badge_nadpis": "Domažlická 45",
+    "badge_text": "Horšovský Týn"
+  },
+  "sluzby_nadpis": "Co pro vás uděláme",
+  "sluzby_text": "Truhlářské i sklenářské práce pod jednou střechou. Všechny druhy nábytku můžeme kombinovat se skleněnými prvky.",
+  "sluzby": [
+    {
+      "nazev": "Kuchyně na míru",
+      "text": "Probereme vaše požadavky, prostor i finanční možnosti, kuchyň zaměříme, navrhneme, vyrobíme a namontujeme.",
+      "foto": "https://drevosklo.cz/wp-content/gallery/fotogalerie/P1261719-1.jpg"
+    },
+    {
+      "nazev": "Nábytek na zakázku",
+      "text": "Obývací stěny, postele, vestavěné skříně, komody, stolky, knihovny, předsíňové stěny i botníky."
+    },
+    {
+      "nazev": "Dřevěná okna a repliky",
+      "text": "Okna jednoduchá, zdvojená i špaletová. Repliky oken zasklíme jednoduchým sklem nebo izolačním dvojsklem.",
+      "foto": "https://drevosklo.cz/wp-content/gallery/fotogalerie/P3112574.JPG"
+    },
+    {
+      "nazev": "Eurookna DOMINO 68",
+      "text": "Profil z třívrstvého lepeného eurohranolu, celoobvodové kování s mikroventilací a izolační dvojsklo."
+    },
+    {
+      "nazev": "Sklenářství",
+      "text": "Zasklíváme okna, dveře, balkony i skleníky. Sklo vrtáme a brousíme (matná hrana).",
+      "foto": "http://drevosklo.cz/wp-content/uploads/2015/01/P1262536.jpg"
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Vchodové dveře",
+      "Rámování obrazů",
+      "Prodej zrcadel",
+      "Materiál na zasklívání",
+      "Broušení, řezání, hoblování"
+    ]
+  },
+  "galerie_nadpis": "Ukázky naší práce",
+  "galerie_text": "Výběr zakázek z naší fotogalerie.",
+  "galerie": [
+    {"foto": "https://drevosklo.cz/wp-content/gallery/fotogalerie/P1261719-1.jpg", "popis": "Kuchyně"},
+    {"foto": "https://drevosklo.cz/wp-content/gallery/fotogalerie/P3112574.JPG", "popis": "Dřevěná okna"},
+    {"foto": "https://drevosklo.cz/wp-content/gallery/fotogalerie/IMG_0931.JPG", "popis": "Z naší dílny"},
+    {"foto": "https://drevosklo.cz/wp-content/gallery/fotogalerie/PA181628.JPG", "popis": "Z naší dílny"},
+    {"foto": "https://drevosklo.cz/wp-content/gallery/fotogalerie/IMG_20160430_150242.jpg", "popis": "Z naší dílny"},
+    {"foto": "https://drevosklo.cz/wp-content/gallery/fotogalerie/IMG_1653.JPG", "popis": "Z naší dílny"},
+    {"foto": "https://drevosklo.cz/wp-content/gallery/fotogalerie/DSC01228.JPG", "popis": "Z naší dílny"},
+    {"foto": "https://drevosklo.cz/wp-content/gallery/fotogalerie/IMG_20201208_105624.jpg", "popis": "Z naší dílny"}
+  ],
+  "onas": {
+    "foto": "http://drevosklo.cz/wp-content/uploads/2015/01/P1262536.jpg",
+    "nadpis": "Truhlář a sklenář v Horšovském Týně",
+    "odstavce": [
+      "Jsme truhlářství a sklenářství Jaroslava Pokorného v Domažlické ulici v Horšovském Týně. Vyrábíme kuchyně, eurookna, klasická okna a další nábytek pro domácnosti i firmy.",
+      "Provádíme veškeré sklenářské a běžné truhlářské práce. Nábytek umíme kombinovat se skleněnými prvky. Když máte zájem, zpracujeme vám cenovou nabídku zdarma."
+    ],
+    "fakta": [
+      {"hodnota": "2 v 1", "popis": "truhlářství i sklenářství"},
+      {"hodnota": "Zdarma", "popis": "cenová nabídka"},
+      {"hodnota": "Na míru", "popis": "nábytek i okna"}
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Otevírací doba",
+      "radky": [
+        ["Po–Pá", "8:00–11:00, 12:00–16:00"]
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Napište nám, připravíme cenovou nabídku",
+  "kontakt_text": "Popište, co potřebujete – kuchyň, nábytek, okna nebo zasklení. Cenovou nabídku vám zpracujeme zdarma.",
+  "form_moznosti": [
+    "Kuchyně na míru",
+    "Nábytek na zakázku",
+    "Dřevěná okna nebo eurookna",
+    "Zasklení, sklo, zrcadla",
+    "Rámování",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. výměna skla v balkonových dveřích, rozměr cca 60 × 180 cm…",
+  "stary_web": "https://drevosklo.cz/",
+  "stary_bez_https": false,
+  "domena": "drevosklo.cz",
+  "problemy": [
+    "Stránka „Truhlářství“ v menu je úplně prázdná",
+    "Úvod je příspěvek z roku 2015 v rubrice „Uncategorized“",
+    "Zastaralý systém WordPress 5.1 z roku 2019",
+    "Chybí poptávkový formulář, fotky bez popisků"
+  ],
+  "prinosy": [
+    "Služby a fotky zakázek přehledně na první pohled",
+    "Poptávkový formulář přímo na webu",
+    "Pohodlné čtení na mobilu i počítači",
+    "Aktuální a bezpečný systém"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}
