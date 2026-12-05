@@ -1,138 +1,55 @@
-<!doctype html>
-<html lang="cs">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<!DOCTYPE html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Peštál, s.r.o. – náhled nového webu</title>
-<meta name="description" content="Komplexní služby v oboru voda, topení a plyn se zkušenostmi, odborností a profesionálním přístupem. Dodávka materiálu, montáž, revize plynových zařízení i servis plynových spotřebičů.">
-<meta name="color-scheme" content="light dark">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<meta property="og:image" content="porovnani.jpg">
+<title>Peštál, s.r.o. – před a po | MySlave</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Lora:wght@600&display=swap" rel="stylesheet">
 <style>
-*,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--body);overflow-x:hidden}
-img{max-width:100%;display:block}
-a{color:var(--accent-ink)}
-h1,h2,h3{font-family:var(--display);line-height:1.12;margin:0 0 .5em;color:var(--ink-strong);letter-spacing:var(--track,-.01em)}
-h1{font-size:clamp(2.1rem,6.5vw,4.1rem);font-weight:var(--h1w,700)}
-h2{font-size:clamp(1.65rem,4vw,2.5rem);font-weight:var(--h2w,700)}
-h3{font-size:1.2rem;font-weight:var(--h3w,700)}
-p{margin:0 0 1em;max-width:68ch}
-.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
-.preview-bar{background:#ffd84d;color:#1d1a00;font:600 .9rem/1.4 system-ui,sans-serif;padding:10px 16px;text-align:center;position:relative;z-index:30}
-.preview-bar strong{font-weight:800}
-.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink-strong);font:700 1.05rem/1.2 var(--display);min-width:0}
-.brand img{height:38px;width:auto;max-width:140px;object-fit:contain}
-.brand span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.nav{display:none;gap:22px}
-.nav a{color:var(--ink);text-decoration:none;font-weight:500;font-size:.98rem}
-.nav a:hover{color:var(--accent-ink)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:var(--radius,10px);font:700 1rem/1.2 var(--body);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s ease,background .15s ease}
-.btn:hover{transform:translateY(-1px)}
-.btn-primary{background:var(--accent);color:var(--on-accent)}
-.btn-ghost{border-color:currentColor;color:var(--ink-strong);background:transparent}
-.btn-sm{min-height:42px;padding:8px 16px;font-size:.95rem;white-space:nowrap}
-.kicker{display:inline-block;font:700 .8rem/1.3 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:14px}
-.lead{font-size:clamp(1.08rem,2.2vw,1.28rem);color:var(--muted);max-width:58ch}
-.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-section{padding:clamp(56px,9vw,104px) 0}
-.sec-head{margin-bottom:34px;max-width:760px}
-.sec-head p{color:var(--muted)}
-.alt{background:var(--bg-alt)}
-/* hero variants */
-.hero{position:relative}
-.hero-split .wrap{display:grid;gap:34px;padding-top:clamp(36px,7vw,84px);padding-bottom:clamp(36px,7vw,84px);align-items:center}
-.hero-split .hero-media{border-radius:var(--radius-lg,16px);overflow:hidden;aspect-ratio:4/3;background:var(--bg-alt)}
-.hero-split .hero-media img{width:100%;height:100%;object-fit:cover}
-.hero-full{min-height:min(88vh,760px);display:flex;align-items:flex-end;color:#fff;background:var(--hero-fallback,#222)}
-.hero-full .hero-bg{position:absolute;inset:0;overflow:hidden}
-.hero-full .hero-bg img{width:100%;height:100%;object-fit:cover}
-.hero-full .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.45) 45%,rgba(0,0,0,.82) 100%)}
-.hero-full .wrap{position:relative;padding-top:120px;padding-bottom:clamp(40px,8vw,88px)}
-.hero-full h1,.hero-full .lead{color:#fff}
-.hero-full .lead{color:rgba(255,255,255,.9)}
-.hero-full .kicker{color:var(--hero-kicker,#fff)}
-.hero-full .btn-ghost{color:#fff}
-.hero-type .wrap{padding-top:clamp(48px,9vw,120px);padding-bottom:clamp(40px,7vw,90px)}
-.hero-type h1{font-size:clamp(2.4rem,8vw,5.4rem);max-width:16ch}
-/* services */
-.svc{display:grid;gap:18px}
-.svc-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius,10px);padding:24px}
-.svc-item p{margin:0;color:var(--muted);font-size:1rem}
-.svc-item h3{margin-bottom:.4em}
-.svc-num{font:700 .85rem/1 var(--display);color:var(--accent-ink);margin-bottom:12px;display:block;letter-spacing:.08em}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
-.chips li{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px;font-size:.95rem}
-/* why */
-.why{display:grid;gap:16px;list-style:none;padding:0;margin:0}
-.why li{display:flex;gap:14px;align-items:flex-start;padding:18px 0;border-top:1px solid var(--line)}
-.why li::before{content:"";flex:0 0 12px;height:12px;margin-top:.5em;background:var(--accent);border-radius:var(--dot,2px)}
-/* gallery */
-.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
-.gallery figure{margin:0;position:relative;border-radius:var(--radius,10px);overflow:hidden;background:var(--bg-alt);aspect-ratio:4/3}
-.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
-.gallery figure:hover img{transform:scale(1.04)}
-.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 10px 8px;font-size:.85rem;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.7))}
-/* contact */
-.contact-grid{display:grid;gap:28px}
-.contact-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg,16px);padding:clamp(22px,4vw,36px)}
-.contact-card dl{margin:0;display:grid;gap:16px}
-.contact-card dt{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700}
-.contact-card dd{margin:2px 0 0;font-size:1.08rem;color:var(--ink-strong);overflow-wrap:anywhere}
-.contact-card dd a{color:var(--ink-strong);font-weight:600}
-form{display:grid;gap:14px}
-label{display:grid;gap:6px;font-weight:600;font-size:.95rem;color:var(--ink-strong)}
-input,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1.5px solid var(--line-strong);border-radius:calc(var(--radius,10px) - 2px);padding:12px 14px;width:100%}
-input:focus,textarea:focus{outline:3px solid color-mix(in srgb,var(--accent) 45%,transparent);outline-offset:1px;border-color:var(--accent)}
-textarea{min-height:130px;resize:vertical}
-.form-note{font-size:.88rem;color:var(--muted);margin:0}
-footer{background:var(--foot-bg);color:var(--foot-ink);padding:44px 0 90px;font-size:.95rem}
-footer .wrap{display:grid;gap:10px}
-footer a{color:inherit}
-footer .small{opacity:.75;font-size:.85rem}
-.callbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:25;display:flex;gap:10px}
-.callbar .btn{flex:1;box-shadow:0 8px 24px rgba(0,0,0,.25)}
-.hours{margin:0;padding:0;list-style:none;display:grid;gap:6px}
-.note-box{border-left:4px solid var(--accent);background:var(--card);padding:16px 18px;border-radius:0 var(--radius,10px) var(--radius,10px) 0;margin-top:22px}
-.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
-.reveal.in{opacity:1;transform:none}
-.load-in{animation:loadIn .9s ease both}
-@keyframes loadIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
-@media (min-width:700px){
- .gallery{grid-template-columns:repeat(3,1fr);gap:14px}
- .svc{grid-template-columns:repeat(2,1fr)}
- .why{grid-template-columns:repeat(2,1fr);column-gap:40px}
-}
-@media (min-width:960px){
- .nav{display:flex}
- .hero-split .wrap{grid-template-columns:1.05fr 1fr;gap:56px}
- .svc.cols3{grid-template-columns:repeat(3,1fr)}
- .contact-grid{grid-template-columns:1fr 1.1fr;gap:40px}
- .callbar{display:none}
- footer{padding-bottom:44px}
-}
-:root{--display:'Barlow Condensed',system-ui,sans-serif;--body:'Barlow',system-ui,sans-serif;--bg:#f4f7fa;--bg-alt:#e4ecf3;--card:#ffffff;--ink:#22313f;--ink-strong:#0d1f30;--muted:#46586a;--line:#d3dee8;--line-strong:#94a9bc;--accent:#c62f2f;--accent-ink:#1d5c96;--on-accent:#ffffff;--foot-bg:#0d1f30;--foot-ink:#d3dee8;--radius:6px;--radius-lg:10px;--track:0;--h1w:700}@media (prefers-color-scheme:dark){:root{--bg:#0c151e;--bg-alt:#101d29;--card:#142433;--ink:#d2dde8;--ink-strong:#f3f7fb;--muted:#9fb2c4;--line:#213549;--line-strong:#3a556f;--accent:#e05252;--accent-ink:#73b2ea;--on-accent:#ffffff;--foot-bg:#070d13;--foot-ink:#b5c5d4}}h1{font-size:clamp(2.3rem,6.6vw,4.2rem)}.svc-item h3{font-size:1.45rem;text-transform:uppercase;letter-spacing:.02em}.brands{margin-top:28px}.brand img{height:40px}</style>
-</head>
-<body>
-<div class="preview-bar"><strong>Náhled návrhu</strong> nového webu pro Peštál, s.r.o. – připravilo studio MySlave. Nejde o oficiální web firmy.</div>
-<div class="top"><div class="wrap"><a class="brand" href="#"><img src="https://www.vtpservis.cz/gfx/logo.png" alt="Peštál, s.r.o." loading="lazy" decoding="async" class="logo" referrerpolicy="no-referrer" onerror="imgErr(this)"><span>Peštál s.r.o.</span></a><nav class="nav"><a href="#sluzby">Služby</a><a href="#proc">O firmě</a><a href="#prace">Reference</a><a href="#kontakt">Kontakt</a></nav><a class="btn btn-primary btn-sm" href="tel:+420603830719">+420 603 830 719</a></div></div>
-<header class="hero hero-split"><div class="wrap"><div class="load-in"><span class="kicker">Třebíč · voda, topení, plyn</span><h1>Instalatérské práce všeho druhu – voda, topení, plyn, solární systémy</h1><p class="lead">Komplexní služby v oboru voda, topení a plyn se zkušenostmi, odborností a profesionálním přístupem. Dodávka materiálu, montáž, revize plynových zařízení i servis plynových spotřebičů.</p><div class="actions"><a class="btn btn-primary" href="#kontakt">Poptat práce</a><a class="btn btn-ghost" href="tel:+420603830719">Zavolat +420 603 830 719</a></div></div><div class="hero-media load-in"><img src="https://www.vtpservis.cz/gfx/reference/11.jpg" alt="Kotelna nad 50 kW – naše reference" fetchpriority="high" decoding="async" class="" referrerpolicy="no-referrer" onerror="imgErr(this)"></div></div></header>
-<main>
-<section id="sluzby"><div class="wrap"><div class="sec-head reveal"><span class="kicker">Co děláme</span><h2>Od plynovodu po kohoutek</h2></div><div class="svc cols3"><article class="svc-item reveal"><span class="svc-num">01</span><h3>Plyn</h3><p>Domovní plynovody od hlavního uzávěru po spotřebič z oceli, mědi nebo PE, průmyslové plynovody, revize a zkoušky plynových zařízení, revize spalinové cesty, záruční i pozáruční servis a uvedení spotřebičů do provozu.</p></article><article class="svc-item reveal"><span class="svc-num">02</span><h3>Topení</h3><p>Ústřední vytápění z mědi, oceli nebo Al-Pexu, kotle plynové, elektrické, na dřevoplyn i tuhá paliva, kotelny, podlahové vytápění, teplovodní, plynové horkovzdušné a sálavé vytápění, regulace topných systémů, kamna a krby, vložkování komínů.</p></article><article class="svc-item reveal"><span class="svc-num">03</span><h3>Voda a kanalizace</h3><p>Vodoinstalace z plastu, mědi i pozinku, kanalizace, vodárenské armatury, oběhová a ponorná čerpadla, přečerpávací stanice, kanalizační vpusti a poklopy, úprava vody a ohřev TUV.</p></article><article class="svc-item reveal"><span class="svc-num">04</span><h3>Solární systémy</h3><p>Dodávka a montáž solárních kolektorů s certifikátem Zelená úsporám.</p></article><article class="svc-item reveal"><span class="svc-num">05</span><h3>Koupelny</h3><p>Dodávka a montáž zařizovacích předmětů, zednické a obkladačské práce.</p></article><article class="svc-item reveal"><span class="svc-num">06</span><h3>Další služby</h3><p>Drobné elektroinstalace v bytovém jádře, centrální vysavače a zajištění projektové dokumentace.</p></article></div><div class='brands reveal'><h3>Pracujeme se značkami</h3><ul class='chips'><li>Vaillant</li><li>Protherm</li><li>Baxi</li><li>Dakon</li><li>Viessmann</li><li>Regulus</li><li>Atmos</li><li>Grundfos</li><li>Wilo</li><li>Jika</li><li>Ravak</li><li>Grohe</li><li>Honeywell</li><li>Dražice</li></ul></div></div></section>
-<section id="proc" class="alt"><div class="wrap"><div class="sec-head reveal"><span class="kicker">Proč my</span><h2>Na trhu od roku 1996</h2><p>Firma vznikla osamostatněním z firmy Peštál – Vejtasa, spol. s r.o. Majitelem a jednatelem je Jiří Peštál, firma má osm zaměstnanců.</p></div><ul class="why reveal"><li>Od roku 1996 v oboru voda, topení, plyn</li><li>Revize plynových zařízení a servis vlastními silami</li><li>Montáž solárních systémů s certifikátem Zelená úsporám</li><li>Reference mj.: Kostel Povýšení sv. Kříže Jihlava, Kasárna Vícenice, Hala ENVINET Třebíč, TJ Spartak Třebíč, Hotel Dukla Vyškov, Autosalon VOLVO Praha-Vestec</li></ul></div></section>
-<section id="prace"><div class="wrap"><div class="sec-head reveal"><span class="kicker">Reference</span><h2>Z našich zakázek</h2></div><div class="gallery"><figure class="reveal"><img src="https://www.vtpservis.cz/gfx/reference/01.jpg" alt="Dopojení plynových kotlů" loading="lazy" decoding="async" class="" referrerpolicy="no-referrer" onerror="imgErr(this)"><figcaption>Dopojení plynových kotlů</figcaption></figure><figure class="reveal"><img src="https://www.vtpservis.cz/gfx/reference/12.jpg" alt="Kotelna nad 50 kW" loading="lazy" decoding="async" class="" referrerpolicy="no-referrer" onerror="imgErr(this)"><figcaption>Kotelna nad 50 kW</figcaption></figure><figure class="reveal"><img src="https://www.vtpservis.cz/gfx/reference/41.jpg" alt="Podlahové topení" loading="lazy" decoding="async" class="" referrerpolicy="no-referrer" onerror="imgErr(this)"><figcaption>Podlahové topení</figcaption></figure><figure class="reveal"><img src="https://www.vtpservis.cz/gfx/reference/51.jpg" alt="Solární ohřev TUV" loading="lazy" decoding="async" class="" referrerpolicy="no-referrer" onerror="imgErr(this)"><figcaption>Solární ohřev TUV</figcaption></figure><figure class="reveal"><img src="https://www.vtpservis.cz/gfx/reference/61.jpg" alt="Sprchy, sauna" loading="lazy" decoding="async" class="" referrerpolicy="no-referrer" onerror="imgErr(this)"><figcaption>Sprchy, sauna</figcaption></figure><figure class="reveal"><img src="https://www.vtpservis.cz/gfx/reference/21.jpg" alt="Ležatá kanalizace" loading="lazy" decoding="async" class="" referrerpolicy="no-referrer" onerror="imgErr(this)"><figcaption>Ležatá kanalizace</figcaption></figure><figure class="reveal"><img src="https://www.vtpservis.cz/gfx/reference/31.jpg" alt="Parovod" loading="lazy" decoding="async" class="" referrerpolicy="no-referrer" onerror="imgErr(this)"><figcaption>Parovod</figcaption></figure><figure class="reveal"><img src="https://www.vtpservis.cz/gfx/reference/71.jpg" alt="Vodovod" loading="lazy" decoding="async" class="" referrerpolicy="no-referrer" onerror="imgErr(this)"><figcaption>Vodovod</figcaption></figure><figure class="reveal"><img src="https://www.vtpservis.cz/gfx/reference/13.jpg" alt="Kotelna nad 50 kW" loading="lazy" decoding="async" class="" referrerpolicy="no-referrer" onerror="imgErr(this)"><figcaption>Kotelna nad 50 kW</figcaption></figure></div></div></section>
-<section id="kontakt" class="alt"><div class="wrap"><div class="sec-head reveal"><span class="kicker">Kontakt</span><h2>Napište nám nebo zavolejte</h2></div><div class="contact-grid"><div class="contact-card reveal"><dl><div><dt>Kontaktní osoba</dt><dd>Jiří Peštál, jednatel</dd></div><div><dt>Telefon</dt><dd><a href="tel:+420603830719">+420 603 830 719</a><br><a href="tel:+420775558901">+420 775 558 901</a><br><a href="tel:+420568422213">568 422 213</a></dd></div><div><dt>E-mail</dt><dd><a href="mailto:pestal@vtpservis.cz">pestal@vtpservis.cz</a></dd></div><div><dt>Adresa</dt><dd>Cyrilometodějská 593/28, 674 01 Třebíč<br><a href="https://mapy.cz/zakladni?q=Cyrilometod%C4%9Bjsk%C3%A1%20593/28%2C%20T%C5%99eb%C3%AD%C4%8D" target="_blank" rel="noopener">Zobrazit na Mapy.cz →</a></dd></div></dl></div><div class="contact-card reveal"><h3>Poptávka</h3><form id="poptavka" data-to="pestal@vtpservis.cz"><label>Jméno<input name="jmeno" autocomplete="name" required></label><label>Telefon<input name="telefon" type="tel" autocomplete="tel"></label><label>E-mail<input name="email" type="email" autocomplete="email"></label><label>Co potřebujete?<textarea name="zprava" required></textarea></label><button class="btn btn-primary" type="submit">Odeslat poptávku</button><p class="form-note">Formulář otevře váš e-mailový program se zprávou pro pestal@vtpservis.cz.</p></form></div></div></div></section>
-</main>
-<footer><div class="wrap"><strong>Peštál, s.r.o.</strong><span>Cyrilometodějská 593/28, 674 01 Třebíč · IČO 29216290</span><span class="small">Náhled návrhu webu, připravilo studio MySlave. Obsah převzat z vtpservis.cz.</span></div></footer>
-<div class="callbar"><a class="btn btn-primary" href="tel:+420603830719">Zavolat</a><a class="btn btn-ghost" style="background:var(--bg)" href="#kontakt">Poptat práce</a></div>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"DM Sans",system-ui,sans-serif;background:#EEEAE4;color:#1d1a17;min-height:100vh}
+.wrap{max-width:1240px;margin:0 auto;padding:28px 20px 48px}
+header{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:20px}
+h1{font-family:"Lora",serif;font-weight:600;font-size:clamp(26px,3.4vw,40px);line-height:1.15}
+h1 span{color:#A32B2B}
+.sub{color:#6d655c;margin-top:6px}
+.tabs{display:inline-flex;background:#fff;border-radius:999px;padding:5px;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.tabs button{border:0;background:none;font:inherit;font-weight:600;font-size:15px;padding:9px 18px;border-radius:999px;cursor:pointer;color:#6d655c}
+.tabs button.on{background:#1d1a17;color:#fff}
+.cmp{position:relative;margin:0 auto;border-radius:16px;overflow:hidden;box-shadow:0 24px 60px rgba(40,30,20,.18);user-select:none;touch-action:pan-y;background:#000;cursor:ew-resize}
+.cmp.d{aspect-ratio:16/10;width:100%}
+.cmp.m{aspect-ratio:390/844;width:min(390px,100%)}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center;pointer-events:none}
+.cmp.d .before{object-fit:contain}
+.cmp .after{clip-path:inset(0 0 0 var(--x,50%))}
+.line{position:absolute;top:0;bottom:0;left:var(--x,50%);width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.15)}
+.knob{position:absolute;top:50%;left:50%;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;background:#fff;box-shadow:0 6px 20px rgba(0,0,0,.3);display:grid;place-items:center;font-size:20px;font-weight:700;color:#1d1a17}
+.lab{position:absolute;top:14px;padding:7px 13px;border-radius:999px;font-size:13.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#fff}
+.lab.l{left:14px;background:rgba(196,71,58,.92)}.lab.r{right:14px;background:rgba(46,122,69,.92)}
+.hint{text-align:center;color:#6d655c;font-size:14.5px;margin-top:14px}
+.cta{margin-top:28px;background:#fff;border-radius:16px;padding:22px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.cta b{font-size:18px}.cta p{color:#6d655c;font-size:15px}
+.cta a{background:#A32B2B;color:#fff;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:999px}
+</style></head><body><div class="wrap">
+<header><div><h1>Peštál, s.r.o. · <span>před a po</span></h1><p class="sub">Táhněte posuvníkem a porovnejte současný web s návrhem nového.</p></div>
+<div class="tabs"><button class="on" data-v="d">Počítač</button><button data-v="m">Mobil</button></div></header>
+<div class="cmp d" id="c">
+  <img class="before" id="b" src="img/stary-desktop.jpg" alt="Současný web">
+  <img class="after" id="a" src="img/novy-desktop.jpg" alt="Nový web">
+  <span class="lab l">Dnes</span><span class="lab r">Nový web</span>
+  <div class="line"><div class="knob">‹ ›</div></div>
+</div>
+<p class="hint">← Táhněte myší nebo prstem →</p>
+<p style="text-align:center;margin-top:18px"><a href="web/" style="display:inline-block;font-weight:600;padding:14px 24px;border-radius:999px;background:#1d1a17;color:#fff;text-decoration:none">Prohlédnout celý nový web →</a></p>
+<div class="cta"><div><b>Líbí se vám nový web?</b><p>Připravilo MySlave · petr@myslave.cz · myslave.cz</p></div><a href="mailto:petr@myslave.cz?subject=Pe%C5%A1t%C3%A1l%2C%20s.r.o.%20%E2%80%93%20nov%C3%BD%20web">Mám zájem</a></div>
+</div>
 <script>
-function imgErr(el){var fb=el.getAttribute('data-fb');if(fb){el.removeAttribute('data-fb');el.src=fb;return}var f=el.closest('figure,.hero-media,.hero-bg');if(f){if(f.classList.contains('hero-bg')){f.remove()}else{f.style.display='none'}}else{el.style.display='none'}}
-(function(){var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'}):null;document.querySelectorAll('.reveal').forEach(function(el){io?io.observe(el):el.classList.add('in')});
-var f=document.getElementById('poptavka');if(f){f.addEventListener('submit',function(ev){ev.preventDefault();var d=new FormData(f);var body='Jméno: '+(d.get('jmeno')||'')+'\nTelefon: '+(d.get('telefon')||'')+'\nE-mail: '+(d.get('email')||'')+'\n\n'+(d.get('zprava')||'');location.href='mailto:'+f.dataset.to+'?subject='+encodeURIComponent('Poptávka z webu')+'&body='+encodeURIComponent(body)})}})();
+const c=document.getElementById('c'),a=document.getElementById('a'),b=document.getElementById('b');
+const I={d:['img/stary-desktop.jpg','img/novy-desktop.jpg'],m:['img/stary-mobil.jpg','img/novy-mobil.jpg']};
+let drag=false;
+function set(e){const r=c.getBoundingClientRect();const x=Math.min(Math.max((e.clientX-r.left)/r.width,0),1)*100;c.style.setProperty('--x',x+'%')}
+c.addEventListener('pointerdown',e=>{drag=true;set(e);c.setPointerCapture(e.pointerId)});
+c.addEventListener('pointermove',e=>{if(drag)set(e)});
+c.addEventListener('pointerup',()=>drag=false);c.addEventListener('pointercancel',()=>drag=false);
+document.querySelectorAll('.tabs button').forEach(t=>t.onclick=()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===t));c.className='cmp '+t.dataset.v;b.src=I[t.dataset.v][0];a.src=I[t.dataset.v][1];c.style.setProperty('--x','50%')});
 </script>
-</body>
-</html>
+</body></html>
