@@ -1,7 +1,7 @@
 {
   "theme": "voda",
   "barva": "#1F4E79",
-  "firma": "Instalatér a topenář Roman Peloušek",
+  "firma": "Roman Peloušek",
   "znacka": "P",
   "podtitul": "Instalatérské a topenářské práce · Brno a okolí",
   "claim": "instalatérské a topenářské práce v Brně a Jihomoravském kraji",
@@ -183,7 +183,6 @@
   "stary_bez_https": false,
   "domena": "instalater-topenar-brno.webnode.cz",
   "problemy": [
-    "Na mobilu se nedá pohodlně číst (bez mobilní verze)",
     "Adresa webu z kontaktu vede na parkovací stránku",
     "V patičce reklama „Vytvořte si www stránky zdarma“",
     "V kontaktech jsou tři různé adresy"
