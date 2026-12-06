@@ -1,0 +1,173 @@
+{
+  "theme": "voda",
+  "barva": "#1B4965",
+  "firma": "Jan Poukar",
+  "znacka": "P",
+  "podtitul": "Instalatérství a topenářství · Telč a Vysočina",
+  "claim": "instalatérské, topenářské a plynařské práce na Vysočině",
+  "popis": "Jan Poukar ze Žatce u Telče – instalatérské, topenářské a plynařské práce v okolí Jihlavy a na celé Vysočině. Voda, topení, plyn, odpady a kanalizace, montáž kotlů na biomasu.",
+  "telefon": "608 231 165",
+  "telefon_href": "+420608231165",
+  "email": "poukar1@seznam.cz",
+  "adresa": "Žatec u Telče 8, 588 56 Telč",
+  "provozovatel": "Jan Poukar",
+  "ico": "75319888",
+  "rok": "2026",
+  "cta_horni": "Nezávazná poptávka",
+  "cta_mobil": "Poptat",
+  "hero": {
+    "eyebrow": "Instalatér a topenář Jan Poukar",
+    "nadpis": "Voda, topení a plyn <em>na Vysočině</em>",
+    "text": "Instalatérské, topenářské a plynařské práce v okolí Jihlavy a v celém regionu Vysočina, po dohodě i jinde v Česku. Od drobných oprav a havárií po kompletní rozvody, kotelny a koupelny.",
+    "cta": "Poptat instalatéra",
+    "chips": [
+      "Voda, topení, plyn, odpady",
+      "Montér kotlů na biomasu",
+      "Záruční i pozáruční servis"
+    ],
+    "foto": "https://instalaterstvi-poukar.cz/pictures/galleries/7/562dee1010d3e.jpg",
+    "foto_alt": "Rozdělovač topných okruhů v kotelně – Jan Poukar",
+    "foto2": "https://instalaterstvi-poukar.cz/pictures/galleries/9/52cadb2871eda.jpg",
+    "badge_nadpis": "Žatec u Telče",
+    "badge_text": "Jihlavsko a celá Vysočina"
+  },
+  "sluzby_nadpis": "Instalatérské a topenářské práce",
+  "sluzby_text": "Dodáváme a montujeme ověřené instalatérské a topenářské materiály. Ke každé zakázce přistupujeme individuálně, od poradenství a nabídky až po servis.",
+  "sluzby": [
+    {
+      "nazev": "Rozvody vody a opravy",
+      "text": "Montáže vnitřních vodovodů z oceli a plastu, opravy stávajících vodovodů, baterií a WC, havarijní opravy.",
+      "foto": "https://instalaterstvi-poukar.cz/pictures/galleries/9/52cadb285206f.jpg"
+    },
+    {
+      "nazev": "Koupelny a bytová jádra",
+      "text": "Rekonstrukce koupelen a bytových jader, dodávky a instalace zařizovacích předmětů (bojlery, pračky, myčky).",
+      "foto": "https://instalaterstvi-poukar.cz/pictures/galleries/9/52cadb2871eda.jpg"
+    },
+    {
+      "nazev": "Topení a kotelny",
+      "text": "Montáž a opravy topných systémů, kotelen a výměníků, výměny radiátorů a čerpadel, regulace a zprovoznění.",
+      "foto": "https://instalaterstvi-poukar.cz/pictures/galleries/7/562deed81fb31.jpg"
+    },
+    {
+      "nazev": "Kotle na uhlí, dřevo a pelety",
+      "text": "Montáž automatických kotlů na uhlí a dřevní pelety. Osvědčení topenář – montér kotlů na biomasu (36-149-H).",
+      "foto": "https://instalaterstvi-poukar.cz/pictures/galleries/7/530f733dbd357.jpg"
+    },
+    {
+      "nazev": "Plynové spotřebiče a rozvody",
+      "text": "Plynové rozvody v novostavbách i rekonstrukcích, montáž kotlů, karem, WAW a sporáků."
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Odpady, stoupačky a dešťové svody",
+      "Čištění kanalizace",
+      "Domácí vodárny a vodoměry",
+      "Revizní zkoušky a předávací protokoly",
+      "Prodej instalatérského materiálu"
+    ]
+  },
+  "postup_nadpis": "Jak spolupráce probíhá",
+  "postup_text": "Ke každé zakázce přistupujeme individuálně.",
+  "postup": [
+    {
+      "nazev": "Poradenství",
+      "text": "Probereme, co potřebujete, a odborně poradíme."
+    },
+    {
+      "nazev": "Nabídka a projekt",
+      "text": "Vypracujeme nabídku včetně projektu pro danou instalatérskou nebo topenářskou práci."
+    },
+    {
+      "nazev": "Smlouva a provedení",
+      "text": "Po uzavření smlouvy dílo provedeme. Podle potřeby zajistíme i zedníka, obkladače, elektrikáře nebo malíře."
+    },
+    {
+      "nazev": "Servis",
+      "text": "Postaráme se o záruční i pozáruční servis."
+    }
+  ],
+  "galerie_nadpis": "Fotografie z realizací u zákazníků",
+  "galerie_text": "Kotelny, rozvody, koupelny i práce v terénu.",
+  "galerie": [
+    {
+      "foto": "https://instalaterstvi-poukar.cz/pictures/galleries/7/562dee1010d3e.jpg",
+      "popis": "Rozdělovač topných okruhů"
+    },
+    {
+      "foto": "https://instalaterstvi-poukar.cz/pictures/galleries/7/562deed81fb31.jpg",
+      "popis": "Napojení kotle měděným potrubím"
+    },
+    {
+      "foto": "https://instalaterstvi-poukar.cz/pictures/galleries/7/562deed6748c0.jpg",
+      "popis": "Akumulační nádrže v kotelně"
+    },
+    {
+      "foto": "https://instalaterstvi-poukar.cz/pictures/galleries/9/52cadb286acb5.jpg",
+      "popis": "Montáž solárních kolektorů"
+    },
+    {
+      "foto": "https://instalaterstvi-poukar.cz/pictures/galleries/9/52cadb2871eda.jpg",
+      "popis": "Koupelna s rohovou vanou"
+    },
+    {
+      "foto": "https://instalaterstvi-poukar.cz/pictures/galleries/9/52cadb28759ed.jpg",
+      "popis": "Dvě umyvadla v koupelně"
+    },
+    {
+      "foto": "https://instalaterstvi-poukar.cz/pictures/galleries/9/52cadb28372d7.jpg",
+      "popis": "Závěsné WC a bidet"
+    },
+    {
+      "foto": "https://instalaterstvi-poukar.cz/pictures/galleries/7/52cefde49512c.jpg",
+      "popis": "Výměna armatur ve vodoměrné šachtě"
+    }
+  ],
+  "onas": {
+    "foto": "https://instalaterstvi-poukar.cz/pictures/galleries/9/52cadb286acb5.jpg",
+    "nadpis": "Jsme hrdí na svoji práci",
+    "odstavce": [
+      "Specializujeme se na instalatérské, topenářské a plynařské práce v okolí Jihlavy a v celém regionu Vysočina. Po dohodě přijímáme zakázky z celé České republiky.",
+      "Zabýváme se většími projekty i drobnými opravami a haváriemi na vodovodním, topném či plynovém potrubí. Spolupracujeme i s dalšími řemesly: zedníkem, obkladačem, elektrikářem nebo malířem."
+    ],
+    "fakta": [
+      {
+        "hodnota": "36-149-H",
+        "popis": "montér kotlů na biomasu"
+      },
+      {
+        "hodnota": "Vysočina",
+        "popis": "i celá ČR po dohodě"
+      }
+    ]
+  },
+  "kontakt_nadpis": "Máte dotaz nebo poptávku?",
+  "kontakt_text": "Napište nám, co potřebujete, a vaše dotazy vám zodpovíme.",
+  "form_moznosti": [
+    "Voda a rozvody",
+    "Koupelna",
+    "Topení a kotel",
+    "Plyn",
+    "Odpady a kanalizace",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. výměna kotle v rodinném domě, Telčsko…",
+  "stary_web": "https://instalaterstvi-poukar.cz/",
+  "stary_bez_https": false,
+  "domena": "instalaterstvi-poukar.cz",
+  "problemy": [
+    "Na mobilu se nedá číst (bez mobilní verze)",
+    "Aktuality z let 2015–2016, nabídky už neplatí",
+    "V patičce stále © 2013"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Služby a fotky zakázek na první pohled",
+    "Poptávkový formulář přímo na webu",
+    "Aktuální vzhled bez starých novinek"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

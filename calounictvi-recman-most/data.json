@@ -1,0 +1,182 @@
+{
+  "theme": "remeslo",
+  "barva": "#6B3E26",
+  "firma": "Čalounictví Recman",
+  "znacka": "R",
+  "podtitul": "Čalounictví, autočalounictví, brašnářství · Most",
+  "claim": "čalounění nábytku, aut a motocyklů v Mostě",
+  "popis": "Čalounictví Recman z Mostu dělá čalounické práce od roku 1993: čalounění a opravy nábytku, autosedaček, volantů a motocyklových sedel, výroba a opravy brašen.",
+  "telefon": "777 896 959",
+  "telefon_href": "+420777896959",
+  "dalsi_telefony": [
+    {
+      "kdo": "Další telefon",
+      "cislo": "777 020 911",
+      "href": "+420777020911"
+    }
+  ],
+  "email": "recman.jan@centrum.cz",
+  "adresa": "tř. Budovatelů 2408/8, 434 01 Most",
+  "adresa_popis": "Prodejna",
+  "provozovatel": "Pavla Recmanová",
+  "ico": "61541206",
+  "rok": "2026",
+  "cta_horni": "Nezávazná poptávka",
+  "cta_mobil": "Poptat",
+  "hero": {
+    "eyebrow": "Čalounictví Recman · Most",
+    "nadpis": "Nový potah pro sedačku, auto i <em>motorku</em>",
+    "text": "Čalounické práce děláme od roku 1993. Čalouníme a opravujeme nábytek, autosedačky, volanty i motocyklová sedla a šijeme a opravujeme brašny. Vybrat si můžete z velké škály potahových materiálů.",
+    "cta": "Poptat čalounění",
+    "chips": [
+      "Od roku 1993",
+      "Nábytek, auta i motorky",
+      "Prodejna v Mostě"
+    ],
+    "foto": "http://www.calounictvirecman.cz/fotky21517/fotom/_f_113DSCN0438.jpg",
+    "foto_alt": "Kožená prošívaná pohovka od Čalounictví Recman",
+    "foto2": "http://www.calounictvirecman.cz/fotky21517/fotom/_f_115file_17928.jpg",
+    "badge_nadpis": "tř. Budovatelů, Most",
+    "badge_text": "Prodejna otevřena Po–Pá"
+  },
+  "sluzby_nadpis": "Čalounění pro domov i dopravu",
+  "sluzby_text": "Zabýváme se čalounickými pracemi v interiérech i v dopravě. Velký výběr potahových materiálů pro soukromé osoby i velké organizace.",
+  "sluzby": [
+    {
+      "nazev": "Čalounění a opravy nábytku",
+      "text": "Pohovky, sedací soupravy, křesla i starožitné židle – nový potah i oprava čalounění.",
+      "foto": "http://www.calounictvirecman.cz/fotky21517/fotom/_f_84DSCN4904.png"
+    },
+    {
+      "nazev": "Autočalounictví",
+      "text": "Čalounění volantů a řadicích pák, čalounění a opravy automobilových sedaček.",
+      "foto": "http://www.calounictvirecman.cz/fotky21517/fotom/_f_115file_17928.jpg"
+    },
+    {
+      "nazev": "Kabriolety",
+      "text": "Výroba a opravy na kabrioletech."
+    },
+    {
+      "nazev": "Motocyklová sedla",
+      "text": "Čalounění a opravy všech druhů motocyklových sedel.",
+      "foto": "http://www.calounictvirecman.cz/fotky21517/slider/DSCN4762.png"
+    },
+    {
+      "nazev": "Brašnářství",
+      "text": "Opravy a výroba brašen na motocykly, brašen a batohů i kožených montážních brašen.",
+      "foto": "http://www.calounictvirecman.cz/fotky21517/slider/file_60880B.png"
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Velká škála potahových materiálů",
+      "Pro soukromé osoby i organizace",
+      "Interiéry i doprava",
+      "Prodejna přímo v Mostě"
+    ]
+  },
+  "galerie_nadpis": "Ukázky naší práce",
+  "galerie_text": "Nábytek, auta i doplňky, které prošly naší dílnou.",
+  "galerie": [
+    {
+      "foto": "http://www.calounictvirecman.cz/fotky21517/fotom/_f_113DSCN0438.jpg",
+      "popis": "Kožená prošívaná pohovka"
+    },
+    {
+      "foto": "http://www.calounictvirecman.cz/fotky21517/fotom/_f_114IMAG0297.jpg",
+      "popis": "Pohovka a dvě křesla s novým potahem"
+    },
+    {
+      "foto": "http://www.calounictvirecman.cz/fotky21517/fotom/_f_82DSCN4772.png",
+      "popis": "Pruhovaná pohovka s dřevěným rámem"
+    },
+    {
+      "foto": "http://www.calounictvirecman.cz/fotky21517/fotom/_f_9Fotografie0343PNG.png",
+      "popis": "Bílá pohovka s ozdobnými hřebíčky"
+    },
+    {
+      "foto": "http://www.calounictvirecman.cz/fotky21517/fotom/_f_2po-oprave.png",
+      "popis": "Starožitná židle po opravě"
+    },
+    {
+      "foto": "http://www.calounictvirecman.cz/fotky21517/fotom/_f_13DSCN4758PNG.png",
+      "popis": "Světlá rohová sedací souprava"
+    },
+    {
+      "foto": "http://www.calounictvirecman.cz/fotky21517/fotom/_f_109DSCN4848.png",
+      "popis": "Buggy s novými sedačkami"
+    },
+    {
+      "foto": "http://www.calounictvirecman.cz/fotky21517/fotom/_f_115file_17928.jpg",
+      "popis": "Volant a řadicí páka v kůži"
+    }
+  ],
+  "onas": {
+    "foto": "http://www.calounictvirecman.cz/fotky21517/fotom/_f_114IMAG0297.jpg",
+    "nadpis": "Čalounictví v Mostě od roku 1993",
+    "odstavce": [
+      "Čalounictví Recman realizuje čalounické práce od roku 1993. Zabýváme se čalounickými pracemi v interiérových zařízeních, ale také v dopravním odvětví.",
+      "Nabízíme velkou škálu potahových materiálů, které uspokojí každého klienta od soukromé osoby po velké organizace. Navštívit nás můžete v prodejně na tř. Budovatelů v Mostě."
+    ],
+    "fakta": [
+      {
+        "hodnota": "1993",
+        "popis": "čalouníme od roku"
+      },
+      {
+        "hodnota": "Most",
+        "popis": "vlastní prodejna"
+      }
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Otevírací doba prodejny",
+      "odstavce": [
+        "tř. Budovatelů 2408/8, 434 01 Most"
+      ],
+      "radky": [
+        [
+          "Po–Čt",
+          "9:00–15:30"
+        ],
+        [
+          "Pá",
+          "9:00–15:00"
+        ],
+        [
+          "So–Ne",
+          "zavřeno"
+        ]
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Napište, co potřebujete přečalounit",
+  "kontakt_text": "Popište, o jaký kus nábytku, sedačku nebo brašnu jde, a ozveme se vám. Nebo se zastavte v prodejně v Mostě.",
+  "form_moznosti": [
+    "Čalounění nábytku",
+    "Autočalounění",
+    "Motocyklové sedlo",
+    "Brašna nebo batoh",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. přečalounění třímístné pohovky, látka v béžové barvě…",
+  "stary_web": "http://www.calounictvirecman.cz/",
+  "stary_bez_https": true,
+  "domena": "calounictvirecman.cz",
+  "problemy": [
+    "Nezabezpečeno – prohlížeč varuje návštěvníky",
+    "Na mobilu se nedá číst (bez mobilní verze)",
+    "Stránky služeb nemají žádný popis, jen fotky",
+    "V patičce stále © 2012"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Zabezpečené HTTPS, bez varování",
+    "Poptávkový formulář přímo na webu",
+    "Služby s popisem a fotkami vaší práce"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

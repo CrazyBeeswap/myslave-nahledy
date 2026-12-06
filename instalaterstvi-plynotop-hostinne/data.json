@@ -1,0 +1,183 @@
+{
+  "theme": "voda",
+  "barva": "#9E1B32",
+  "firma": "Plynotop",
+  "znacka": "P",
+  "podtitul": "Plyn · voda · topení · Hostinné",
+  "claim": "instalatérství, topenářství, tepelná čerpadla a solární technika v Krkonoších a Podkrkonoší",
+  "popis": "Plynotop z Hostinného: montáž a opravy topných systémů, plynové kotelny, voda a kanalizace, tepelná čerpadla a solární systémy. V oboru od roku 1990, region Krkonoš a Podkrkonoší.",
+  "telefon": "603 235 872",
+  "telefon_href": "+420603235872",
+  "dalsi_telefony": [
+    {
+      "kdo": "Martin Fiala – příprava výroby, objednávky servisu",
+      "cislo": "603 895 368",
+      "href": "+420603895368"
+    },
+    {
+      "kdo": "Kancelář (tel., fax)",
+      "cislo": "499 441 168",
+      "href": "+420499441168"
+    }
+  ],
+  "email": "info@plynotop.cz",
+  "adresa": "Husitská 599, 543 71 Hostinné",
+  "adresa_popis": "Sídlo firmy a kancelář",
+  "provozovatel": "Robert Šťastný",
+  "ico": "12971341",
+  "rok": "2026",
+  "cta_horni": "Nezávazná poptávka",
+  "cta_mobil": "Poptat",
+  "hero": {
+    "eyebrow": "Plynotop · Robert Šťastný · Hostinné",
+    "nadpis": "Plyn, voda a topení pro <em>Krkonoše</em> a Podkrkonoší",
+    "text": "Montujeme a opravujeme topné systémy, plynové kotelny, rozvody vody a kanalizace, tepelná čerpadla i solární systémy. Pro rodinné domy, firmy i obce, vše včetně dodání materiálu a spotřebičů.",
+    "cta": "Poptat montáž nebo servis",
+    "chips": [
+      "V oboru od roku 1990",
+      "Materiál i spotřebiče dodáme",
+      "Záruční i pozáruční servis"
+    ],
+    "foto": "https://www.plynotop.cz/userfiles/images/panelak_hostinne.jpg",
+    "foto_alt": "Plynová kotelna se zásobníkem a kotli od firmy Plynotop",
+    "foto2": "https://www.plynotop.cz/userfiles/images/casia.jpg",
+    "badge_nadpis": "Hostinné",
+    "badge_text": "Krkonoše, Podkrkonoší i další místa ČR"
+  },
+  "sluzby_nadpis": "Plyn, voda, topení pod jednou střechou",
+  "sluzby_text": "Od rodinného domu po kotelnu školy nebo výrobní halu. Dodáme materiál i spotřebiče a postaráme se o záruční i pozáruční servis.",
+  "sluzby": [
+    {
+      "nazev": "Topné systémy",
+      "text": "Montáž a opravy ústředního topení, včetně podlahového vytápění a regulace.",
+      "foto": "https://www.plynotop.cz/userfiles/images/casia.jpg"
+    },
+    {
+      "nazev": "Plynové kotelny a pece",
+      "text": "Montáž plynových kotelen a pecí, kondenzační kotle a příprava teplé vody.",
+      "foto": "https://www.plynotop.cz/userfiles/images/panelak_hostinne.jpg"
+    },
+    {
+      "nazev": "Voda a kanalizace",
+      "text": "Vnitřní vodovod a kanalizace, optická kontrola kanalizačních rozvodů a čištění strojním perem a tlakovou vodou."
+    },
+    {
+      "nazev": "Rozvody plynu",
+      "text": "Domovní i průmyslové plynovody a rozvody propan-butanu. Lisovací tvarovky bez nutnosti svařování či pájení."
+    },
+    {
+      "nazev": "Tepelná čerpadla a solární systémy",
+      "text": "Montáž tepelných čerpadel a solárních systémů pro domy, školy i provozovny."
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Revize plynových spotřebičů",
+      "Centrální vysavače BEAM",
+      "Krby a krbová kamna – dodávka a montáž",
+      "Montáž a rozvody LTO",
+      "Zamražování potrubí",
+      "Projektová činnost a zednické práce"
+    ]
+  },
+  "galerie_nadpis": "Z naší práce",
+  "galerie_text": "Kotelny, rozvody a stavby v Krkonoších a Podkrkonoší, na kterých jsme dělali vodu, plyn a topení.",
+  "galerie": [
+    {
+      "foto": "https://www.plynotop.cz/userfiles/images/panelak_hostinne.jpg",
+      "popis": "Plynová kotelna se zásobníkem"
+    },
+    {
+      "foto": "https://www.plynotop.cz/userfiles/images/casia.jpg",
+      "popis": "Rozdělovač topení – Casia Trutnov"
+    },
+    {
+      "foto": "https://www.plynotop.cz/userfiles/images/ms_hostinne.jpg",
+      "popis": "Mateřská škola Hostinné"
+    },
+    {
+      "foto": "https://www.plynotop.cz/userfiles/images/techtex.jpg",
+      "popis": "Pension Techtex Hostinné"
+    },
+    {
+      "foto": "https://www.plynotop.cz/userfiles/images/pecka%20111.jpg",
+      "popis": "Autokemp Pecka"
+    },
+    {
+      "foto": "https://www.plynotop.cz/userfiles/images/lidl_3.jpg",
+      "popis": "LIDL Vrchlabí"
+    },
+    {
+      "foto": "https://www.plynotop.cz/userfiles/images/holky%20050.jpg",
+      "popis": "Tým Plynotopu"
+    }
+  ],
+  "onas": {
+    "foto": "https://www.plynotop.cz/userfiles/images/firma_budova.jpg",
+    "nadpis": "Z Chotěvic do Hostinného, v oboru od roku 1990",
+    "odstavce": [
+      "Firma Plynotop vznikla v roce 1990 v Chotěvicích a postupně získávala zákazníky v Hostinném a okolí. V roce 1995 jsme si pronajali prostory v Hostinném a v roce 1999 koupili a zrekonstruovali vlastní objekt v Husitské ulici.",
+      "Dnes děláme montážní a servisní práce nejen pro region Krkonoš a Podkrkonoší, ale i na dalších místech České republiky. Klademe důraz na přání zákazníka – záruční i pozáruční servis je samozřejmost.",
+      "Pracovníci firmy mají odpovídající kvalifikaci a příslušná oprávnění včetně státních zkoušek."
+    ],
+    "fakta": [
+      {
+        "hodnota": "1990",
+        "popis": "založení firmy"
+      },
+      {
+        "hodnota": "1999",
+        "popis": "vlastní objekt v Hostinném"
+      }
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Kancelář",
+      "odstavce": [
+        "Husitská 599, 543 71 Hostinné"
+      ],
+      "radky": [
+        [
+          "Po–Pá",
+          "7:30–14:30"
+        ]
+      ]
+    },
+    {
+      "nadpis": "Značky, se kterými pracujeme",
+      "odstavce": [
+        "Buderus, Junkers, Weishaupt, Immergas, Hermann, Verner, Mora, Therm, Baxi, Giacomini, Reflex, Beam, Honeywell, Atmos, Regulus, Vaillant a další."
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Napište nám, co potřebujete",
+  "kontakt_text": "Zakázky přijímá majitel Robert Šťastný, objednávky servisu Martin Fiala. Popište stručně, o co jde, a ozveme se vám.",
+  "form_moznosti": [
+    "Topení nebo kotel",
+    "Plynová kotelna, rozvody plynu",
+    "Voda a kanalizace",
+    "Tepelné čerpadlo, solární systém",
+    "Servis nebo revize",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. výměna plynového kotle v rodinném domě v Hostinném…",
+  "stary_web": "https://www.plynotop.cz/",
+  "stary_bez_https": false,
+  "domena": "plynotop.cz",
+  "problemy": [
+    "Úvodní stránka začíná novinkami z března 2014",
+    "Akční nabídky platily do roku 2014",
+    "U objednávek je e-mail s překlepem (plynotp.cz)",
+    "V patičce © 2010, reference končí rokem 2014"
+  ],
+  "prinosy": [
+    "Aktuální informace hned na úvodní stránce",
+    "Správné kontakty přehledně na jednom místě",
+    "Poptávkový formulář přímo na webu",
+    "Vaše kotelny a zakázky na první pohled"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

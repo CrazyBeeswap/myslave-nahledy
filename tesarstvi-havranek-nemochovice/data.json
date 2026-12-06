@@ -1,0 +1,168 @@
+{
+  "theme": "remeslo",
+  "barva": "#6B3A1E",
+  "firma": "MH Tesařství",
+  "znacka": "H",
+  "podtitul": "Tesařství Martin Havránek · Nemochovice",
+  "claim": "krovy, dřevostavby a tesařské práce",
+  "popis": "Výroba a montáž krovů, typové dřevostavby, nástavby, altány a obklady Thermowood. Tesařské práce Martina Havránka z Nemochovic od roku 1997.",
+  "telefon": "602 547 556",
+  "telefon_href": "+420602547556",
+  "email": "tesarstvi.havranek@seznam.cz",
+  "adresa": "Nemochovice 74, 683 33",
+  "provozovatel": "Martin Havránek",
+  "ico": "",
+  "rok": "2026",
+  "cta_horni": "Nezávazná poptávka",
+  "cta_mobil": "Poptat",
+  "hero": {
+    "eyebrow": "Tesařství Martin Havránek",
+    "nadpis": "Krovy a dřevostavby <em>od roku 1997</em>",
+    "text": "Vyrobíme a kompletně namontujeme krov, včetně klempířských a pokrývačských prací. Stavíme typové dřevěné domy, nástavby, altány, pergoly i garážová stání.",
+    "cta": "Poptat tesařské práce",
+    "chips": [
+      "Tesařské práce od roku 1997",
+      "Výroba i montáž krovů",
+      "Impregnace řeziva Bochemit QB"
+    ],
+    "foto": "https://mh-tesarstvi.cz/images/foto/krovy/kucerov/01.jpg",
+    "foto_alt": "Nový valbový krov na rodinném domě v Kučerově",
+    "foto2": "https://mh-tesarstvi.cz/images/foto/krovy/revitalizace-kasaren/00.jpg",
+    "badge_nadpis": "Nemochovice",
+    "badge_text": "Krovy od Kučerova po Vysoké Mýto"
+  },
+  "sluzby_nadpis": "Všechno, co se dá postavit ze dřeva",
+  "sluzby_text": "Od krovu rodinného domu po střechu stájí nebo kasáren. Řezivo standardně impregnujeme pro vyšší odolnost.",
+  "sluzby": [
+    {
+      "nazev": "Krovy",
+      "text": "Výroba a kompletní montáž krovů, na přání i s dodávkou klempířských a pokrývačských prací.",
+      "foto": "https://mh-tesarstvi.cz/images/foto/krovy/sumice/03.jpg"
+    },
+    {
+      "nazev": "Dřevostavby",
+      "text": "Montáž typových dřevěných domů podle našich vlastních projektů, nebo individuální projekt podle vašeho přání.",
+      "foto": "https://mh-tesarstvi.cz/images/foto/drevostavby/1.jpg"
+    },
+    {
+      "nazev": "Obklady Thermowood",
+      "text": "Obklady a obkladové hranoly Thermowood, například pro zakázku v Praze.",
+      "foto": "https://mh-tesarstvi.cz/images/foto/krovy/sumice/00.jpg"
+    },
+    {
+      "nazev": "Nástavby a vestavby",
+      "text": "Půdní vestavby a dřevěné nástavby celého patra."
+    },
+    {
+      "nazev": "Altány, pergoly a garážová stání",
+      "text": "Altány, pergoly, přístřešky různého typu a stání pro auta."
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Dodávka a montáž střešních oken včetně žaluzií a markýz",
+      "Prodej řeziva, hoblování a frézování",
+      "Bednění schodů, palubové záklopy a podhledy",
+      "Profilování zhlaví trámů a ozdobných konců",
+      "Lambríny a vybavení pro jízdárny"
+    ]
+  },
+  "galerie_nadpis": "Ukázky naší práce",
+  "galerie_text": "Krovy, střechy a dřevostavby, které jsme postavili.",
+  "galerie": [
+    {
+      "foto": "https://mh-tesarstvi.cz/images/foto/krovy/kucerov/01.jpg",
+      "popis": "Valbový krov rodinného domu, Kučerov"
+    },
+    {
+      "foto": "https://mh-tesarstvi.cz/images/foto/krovy/kucerov/03.jpg",
+      "popis": "Hotová střecha, Kučerov"
+    },
+    {
+      "foto": "https://mh-tesarstvi.cz/images/foto/krovy/revitalizace-kasaren/00.jpg",
+      "popis": "Nový krov kasáren, Vysoké Mýto"
+    },
+    {
+      "foto": "https://mh-tesarstvi.cz/images/foto/krovy/nemochovice-staje/02.jpg",
+      "popis": "Nová střecha stájí, Nemochovice"
+    },
+    {
+      "foto": "https://mh-tesarstvi.cz/images/foto/krovy/sumice/03.jpg",
+      "popis": "Krov, Viničné Šumice"
+    },
+    {
+      "foto": "https://mh-tesarstvi.cz/images/foto/krovy/sumice/00.jpg",
+      "popis": "Krov a obklad Thermowood, Viničné Šumice"
+    },
+    {
+      "foto": "https://mh-tesarstvi.cz/images/foto/krovy/03.jpg",
+      "popis": "Krov podkroví zevnitř"
+    },
+    {
+      "foto": "https://mh-tesarstvi.cz/images/foto/drevostavby/1.jpg",
+      "popis": "Stavba dřevostavby"
+    }
+  ],
+  "onas": {
+    "foto": "https://mh-tesarstvi.cz/images/foto/krovy/kucerov/00.jpg",
+    "nadpis": "Tesařské řemeslo s dlouholetou praxí",
+    "odstavce": [
+      "Naší hlavní činností jsou veškeré tesařské práce: výroba a kompletní montáž krovů, bednění schodů, přístřešky různého typu, altány, pergoly a další. Tyto práce děláme už od roku 1997.",
+      "Dlouholetá praxe se dřevem nás přivedla i k dřevostavbám. Montujeme typové dřevěné domy podle vlastních projektů, které zohledňují naše zkušenosti i přání zákazníků."
+    ],
+    "fakta": [
+      {
+        "hodnota": "1997",
+        "popis": "tesařské práce od roku"
+      },
+      {
+        "hodnota": "Bochemit QB",
+        "popis": "standardní impregnace řeziva"
+      }
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Prodej a úprava řeziva",
+      "odstavce": [
+        "Prodáváme řezivo a upravujeme ho hoblováním, frézováním a dalšími úpravami. Standardním postupem je impregnace řeziva přípravkem Bochemit QB pro vyšší odolnost."
+      ]
+    },
+    {
+      "nadpis": "Kde jsme pracovali",
+      "odstavce": [
+        "Kučerov, Nemochovice (stáje), Vysoké Mýto (revitalizace bývalých kasáren), Viničné Šumice, ZŠ Moravské Knínice, Praha, Brankovice, Brno-Jundrov, Slavkov u Brna."
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Pošlete poptávku, ozveme se vám",
+  "kontakt_text": "Napište, co potřebujete postavit nebo opravit. Telefon 602 547 556, fax 517 369 005.",
+  "form_moznosti": [
+    "Krov",
+    "Dřevostavba",
+    "Nástavba nebo vestavba",
+    "Altán, pergola, garážové stání",
+    "Obklad Thermowood",
+    "Řezivo",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. nový krov na rodinný dům, cca 10 × 12 m…",
+  "stary_web": "https://mh-tesarstvi.cz/",
+  "stary_bez_https": false,
+  "domena": "mh-tesarstvi.cz",
+  "problemy": [
+    "Na mobilu se nedá číst (bez mobilní verze)",
+    "Nabídka dřevostaveb uvádí ceny pro rok 2009",
+    "Krovy, altány a garáže: jen fotky bez popisu",
+    "Telefon chybí na úvodní stránce"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Telefon a poptávka na každé stránce",
+    "Služby s popisem i fotkami realizací",
+    "Velké fotky krovů a dřevostaveb"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}
