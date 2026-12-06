@@ -1,0 +1,163 @@
+{
+  "theme": "kov",
+  "barva": "#2B4C6F",
+  "firma": "Zámečnictví Bártl",
+  "znacka": "B",
+  "podtitul": "Nerez, zábradlí a zámečnické práce · Plzeň",
+  "claim": "nerezová zábradlí, schodiště a zámečnické práce na zakázku",
+  "popis": "Zámečnictví Pavla Bártla z Plzně: zábradlí a schodiště z nerezu v kombinaci se sklem nebo dřevem, stříšky, mříže, brány a nerezové vestavěné skříně na zakázku.",
+  "telefon": "775 642 286",
+  "telefon_href": "+420775642286",
+  "email": "zamecnictvi-bartl@seznam.cz",
+  "adresa": "Harantova 1572/7, 301 00 Plzeň – Jižní Předměstí",
+  "provozovatel": "Pavel Bártl",
+  "ico": "69942234",
+  "rok": "2026",
+  "cta_horni": "Nezávazná poptávka",
+  "cta_mobil": "Poptat",
+  "hero": {
+    "eyebrow": "Zámečnictví Pavel Bártl · Plzeň",
+    "nadpis": "Zábradlí a schodiště z <em>nerezu</em> na míru",
+    "text": "Specializujeme se na práci s nerezem: zábradlí a schodiště i v kombinaci se sklem nebo dřevem, stříšky, mříže a nerezové vestavěné skříně. Většinou vyrábíme na zakázku podle vašeho přání.",
+    "cta": "Poptat zábradlí nebo schodiště",
+    "chips": [
+      "Specializace na nerez",
+      "Konzultace a odhad ceny zdarma",
+      "Montáž i o víkendech"
+    ],
+    "foto": "https://zamecnictvi-bartl.webnode.cz/images/200002359-2cd342dcd8-public/Exteri%C3%A9r+%C4%8D.14a.JPG?s3=1",
+    "foto_alt": "Venkovní zábradlí od Zámečnictví Bártl",
+    "foto2": "https://zamecnictvi-bartl.webnode.cz/images/200003808-195eb1a56a-public/zabradli+kov%2C+drevo.jpg?s3=1",
+    "badge_nadpis": "Plzeň – Jižní Předměstí",
+    "badge_text": "Zakázková výroba a montáž"
+  },
+  "sluzby_nadpis": "Co pro vás vyrobíme",
+  "sluzby_text": "Většinu práce děláme na zakázku. Ozvěte se, poradíme a zdarma odhadneme cenu.",
+  "sluzby": [
+    {
+      "nazev": "Nerezová zábradlí a schodiště",
+      "text": "Schodiště a zábradlí z nerezu, i v kombinaci se sklem nebo dřevem, do interiéru i exteriéru.",
+      "foto": "https://zamecnictvi-bartl.webnode.cz/images/200000568-b83dcb9360-public/DSC00008.JPG?s3=1"
+    },
+    {
+      "nazev": "Balkony, terasy a bazény",
+      "text": "Zábradlí pro balkony, terasy a k bazénům, včetně zábradlí pro francouzská okna.",
+      "foto": "https://zamecnictvi-bartl.webnode.cz/images/200000574-b8c94b9c37-public/bartl2.JPG?s3=1"
+    },
+    {
+      "nazev": "Stříšky nad dveře a okna",
+      "text": "Výroba a montáž stříšek nad dveře, balkony a francouzská okna – z kovu, kovu s plastem nebo se sklem."
+    },
+    {
+      "nazev": "Nerezové vestavěné skříně",
+      "text": "Vestavěné skříně z nerezu na míru do interiéru i exteriéru.",
+      "foto": "https://zamecnictvi-bartl.webnode.cz/images/200003850-251952612d-public/DSC00090.JPG?s3=1"
+    },
+    {
+      "nazev": "Mříže, brány a ploty",
+      "text": "Okenní mříže standardní i ozdobné, brány a ploty podle vašeho přání."
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Recepční a barové prvky z nerezu",
+      "Držáky na vlajky",
+      "Svářečské a zámečnické práce",
+      "Zakázková výroba podle přání"
+    ]
+  },
+  "galerie_nadpis": "Ukázky naší práce",
+  "galerie_text": "Zábradlí, schodiště a nerezové prvky, které jsme vyrobili a namontovali.",
+  "galerie": [
+    {
+      "foto": "https://zamecnictvi-bartl.webnode.cz/images/200002359-2cd342dcd8-public/Exteri%C3%A9r+%C4%8D.14a.JPG?s3=1",
+      "popis": "Exteriér č. 14"
+    },
+    {
+      "foto": "https://zamecnictvi-bartl.webnode.cz/images/200003808-195eb1a56a-public/zabradli+kov%2C+drevo.jpg?s3=1",
+      "popis": "Zábradlí kov a dřevo"
+    },
+    {
+      "foto": "https://zamecnictvi-bartl.webnode.cz/images/200000568-b83dcb9360-public/DSC00008.JPG?s3=1",
+      "popis": "Zábradlí kov, sklo, dřevo"
+    },
+    {
+      "foto": "https://zamecnictvi-bartl.webnode.cz/images/200002358-4c6844d626-public/Exteri%C3%A9r+%C4%8D.13.JPG?s3=1",
+      "popis": "Exteriér č. 13"
+    },
+    {
+      "foto": "https://zamecnictvi-bartl.webnode.cz/images/200000574-b8c94b9c37-public/bartl2.JPG?s3=1",
+      "popis": "Zábradlí"
+    },
+    {
+      "foto": "https://zamecnictvi-bartl.webnode.cz/images/200003852-afa7cb0a1b-public/exterier+0.JPG?s3=1",
+      "popis": "Exteriér č. 10"
+    },
+    {
+      "foto": "https://zamecnictvi-bartl.webnode.cz/images/200003850-251952612d-public/DSC00090.JPG?s3=1",
+      "popis": "Nerezová vestavěná skříň"
+    }
+  ],
+  "onas": {
+    "foto": "https://zamecnictvi-bartl.webnode.cz/images/200000568-b83dcb9360-public/DSC00008.JPG?s3=1",
+    "nadpis": "Dvakrát měř, jednou řež",
+    "odstavce": [
+      "Zámečnictví Pavla Bártla z Plzně se specializuje na práci s nerezem. Vyrábíme hlavně na zakázku – zábradlí, schodiště, stříšky, mříže i nerezové vestavěné skříně.",
+      "Konzultace a hrubý odhad ceny jsou zdarma. Montáž zvládneme i o víkendech."
+    ],
+    "fakta": [
+      {
+        "hodnota": "2000",
+        "popis": "živnost od roku"
+      },
+      {
+        "hodnota": "Zdarma",
+        "popis": "konzultace a odhad ceny"
+      },
+      {
+        "hodnota": "Po–Ne",
+        "popis": "7:00–17:00"
+      }
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Kdy nás zastihnete",
+      "odstavce": [
+        "Mimo tuto dobu kdykoliv po telefonické domluvě. Montáž i o víkendech."
+      ],
+      "radky": [
+        ["Po–Ne", "7:00–17:00"]
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Napište nám, co potřebujete",
+  "kontakt_text": "Popište, co byste chtěli vyrobit. Když nezareagujeme na písemnou zprávu do dvou dnů, zavolejte nebo pošlete SMS.",
+  "form_moznosti": [
+    "Zábradlí",
+    "Schodiště",
+    "Stříška nad dveře nebo okno",
+    "Nerezová vestavěná skříň",
+    "Mříže, brána, plot",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. nerezové zábradlí na balkon, délka cca 4 m, výplň sklo…",
+  "stary_web": "https://zamecnictvi-bartl.webnode.cz/",
+  "stary_bez_https": false,
+  "domena": "zamecnictvi-bartl.webnode.cz",
+  "problemy": [
+    "Na mobilu se nedá číst (chybí mobilní verze)",
+    "V patičce © 2010, web stále „ve zkušebním provozu“",
+    "Poslední novinky a akce jsou z let 2011–2012",
+    "Fotky zakázek jen jako malé náhledy"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Velké fotky zábradlí a schodišť hned na úvod",
+    "Poptávkový formulář s výběrem práce",
+    "Aktuální nabídka bez starých akcí"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

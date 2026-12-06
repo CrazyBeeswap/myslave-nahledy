@@ -1,0 +1,160 @@
+{
+  "theme": "stavby",
+  "barva": "#1F4E79",
+  "firma": "Tomáš Kedroň – zednické práce",
+  "znacka": "K",
+  "podtitul": "Zednické a obkladačské práce · Třebíč a okolí",
+  "claim": "zednické, obkladačské a malířské práce v Třebíči a okolí",
+  "popis": "Tomáš Kedroň – rekonstrukce bytových jader, obklady a dlažby, sádrokarton, omítky, zámková dlažba i malování. Třebíč a okolí.",
+  "telefon": "774 326 322",
+  "telefon_href": "+420774326322",
+  "email": "zednik@kedron.cz",
+  "adresa": "Číměř 70, 675 01",
+  "provozovatel": "Tomáš Kedroň",
+  "ico": "88636577",
+  "rok": "2026",
+  "cta_horni": "Nezávazná poptávka",
+  "cta_mobil": "Poptat",
+  "hero": {
+    "eyebrow": "Tomáš Kedroň · Třebíč a okolí",
+    "nadpis": "Koupelny, obklady a dlažby <em>od zedníka</em> z Třebíče",
+    "text": "Rekonstruuji bytová jádra, kladu obklady a dlažby, stavím sádrokartony a dělám omítky i zámkovou dlažbu. Pracuji v Třebíči a okolí.",
+    "cta": "Poptat zednické práce",
+    "chips": [
+      "Třebíč a okolí",
+      "Obklady a dlažby",
+      "Vlastní doprava do 2 t"
+    ],
+    "foto": "https://www.kedron.cz/obrazek/3/p1010664-jpg/",
+    "foto_alt": "Obklady – ukázka práce Tomáše Kedroně",
+    "foto2": "https://www.kedron.cz/obrazek/3/p1060455-jpg/",
+    "badge_nadpis": "Třebíč a okolí",
+    "badge_text": "Zednické a malířské práce"
+  },
+  "sluzby_nadpis": "Co pro vás udělám",
+  "sluzby_text": "Od rekonstrukce koupelny po zámkovou dlažbu před domem.",
+  "sluzby": [
+    {
+      "nazev": "Rekonstrukce bytových jader",
+      "text": "Kompletní přestavba koupelny a WC v panelovém i cihlovém bytě.",
+      "foto": "https://www.kedron.cz/obrazek/3/obraz196-jpg/"
+    },
+    {
+      "nazev": "Obklady a dlažby",
+      "text": "Pokládka obkladů a dlažeb včetně epoxidových spárovacích hmot.",
+      "foto": "https://www.kedron.cz/obrazek/3/p1010671-jpg/"
+    },
+    {
+      "nazev": "Sádrokartonové konstrukce",
+      "text": "Příčky, podhledy a předstěny ze sádrokartonu.",
+      "foto": "https://www.kedron.cz/obrazek/3/tomas-3-jpg/"
+    },
+    {
+      "nazev": "Omítky, štuky, betony",
+      "text": "Omítky a štuky, betonování a rekonstrukce omítek v panelových domech."
+    },
+    {
+      "nazev": "Zámková dlažba a betonové ploty",
+      "text": "Dlažby kolem domu, vjezdy a betonové ploty.",
+      "foto": "https://www.kedron.cz/obrazek/3/p1050727-jpg/"
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Montáž a oprava žaluzií (vertikálních i horizontálních)",
+      "Montáž parapetů",
+      "Sítě proti hmyzu – montáž a opravy",
+      "Seřizování plastových a dřevěných oken",
+      "Doprava do 2 tun materiálu (písek, štěrk, uhlí, cihly)",
+      "Malování, nátěry, nástřiky",
+      "Čištění koberců, sedaček a interiérů aut"
+    ]
+  },
+  "galerie_nadpis": "Ukázky mé práce",
+  "galerie_text": "Obklady, dlažby, sádrokartony a zámková dlažba z Třebíče a okolí.",
+  "galerie": [
+    {
+      "foto": "https://www.kedron.cz/obrazek/3/p1010664-jpg/",
+      "popis": "Obklady"
+    },
+    {
+      "foto": "https://www.kedron.cz/obrazek/3/obraz196-jpg/",
+      "popis": "Dlažby"
+    },
+    {
+      "foto": "https://www.kedron.cz/obrazek/3/sam-0241-jpg/",
+      "popis": "Obklady"
+    },
+    {
+      "foto": "https://www.kedron.cz/obrazek/3/p1030151-jpg/",
+      "popis": "Dlažby"
+    },
+    {
+      "foto": "https://www.kedron.cz/obrazek/3/tomas-3-jpg/",
+      "popis": "Sádrokartony"
+    },
+    {
+      "foto": "https://www.kedron.cz/obrazek/3/p1060455-jpg/",
+      "popis": "Zámková dlažba"
+    }
+  ],
+  "onas": {
+    "foto": "https://www.kedron.cz/obrazek/3/p1030151-jpg/",
+    "nadpis": "Zednické a malířské práce v Třebíči a okolí",
+    "odstavce": [
+      "Jsem Tomáš Kedroň a dělám zednické a malířské práce v Třebíči a okolí – od rekonstrukcí bytových jader a obkladů přes sádrokartony a omítky až po zámkovou dlažbu a betonové ploty.",
+      "Kromě toho zajistím malování a nástřiky, čištění koberců a sedaček i dopravu materiálu do 2 tun."
+    ],
+    "fakta": [
+      {
+        "hodnota": "Knauf",
+        "popis": "certifikáty SDK a Insulation"
+      },
+      {
+        "hodnota": "Armstrong",
+        "popis": "certifikát"
+      },
+      {
+        "hodnota": "2 t",
+        "popis": "vlastní doprava materiálu"
+      }
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Kde pracuji",
+      "odstavce": [
+        "Třebíč a okolí."
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Napište mi, co potřebujete",
+  "kontakt_text": "Popište práci, kterou potřebujete, a ozvu se vám.",
+  "form_moznosti": [
+    "Rekonstrukce koupelny / bytového jádra",
+    "Obklady a dlažby",
+    "Sádrokarton, omítky",
+    "Zámková dlažba, plot",
+    "Malování, čištění, doprava",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. obklad koupelny v paneláku, cca 6 m² dlažby…",
+  "stary_web": "https://www.kedron.cz/",
+  "stary_bez_https": false,
+  "domena": "kedron.cz",
+  "problemy": [
+    "Na mobilu se nedá číst (bez mobilní verze)",
+    "Úvodní stránka bez jediné fotky",
+    "Fotky v galerii bez popisu zakázek",
+    "Malování a čištění odkazují na jiný web"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Vaše koupelny a dlažby hned na úvodu",
+    "Poptávkový formulář přímo na webu",
+    "Všechny služby přehledně na jednom místě"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

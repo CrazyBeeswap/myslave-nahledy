@@ -1,0 +1,184 @@
+{
+  "theme": "voda",
+  "barva": "#1F4E79",
+  "firma": "Instalatér a topenář Roman Peloušek",
+  "znacka": "P",
+  "podtitul": "Instalatérské a topenářské práce · Brno a okolí",
+  "claim": "instalatérské a topenářské práce v Brně a Jihomoravském kraji",
+  "popis": "Vodoinstalace, ústřední a podlahové topení, výměna plynových kotlů a ohřívačů, odpady a kanalizace. Roman Peloušek, Holasice – Brno, okolí a Jihomoravský kraj, od roku 2000.",
+  "telefon": "737 683 006",
+  "telefon_href": "+420737683006",
+  "email": "roman.pelousek@centrum.cz",
+  "adresa": "Rozhraní 353, Holasice (Brno-venkov)",
+  "provozovatel": "Roman Peloušek",
+  "ico": "72309962",
+  "rok": "2026",
+  "cta_horni": "Nezávazná poptávka",
+  "cta_mobil": "Poptat",
+  "hero": {
+    "eyebrow": "Instalatér – topenář – spolehlivost – kvalita",
+    "nadpis": "Voda a topení od návrhu <em>po montáž</em>",
+    "text": "Připravíme cenovou nabídku, zajistíme materiál a namontujeme vodu, odpady, topení i kotel. Pro rodinné domy, byty i kanceláře v Brně, okolí a Jihomoravském kraji.",
+    "cta": "Poptat instalatéra",
+    "chips": [
+      "Firma od roku 2000",
+      "Dodávka i montáž",
+      "Brno a Jihomoravský kraj"
+    ],
+    "foto": "https://instalater-topenar-brno.webnode.cz/images/200000085-e7c36e8be0-public/Koupelna-1.jpg?s3=1",
+    "foto_alt": "Koupelna po instalaci – Roman Peloušek",
+    "foto2": "https://instalater-topenar-brno.webnode.cz/images/200000084-96b5297afe-public/Kotel-1.jpg?s3=1",
+    "badge_nadpis": "Holasice u Brna",
+    "badge_text": "Brno, okolí a Jihomoravský kraj"
+  },
+  "sluzby_nadpis": "Instalatérské a topenářské práce",
+  "sluzby_text": "Dodávka a montáž materiálu i zařizovacích předmětů. Poradíme s úspornými materiály a výrobci a navrhneme rozvody i počet a velikost radiátorů.",
+  "sluzby": [
+    {
+      "nazev": "Vodoinstalace",
+      "text": "Rozvody vody z plastu PPR, mědi pájené nebo lisované i z pozinkovaného potrubí."
+    },
+    {
+      "nazev": "Ústřední vytápění",
+      "text": "Lisované rozvody a deskové radiátory. Navrhneme rozvody a určíme počet a velikost radiátorů.",
+      "foto": "https://instalater-topenar-brno.webnode.cz/images/200000022-8965f8a605-public/komplet+kotle+a+z%C3%A1sobn%C3%ADku-1.jpg?s3=1"
+    },
+    {
+      "nazev": "Výměna kotlů a ohřívačů",
+      "text": "Výměna plynových kotlů a ohřívačů vody, montáž kondenzačních, zplyňovacích, elektrických i plynových kotlů.",
+      "foto": "https://instalater-topenar-brno.webnode.cz/images/200000084-96b5297afe-public/Kotel-1.jpg?s3=1"
+    },
+    {
+      "nazev": "Podlahové vytápění",
+      "text": "Montáž podlahového topení, doporučujeme systémy Rehau a Gabotherm.",
+      "foto": "https://instalater-topenar-brno.webnode.cz/images/200000093-d87a2d973c-public/Podlahov%C3%A9+vyt%C3%A1p%C4%9Bn%C3%AD-11.jpg?s3=1"
+    },
+    {
+      "nazev": "Koupelny a zařizovací předměty",
+      "text": "Rekonstrukce koupelen a kompletace zařizovacích předmětů – Ravak, Jika, Kludi, Hansgrohe, Grohe, Geberit.",
+      "foto": "https://instalater-topenar-brno.webnode.cz/images/200000086-01c6f02b04-public/Koupelna+2-1.jpg?s3=1"
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Odpady a kanalizace (systémy HT a KG)",
+      "Cenové poradenství a optimalizace projektu",
+      "Tlakové zkoušky potrubí a topné zkoušky",
+      "Zajištění servisního technika ke spuštění kotle"
+    ]
+  },
+  "postup_nadpis": "Jak zakázka probíhá",
+  "postup_text": "Od cenové nabídky po předání se zárukou.",
+  "postup": [
+    {
+      "nazev": "Nabídka a návrh",
+      "text": "Připravíme cenovou nabídku, optimalizujeme projekt a navrhneme rozvody a radiátory."
+    },
+    {
+      "nazev": "Materiál a demontáž",
+      "text": "Zajistíme materiál a demontujeme stávající zařízení."
+    },
+    {
+      "nazev": "Montáž",
+      "text": "Namontujeme vodovod, odpady, kanalizaci, topení a kotel."
+    },
+    {
+      "nazev": "Zkoušky a předání",
+      "text": "Tlakové a topné zkoušky, spuštění kotle servisním technikem, kompletace a záruka."
+    }
+  ],
+  "galerie_nadpis": "Ukázky naší práce",
+  "galerie_text": "Koupelny, kotelny a podlahové topení z našich zakázek.",
+  "galerie": [
+    {
+      "foto": "https://instalater-topenar-brno.webnode.cz/images/200000085-e7c36e8be0-public/Koupelna-1.jpg?s3=1",
+      "popis": "Koupelna"
+    },
+    {
+      "foto": "https://instalater-topenar-brno.webnode.cz/images/200000086-01c6f02b04-public/Koupelna+2-1.jpg?s3=1",
+      "popis": "Koupelna"
+    },
+    {
+      "foto": "https://instalater-topenar-brno.webnode.cz/images/200000084-96b5297afe-public/Kotel-1.jpg?s3=1",
+      "popis": "Kotel"
+    },
+    {
+      "foto": "https://instalater-topenar-brno.webnode.cz/images/200000022-8965f8a605-public/komplet+kotle+a+z%C3%A1sobn%C3%ADku-1.jpg?s3=1",
+      "popis": "Kotel se zásobníkem"
+    },
+    {
+      "foto": "https://instalater-topenar-brno.webnode.cz/images/200000093-d87a2d973c-public/Podlahov%C3%A9+vyt%C3%A1p%C4%9Bn%C3%AD-11.jpg?s3=1",
+      "popis": "Podlahové vytápění"
+    }
+  ],
+  "onas": {
+    "foto": "https://instalater-topenar-brno.webnode.cz/images/200000022-8965f8a605-public/komplet+kotle+a+z%C3%A1sobn%C3%ADku-1.jpg?s3=1",
+    "nadpis": "Instalatér a topenář z Holasic u Brna",
+    "odstavce": [
+      "Naše firma vznikla v roce 2000. Děláme instalatérské a topenářské práce v Brně, okolí a v Jihomoravském kraji – pro rodinné domy, byty i kanceláře.",
+      "Zajistíme dodávku i montáž materiálu a zařizovacích předmětů. Doporučujeme ověřené výrobce: Ekoplastik, Protherm, Baxi, Junkers, Dakon, Vaillant, Korado a další."
+    ],
+    "fakta": [
+      {
+        "hodnota": "2000",
+        "popis": "založení firmy"
+      },
+      {
+        "hodnota": "JMK",
+        "popis": "Brno, okolí a Jihomoravský kraj"
+      },
+      {
+        "hodnota": "Záruka",
+        "popis": "na provedenou práci"
+      }
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Kde působíme",
+      "odstavce": [
+        "Brno a okolí, celý Jihomoravský kraj. Rodinné domy, byty i kanceláře."
+      ]
+    },
+    {
+      "nadpis": "Materiály a výrobci",
+      "radky": [
+        ["Vodoinstalace", "PPR (Ekoplastik), měď, pozink"],
+        ["Kotle", "Protherm, Baxi, Junkers, Dakon, Vaillant"],
+        ["Radiátory", "Korado"],
+        ["Podlahové topení", "Rehau, Gabotherm"],
+        ["Zařizovací předměty", "Ravak, Jika, RAF, Kludi, Hansgrohe, Grohe, Geberit"]
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Napište nám, co potřebujete",
+  "kontakt_text": "Popište zakázku a pošleme vám cenovou nabídku.",
+  "form_moznosti": [
+    "Vodoinstalace",
+    "Ústřední topení",
+    "Výměna kotle nebo ohřívače",
+    "Podlahové vytápění",
+    "Koupelna",
+    "Odpady a kanalizace",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. výměna plynového kotle v rodinném domě, Brno-venkov…",
+  "stary_web": "https://instalater-topenar-brno.webnode.cz/",
+  "stary_bez_https": false,
+  "domena": "instalater-topenar-brno.webnode.cz",
+  "problemy": [
+    "Na mobilu se nedá pohodlně číst (bez mobilní verze)",
+    "Adresa webu z kontaktu vede na parkovací stránku",
+    "V patičce reklama „Vytvořte si www stránky zdarma“",
+    "V kontaktech jsou tři různé adresy"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Vlastní doména bez cizí reklamy",
+    "Poptávkový formulář přímo na váš e-mail",
+    "Fotky zakázek a služby na první pohled"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

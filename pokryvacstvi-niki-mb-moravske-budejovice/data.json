@@ -1,0 +1,185 @@
+{
+  "theme": "stavby",
+  "barva": "#8F2D14",
+  "firma": "NiKi MB – Pokrývačství",
+  "znacka": "N",
+  "podtitul": "Pokrývačské a klempířské práce · Moravské Budějovice",
+  "claim": "pokrývačské a klempířské práce, střešní okna a solární kolektory",
+  "popis": "NiKi MB, s.r.o. z Moravských Budějovic – nové ploché i šikmé střechy, opravy a rekonstrukce krytin, okapy, střešní okna a solární kolektory.",
+  "telefon": "775 374 481",
+  "telefon_href": "+420775374481",
+  "dalsi_telefony": [
+    {
+      "kdo": "Kancelář",
+      "cislo": "561 019 022",
+      "href": "+420561019022"
+    },
+    {
+      "kdo": "Rychlý kontakt",
+      "cislo": "777 854 343",
+      "href": "+420777854343"
+    }
+  ],
+  "email": "pokryvacstvi@nikimb.eu",
+  "adresa": "Pivovarská 67, 676 02 Moravské Budějovice",
+  "adresa_popis": "Kancelář",
+  "provozovatel": "NiKi MB, s.r.o.",
+  "ico": "26966280",
+  "rok": "2026",
+  "cta_horni": "Nezávazná poptávka",
+  "cta_mobil": "Poptat",
+  "hero": {
+    "eyebrow": "NiKi MB, s.r.o. · Pokrývačství",
+    "nadpis": "Nové střechy i opravy <em>se zárukou</em>",
+    "text": "Stavíme ploché i šikmé střechy, opravujeme a rekonstruujeme krytiny, osazujeme střešní okna a montujeme solární kolektory. Práci děláme včetně materiálu.",
+    "cta": "Poptat střechu",
+    "chips": [
+      "Certifikovaná firma",
+      "Ploché i šikmé střechy",
+      "Včetně materiálu"
+    ],
+    "foto": "https://www.nikimb.eu/images/stranky/nikimb-001-pokryvacstvi-141105121624.jpg",
+    "foto_alt": "Střecha novostavby RD v Třebíči-Nehradově",
+    "foto2": "https://www.nikimb.eu/images/stranky/nikimb-015-pokryvacstvi-141105122226.jpg",
+    "badge_nadpis": "Moravské Budějovice",
+    "badge_text": "Třebíčsko, Jemnicko a okolí"
+  },
+  "sluzby_nadpis": "Pokrývačské a klempířské práce",
+  "sluzby_text": "Novostavby i rekonstrukce. Poradíme s konkrétní zakázkou a připravíme cenový návrh.",
+  "sluzby": [
+    {
+      "nazev": "Nové střechy",
+      "text": "Ploché i šikmé střechy na novostavbách – od krytiny po klempířské prvky.",
+      "foto": "https://www.nikimb.eu/images/stranky/nikimb-005-pokryvacstvi-141105121823.jpg"
+    },
+    {
+      "nazev": "Opravy a rekonstrukce střech",
+      "text": "Opravy a rekonstrukce střech a střešních krytin.",
+      "foto": "https://www.nikimb.eu/images/stranky/nikimb-012-pokryvacstvi-141105122127.jpg"
+    },
+    {
+      "nazev": "Okapy a svody",
+      "text": "Montáž okapových a svodových systémů a oplechování.",
+      "foto": "https://www.nikimb.eu/images/stranky/nikimb-013-pokryvacstvi-141105122148.jpg"
+    },
+    {
+      "nazev": "Ploché střechy",
+      "text": "Krytiny a izolace plochých střech.",
+      "foto": "https://www.nikimb.eu/images/stranky/nikimb-017-pokryvacstvi-141105122342.jpg"
+    },
+    {
+      "nazev": "Střešní okna a solární kolektory",
+      "text": "Osazení střešních oken a montáž solárních kolektorů na novostavby i rekonstrukce."
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Dodávka materiálu",
+      "Poradenství ke konkrétní zakázce",
+      "Cenový návrh",
+      "Program Zelená úsporám"
+    ]
+  },
+  "galerie_nadpis": "Ukázky našich prací",
+  "galerie_text": "Střechy rodinných domů, restaurace i chaty z Vysočiny a okolí.",
+  "galerie": [
+    {
+      "foto": "https://www.nikimb.eu/images/stranky/nikimb-001-pokryvacstvi-141105121624.jpg",
+      "popis": "Novostavba RD, Třebíč-Nehradov"
+    },
+    {
+      "foto": "https://www.nikimb.eu/images/stranky/nikimb-006-pokryvacstvi-141105121858.jpg",
+      "popis": "Novostavba RD v Jemnici"
+    },
+    {
+      "foto": "https://www.nikimb.eu/images/stranky/nikimb-012-pokryvacstvi-141105122127.jpg",
+      "popis": "RD Okříšky"
+    },
+    {
+      "foto": "https://www.nikimb.eu/images/stranky/nikimb-015-pokryvacstvi-141105122226.jpg",
+      "popis": "Restaurace Na Hrázi, Vranovská přehrada"
+    },
+    {
+      "foto": "https://www.nikimb.eu/images/stranky/nikimb-018-pokryvacstvi-141105122342.jpg",
+      "popis": "Plochá střecha, Moravské Budějovice"
+    },
+    {
+      "foto": "https://www.nikimb.eu/images/stranky/nikimb-023-pokryvacstvi-141105122429.jpg",
+      "popis": "Chata, Šumava"
+    }
+  ],
+  "onas": {
+    "foto": "https://www.nikimb.eu/images/stranky/nikimb-008-pokryvacstvi-141105122031.jpg",
+    "nadpis": "Rodinná firma z Moravských Budějovic",
+    "odstavce": [
+      "NiKi MB, s.r.o. je rodinná firma zapsaná do obchodního rejstříku 2. 5. 2005. Pokrývačství je jednou z jejích hlavních činností.",
+      "Jsme certifikovaná firma a na práci dáváme záruku. Pracujeme s materiály od výrobců jako Bramac, Tondach, Velux, Lindab nebo Satjam."
+    ],
+    "fakta": [
+      {
+        "hodnota": "2005",
+        "popis": "zápis firmy"
+      },
+      {
+        "hodnota": "Záruka",
+        "popis": "certifikovaná firma"
+      }
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Kancelář",
+      "radky": [
+        [
+          "Po–Pá",
+          "8:00–15:00"
+        ],
+        [
+          "So–Ne",
+          "zavřeno"
+        ]
+      ]
+    },
+    {
+      "nadpis": "Ceny",
+      "odstavce": [
+        "Ceny krytin již od 160 Kč/m².",
+        "Jsme plátci DPH. Na konkrétní dotazy rádi odpovíme."
+      ]
+    },
+    {
+      "nadpis": "Materiály, se kterými pracujeme",
+      "odstavce": [
+        "První Chodská, Bramac, Tondach, Velux, KM Beta, Satjam, Lindab, Dehtochema."
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Pošlete poptávku střechy",
+  "kontakt_text": "Napište, o jakou střechu jde, a ozveme se s cenovým návrhem.",
+  "form_moznosti": [
+    "Nová střecha",
+    "Oprava / rekonstrukce střechy",
+    "Okapy a oplechování",
+    "Střešní okno",
+    "Solární kolektory",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. výměna krytiny na RD, sedlová střecha cca 150 m²…",
+  "stary_web": "https://www.nikimb.eu/",
+  "stary_bez_https": false,
+  "domena": "nikimb.eu",
+  "problemy": [
+    "Na mobilu se nedá číst (bez mobilní verze)",
+    "Střechy se ztrácí mezi penzionem a cukrárnou",
+    "Žádný poptávkový formulář, jen telefon a e-mail"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Samostatný web jen pro střechy",
+    "Poptávkový formulář přímo na webu",
+    "Vaše realizace a služby na první pohled"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}
