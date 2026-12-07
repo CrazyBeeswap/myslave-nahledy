@@ -1,0 +1,128 @@
+{
+  "theme": "remeslo",
+  "barva": "#1C5A96",
+  "firma": "Sklenářství Tomáš Sedlák",
+  "znacka": "S",
+  "podtitul": "Sklenářské práce · Mělník",
+  "claim": "zasklívání, broušení, výroba a prodej skla",
+  "popis": "Sklenářství Tomáš Sedlák z Mělníka: zasklívání oken, dveří, výloh a lodžií, skleněné obklady kuchyní, zrcadla na míru, polykarbonát a plexisklo.",
+  "telefon": "603 254 890",
+  "telefon_href": "+420603254890",
+  "dalsi_telefony": [{"kdo": "Pevná linka", "cislo": "315 622 453", "href": "+420315622453"}],
+  "email": "sklenarstvisedlak@seznam.cz",
+  "adresa": "17. listopadu 250, 276 01 Mělník",
+  "adresa_popis": "Sklenářství",
+  "provozovatel": "Tomáš Sedlák",
+  "ico": "",
+  "rok": "2026",
+  "hero": {
+    "eyebrow": "Sklenářství Tomáš Sedlák · Mělník",
+    "nadpis": "Sklo na míru pro dům, <em>kuchyň</em> i výlohu",
+    "text": "Zasklíme dveře, výlohu, okno, lodžii i markýzu. Vyrobíme skleněnou polici, zrcadlo na míru nebo skleněný obklad do kuchyně. Pracujeme v Mělníku, Neratovicích, Roudnici, Brandýse nad Labem i v Praze.",
+    "cta": "Poptat sklenářské práce",
+    "chips": ["Broušení skla", "Zrcadla na míru", "Skleněné obklady kuchyní"],
+    "foto": "http://www.sklenarstvimelnik.cz/galery/17.jpg",
+    "foto_alt": "Zasklená dřevěná veranda od Sklenářství Sedlák",
+    "foto2": "http://www.sklenarstvimelnik.cz/galery/2.jpg",
+    "badge_nadpis": "Mělník",
+    "badge_text": "Mělník, Neratovice, Roudnice, Brandýs n. L. a Praha"
+  },
+  "sluzby_nadpis": "Veškeré sklenářské práce",
+  "sluzby_text": "Od výměny skla v okně po skleněný obklad kuchyňské linky. Rádi vám poradíme s výběrem skla.",
+  "sluzby": [
+    {
+      "nazev": "Zasklívání oken, dveří a lodžií",
+      "text": "Zasklíme okno, dveře, výlohu i celou lodžii.",
+      "foto": "http://www.sklenarstvimelnik.cz/galery/13.jpg"
+    },
+    {
+      "nazev": "Skleněné obklady kuchyní",
+      "text": "Obklady za kuchyňskou linku z barevného skla Lacobel a smaltovaného skla.",
+      "foto": "http://www.sklenarstvimelnik.cz/galery/2.jpg"
+    },
+    {
+      "nazev": "Zasklívání markýz",
+      "text": "Skleněné stříšky a markýzy nad vchody a terasami.",
+      "foto": "http://www.sklenarstvimelnik.cz/galery/16.jpg"
+    },
+    {
+      "nazev": "Polykarbonát a plexiskla",
+      "text": "Prodej polykarbonátu a plexiskel pro skleníky, přístřešky i výplně.",
+      "foto": "http://www.sklenarstvimelnik.cz/galery/14.jpg"
+    },
+    {
+      "nazev": "Zrcadla a police na míru",
+      "text": "Výroba zrcadel na míru včetně zrcadel s fazetou, skleněné police, dvojskla i akvária."
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Broušení skla",
+      "Výroba a prodej skla",
+      "Sítě proti hmyzu do oken i dveří",
+      "Odborné poradenství"
+    ]
+  },
+  "galerie_nadpis": "Ukázky naší práce",
+  "galerie_text": "Kuchyně, lodžie, verandy, stříšky a zábradlí, které jsme zasklili pro zákazníky.",
+  "galerie": [
+    {"foto": "http://www.sklenarstvimelnik.cz/galery/1.jpg", "popis": "Zelený skleněný obklad kuchyně"},
+    {"foto": "http://www.sklenarstvimelnik.cz/galery/17.jpg", "popis": "Zasklená dřevěná veranda"},
+    {"foto": "http://www.sklenarstvimelnik.cz/galery/3.jpg", "popis": "Prosvětlený obklad kuchyňské linky"},
+    {"foto": "http://www.sklenarstvimelnik.cz/galery/4.jpg", "popis": "Zasklívání střešního světlíku"},
+    {"foto": "http://www.sklenarstvimelnik.cz/galery/18.jpg", "popis": "Skleněné zábradlí terasy"},
+    {"foto": "http://www.sklenarstvimelnik.cz/galery/7.jpg", "popis": "Prosklený světlík na střeše"},
+    {"foto": "http://www.sklenarstvimelnik.cz/galery/16.jpg", "popis": "Skleněná stříška nad vchodem"}
+  ],
+  "onas": {
+    "foto": "http://www.sklenarstvimelnik.cz/galery/4.jpg",
+    "nadpis": "Sklenářství z Mělníka s letitými zkušenostmi",
+    "odstavce": [
+      "Sklenářství Tomáše Sedláka z Mělníka nabízí veškeré sklenářské práce – od zasklení dveří, výlohy nebo okna po originální skleněnou polici nebo zrcadlo.",
+      "Díky letitým zkušenostem v oboru vám nabízíme kvalitní služby za přijatelné ceny a s osobním přístupem."
+    ],
+    "fakta": [
+      {"hodnota": "Na míru", "popis": "zrcadla, police, obklady"},
+      {"hodnota": "Po–Pá", "popis": "7.00–15.30"}
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Pracovní doba",
+      "odstavce": [],
+      "radky": [["Pondělí – pátek", "7.00 – 15.30"]]
+    },
+    {
+      "nadpis": "Kde působíme",
+      "odstavce": ["Mělník, Neratovice, Roudnice, Brandýs nad Labem a Praha."]
+    }
+  ],
+  "kontakt_nadpis": "Napište nám nebo zavolejte",
+  "kontakt_text": "V případě jakýchkoliv dotazů nám neváhejte zavolat či napsat. Pošlete rozměry a co potřebujete zasklít.",
+  "form_moznosti": [
+    "Zasklení okna, dveří, výlohy",
+    "Zasklení lodžie nebo markýzy",
+    "Skleněný obklad do kuchyně",
+    "Zrcadlo nebo police na míru",
+    "Polykarbonát, plexisklo",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. zrcadlo s fazetou 120 × 80 cm do koupelny…",
+  "stary_web": "http://www.sklenarstvimelnik.cz/",
+  "stary_bez_https": true,
+  "domena": "sklenarstvimelnik.cz",
+  "problemy": [
+    "Na mobilu se nedá číst (bez mobilní verze)",
+    "Nezabezpečeno – prohlížeč varuje návštěvníky",
+    "V patičce © 2011–2014, web působí opuštěně"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Zabezpečené HTTPS, bez varování",
+    "Poptávkový formulář přímo na webu",
+    "Vaše zakázky a služby na první pohled"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

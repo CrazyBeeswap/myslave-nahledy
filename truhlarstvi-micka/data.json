@@ -1,0 +1,167 @@
+{
+  "theme": "remeslo",
+  "barva": "#6B3A1F",
+  "firma": "Truhlářství Mička",
+  "znacka": "M",
+  "podtitul": "Dřevěné dveře, schody, kuchyně a nábytek na míru",
+  "claim": "dřevěné dveře z masivu, schody, kuchyně a nábytek na míru",
+  "popis": "Rodinné truhlářství Huberta Mičky vyrábí od roku 1993 dřevěné vchodové a interiérové dveře z masivu, schody, kuchyně a nábytek na míru. Působíme po celé Moravě.",
+  "telefon": "776 030 730",
+  "telefon_href": "+420776030730",
+  "email": "truhlarstvi.micka@seznam.cz",
+  "adresa": "Opava · Ostrava · Nový Jičín · Olomouc a okolí",
+  "adresa_popis": "Kde působíme",
+  "provozovatel": "Hubert Mička",
+  "ico": "",
+  "rok": "2026",
+  "cta_horni": "Cenová nabídka",
+  "cta_mobil": "Poptat",
+  "hero": {
+    "eyebrow": "Rodinné truhlářství Hubert Mička · od roku 1993",
+    "nadpis": "Dveře a schody <em>z masivního dřeva</em>",
+    "text": "Jsme dva společníci a vyrábíme na zakázku dveře, schody, kuchyně, nábytek, pergoly i ploty z masivu. Pracujeme s kvalitně vysušeným dřevem a vše u vás odborně namontujeme. Napište, co potřebujete, a pošleme vám předběžnou cenovou nabídku.",
+    "cta": "Chci cenovou nabídku",
+    "chips": [
+      "Rodinná firma od roku 1993",
+      "Masivní dřevo",
+      "Montáž u zákazníka"
+    ],
+    "foto": "https://www.truhlarstvi-micka.cz/IMG_0005.jpg",
+    "foto_alt": "Dřevěné vchodové dveře a soustružené zábradlí od Truhlářství Mička",
+    "foto2": "https://www.truhlarstvi-micka.cz/IMG_0564.JPG",
+    "badge_nadpis": "Celá Morava",
+    "badge_text": "Opava, Ostrava, Nový Jičín, Olomouc"
+  },
+  "sluzby_nadpis": "Vyrobíme téměř cokoli ze dřeva",
+  "sluzby_text": "Do interiéru i exteriéru, vždy na zakázku a podle vašeho přání. Inspirovat se můžete v naší fotogalerii, nebo nám přineste vlastní představu.",
+  "sluzby": [
+    {
+      "nazev": "Dřevěné vchodové dveře",
+      "text": "Masivní dveře ze smrku nebo dubu, silné 68 mm, s izolačním dvojsklem nebo trojsklem a tříbodovým samozamykacím zámkem GU Secury Automatic. Povrch silnovrstvou lazurou Remmers. Vyrábíme i repliky na historické budovy.",
+      "foto": "https://www.truhlarstvi-micka.cz/img_4663.jpg"
+    },
+    {
+      "nazev": "Interiérové dveře z masivu",
+      "text": "Jednokřídlé, dvoukřídlé, bezfalcové i posuvné dveře z masivu o síle 4 cm, s obložkovou zárubní z masivu. Smrk, borovice, dub, jasan, buk, bříza nebo modřín, lak, olej nebo barva v odstínu RAL."
+    },
+    {
+      "nazev": "Dřevěné schody",
+      "text": "Schody na beton i samonosné, otevřené i uzavřené, točené i s podestou. Zábradlí jednoduché i soustružené, dřevo můžeme kombinovat s nerezem nebo sklem.",
+      "foto": "https://www.truhlarstvi-micka.cz/IMG_0969.JPG"
+    },
+    {
+      "nazev": "Kuchyně na míru",
+      "text": "Přijedeme, zaměříme a domluvíme provedení. Kuchyň zkompletujeme na dílně, takže montáž u vás většinou zvládneme za jeden den – včetně pracovní desky a doplňků.",
+      "foto": "https://www.truhlarstvi-micka.cz/P1000489.JPG"
+    },
+    {
+      "nazev": "Nábytek a postele",
+      "text": "Ložnice, postele z masivu, dětské pokoje, obývací stěny, stoly a židle. Z masivu, lamina i dýhy, na přání mořené do požadovaného odstínu.",
+      "foto": "https://www.truhlarstvi-micka.cz/IMG_0944.JPG"
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Vchodové stěny do bytových domů",
+      "Dřevěná špaletová okna a eurookna s trojsklem",
+      "Obklady stěn a stropů",
+      "Pergoly, altány, balkony a ploty",
+      "Kancelářský nábytek"
+    ]
+  },
+  "galerie_nadpis": "Ukázky naší práce",
+  "galerie_text": "Dveře, schody, kuchyně a nábytek, které jsme vyrobili pro zákazníky.",
+  "galerie": [
+    {
+      "foto": "https://www.truhlarstvi-micka.cz/IMG_0005.jpg",
+      "popis": "Vchodové dveře se zábradlím"
+    },
+    {
+      "foto": "https://www.truhlarstvi-micka.cz/img_4663.jpg",
+      "popis": "Obloukové vchodové dveře"
+    },
+    {
+      "foto": "https://www.truhlarstvi-micka.cz/img_1407.jpg",
+      "popis": "Vstupní stěna do bytového domu"
+    },
+    {
+      "foto": "https://www.truhlarstvi-micka.cz/IMG_0523.JPG",
+      "popis": "Schodiště se soustruženým zábradlím"
+    },
+    {
+      "foto": "https://www.truhlarstvi-micka.cz/IMG_0564.JPG",
+      "popis": "Kuchyň z masivu"
+    },
+    {
+      "foto": "https://www.truhlarstvi-micka.cz/IMG_0688.JPG",
+      "popis": "Jídelní stůl a židle"
+    },
+    {
+      "foto": "https://www.truhlarstvi-micka.cz/IMG_1020.JPG",
+      "popis": "Masivní šatní skříň"
+    },
+    {
+      "foto": "https://www.truhlarstvi-micka.cz/IMG_0789.JPG",
+      "popis": "Postel z masivu"
+    }
+  ],
+  "onas": {
+    "foto": "https://www.truhlarstvi-micka.cz/img_20190626_123211.jpg",
+    "nadpis": "Malá rodinná firma s velkým rozsahem služeb",
+    "odstavce": [
+      "Naše rodinná truhlářská firma byla založena v roce 1993. Jsme dva společníci a zabýváme se zakázkovou výrobou dveří, schodů, kuchyní, pergol, zábradlí, plotů a dalších výrobků z masivu.",
+      "Výrobky děláme z kvalitně vysušeného dřeva, což zaručuje tvarovou stálost a dlouhou životnost. Nabízíme osobní přístup a výrobu na míru podle přání zákazníka."
+    ],
+    "fakta": [
+      {
+        "hodnota": "1993",
+        "popis": "založení firmy"
+      },
+      {
+        "hodnota": "2",
+        "popis": "společníci"
+      },
+      {
+        "hodnota": "Masiv",
+        "popis": "dub, smrk, buk, jasan…"
+      }
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Kde působíme",
+      "odstavce": [
+        "Působíme po celé Moravě v okolí měst Opava, Ostrava, Nový Jičín a Olomouc, případně i po celé České republice. Rádi přijedeme kamkoli."
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Napište, co potřebujete",
+  "kontakt_text": "Pošleme vám předběžnou cenovou nabídku a v případě dalšího zájmu se sejdeme osobně.",
+  "form_moznosti": [
+    "Vchodové dveře",
+    "Interiérové dveře",
+    "Schody",
+    "Kuchyně",
+    "Nábytek nebo postel",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. vchodové dveře z dubu s trojsklem, rozměr cca 100 × 210 cm…",
+  "stary_web": "https://www.truhlarstvi-micka.cz/",
+  "stary_bez_https": false,
+  "domena": "truhlarstvi-micka.cz",
+  "problemy": [
+    "Na mobilu se nedá číst (bez mobilní verze)",
+    "Tlačítko Skype – služba v roce 2025 skončila",
+    "Staré počítadlo návštěv v záhlaví",
+    "Formulář chce opisovat číslo z obrázku"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Jednoduchý poptávkový formulář",
+    "Velké fotky dveří, schodů a kuchyní",
+    "Služby a kontakt na první pohled"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

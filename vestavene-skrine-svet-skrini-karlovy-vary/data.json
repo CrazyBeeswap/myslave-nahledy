@@ -1,0 +1,218 @@
+{
+  "theme": "remeslo",
+  "barva": "#8B3A2B",
+  "firma": "Svět skříní",
+  "znacka": "S",
+  "podtitul": "Vestavěné skříně na míru · Karlovy Vary",
+  "claim": "vestavěné skříně na míru v Karlových Varech",
+  "popis": "Vestavěné a šatní skříně na míru z Karlových Varů. Grafický návrh zdarma, standardní skříň do 14 dnů a doprava do 20 km zdarma. Provozuje Prokop Nábytek, s.r.o.",
+  "telefon": "353 228 866",
+  "telefon_href": "+420353228866",
+  "email": "info@svetskrini.cz",
+  "adresa": "Čankovská 675/59, 360 05 Karlovy Vary",
+  "adresa_popis": "Prodejna Rybáře",
+  "provozovatel": "Prokop Nábytek, s.r.o.",
+  "ico": "",
+  "rok": "2026",
+  "cta_horni": "Nezávazná poptávka",
+  "cta_mobil": "Poptat",
+  "hero": {
+    "eyebrow": "Svět skříní · Nábytek Prokop",
+    "nadpis": "Vestavěná skříň, která využije <em>každý kout</em>",
+    "text": "Výklenek, chodba, ložnice nebo podkroví se zkoseným stropem – navrhneme a vyrobíme vestavěnou skříň od zdi ke zdi a od podlahy po strop. Díly připravíme v naší dílně a skříň u vás rychle namontujeme.",
+    "cta": "Poptat vestavěnou skříň",
+    "chips": [
+      "Grafický návrh zdarma",
+      "Standardní skříň do 14 dnů",
+      "Doprava do 20 km zdarma"
+    ],
+    "foto": "https://www.svetskrini.cz/fotogalerie/p4253215.jpg",
+    "foto_alt": "Vestavěná skříň s posuvnými skleněnými dveřmi od Světa skříní",
+    "foto2": "https://www.svetskrini.cz/fotogalerie/p1170008.jpg",
+    "badge_nadpis": "Rybáře, Karlovy Vary",
+    "badge_text": "Prodejna 175 m², parkoviště před vchodem"
+  },
+  "sluzby_nadpis": "Skříň přesně podle vašeho prostoru",
+  "sluzby_text": "Vyberete si koncepci, dveře, rámy, dekory i výplně. Náš projektant vám skříň zdarma graficky navrhne, abyste věděli, co dostanete.",
+  "sluzby": [
+    {
+      "nazev": "Vestavěné skříně na míru",
+      "text": "Rovné skříně od zdi ke zdi, rohové do tvaru L i skříně do podkroví se zkoseným stropem. Do bytu, kanceláře i sklepa.",
+      "foto": "https://www.svetskrini.cz/fotogalerie/p2180027.jpg"
+    },
+    {
+      "nazev": "Posuvné, otočné i skládací dveře",
+      "text": "Ocelové nebo hliníkové rámy v mnoha barvách – od jednoduchého systému Standard po luxusní anodované rámy Comfort a Exclusive.",
+      "foto": "https://www.svetskrini.cz/fotogalerie/p1170008.jpg"
+    },
+    {
+      "nazev": "Zrcadla, skla a bambus",
+      "text": "Výplně dveří ze stříbrných, šedých či bronzových zrcadel, skel Connex, Matelux a Lacobel, lamina nebo bambusových rolet.",
+      "foto": "https://www.svetskrini.cz/fotogalerie/p4043037.jpg"
+    },
+    {
+      "nazev": "Interiér podle toho, co ukládáte",
+      "text": "Police, zásuvky, výsuvné koše, sklopné tyče i věšáky na kalhoty. Z lamina, dýhovaných desek nebo masivních spárovek.",
+      "foto": "https://www.svetskrini.cz/fotogalerie/p6130004.jpg"
+    },
+    {
+      "nazev": "Skříně pro školky, ordinace a úřady",
+      "text": "Vybavili jsme mateřské školy, ordinace, lékárny, úřady i hotely v Karlových Varech a okolí.",
+      "foto": "https://www.svetskrini.cz/fotogalerie/p4283237.jpg"
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Doplňky do skříní: kravatníky, držáky na vysavač, výsuvné žehlicí prkno",
+      "Až 5letá záruka na posuvný mechanismus dveří",
+      "Kování pro truhláře",
+      "Nábytek a sedací soupravy v prodejně"
+    ]
+  },
+  "postup_nadpis": "Od návrhu po montáž",
+  "postup_text": "Standardní vestavěnou skříň máte připravenou k montáži do 14 dnů od zaměření a podepsání smlouvy.",
+  "postup": [
+    {
+      "nazev": "Grafický návrh zdarma",
+      "text": "Projektant navrhne skříň podle vašich představ a připraví její vizualizaci."
+    },
+    {
+      "nazev": "Zaměření a smlouva",
+      "text": "Prostor zaměříme a domluvíme rozměry, dveře, dekory i doplňky."
+    },
+    {
+      "nazev": "Výroba v dílně",
+      "text": "Jednotlivé díly skříně připravíme v našich dílnách."
+    },
+    {
+      "nazev": "Doprava a montáž",
+      "text": "Ve smluvený termín skříň dovezeme a namontujeme. Do 20 km od prodejny dovezeme a vyneseme zdarma."
+    }
+  ],
+  "galerie_nadpis": "Skříně, které jsme vyrobili",
+  "galerie_text": "Vestavěné skříně, knihovny a nábytek z našich zakázek v domácnostech, kancelářích i školkách.",
+  "galerie": [
+    {
+      "foto": "https://www.svetskrini.cz/fotogalerie/p4253215.jpg",
+      "popis": "Posuvné dveře s matným sklem"
+    },
+    {
+      "foto": "https://www.svetskrini.cz/fotogalerie/pa110594.jpg",
+      "popis": "Kancelářská sestava s knihovnou"
+    },
+    {
+      "foto": "https://www.svetskrini.cz/fotogalerie/pc045153.jpg",
+      "popis": "Sestava s pracovními stoly"
+    },
+    {
+      "foto": "https://www.svetskrini.cz/fotogalerie/pc040048.jpg",
+      "popis": "Předsíň se skříní a věšákem"
+    },
+    {
+      "foto": "https://www.svetskrini.cz/fotogalerie/p4283243.jpg",
+      "popis": "Šatní boxy pro děti"
+    },
+    {
+      "foto": "https://www.svetskrini.cz/fotogalerie/p9020398.jpg",
+      "popis": "Skříň s žaluziovými dveřmi"
+    },
+    {
+      "foto": "https://www.svetskrini.cz/fotogalerie/pb235142.jpg",
+      "popis": "Knihovna s prosklenými dvířky"
+    },
+    {
+      "foto": "https://www.svetskrini.cz/fotogalerie/p6020002.jpg",
+      "popis": "Skříň do podkroví"
+    }
+  ],
+  "onas": {
+    "foto": "https://www.svetskrini.cz/fotogalerie/pb215137.jpg",
+    "nadpis": "Vestavěné skříně z Karlových Varů",
+    "odstavce": [
+      "Svět skříní provozuje Prokop Nábytek, s.r.o. Vestavěné skříně navrhujeme a vyrábíme na míru: díly připravíme v našich dílnách a ve smluvený termín skříň u vás nainstalujeme.",
+      "Naše výrobky stojí v domácnostech i v Karlovarské krajské nemocnici, na Krajském úřadě Karlovy Vary, u Městské policie, v mateřských školách, ordinacích a hotelech. Doplňky a vzorové skříně vám rádi předvedeme v prodejně v Rybářích."
+    ],
+    "fakta": [
+      {
+        "hodnota": "14 dní",
+        "popis": "standardní vestavěná skříň"
+      },
+      {
+        "hodnota": "20 km",
+        "popis": "doprava a vynesení zdarma"
+      },
+      {
+        "hodnota": "až 5 let",
+        "popis": "záruka na posuvný mechanismus"
+      }
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Provozní doba prodejny",
+      "radky": [
+        [
+          "Po–Pá",
+          "9:00–18:00"
+        ],
+        [
+          "So, Ne a svátky",
+          "zavřeno"
+        ]
+      ],
+      "odstavce": [
+        "Bezbariérový přístup, parkoviště před prodejnou. Autobusem č. 12 na zastávku Konečná, autem k OD Norma v ulici Čankovská."
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Pošlete nám rozměry, navrhneme skříň",
+  "kontakt_text": "Popište prostor pro budoucí skříň a přibližné rozměry. Ozveme se a domluvíme grafický návrh zdarma.",
+  "form_moznosti": [
+    "Vestavěná skříň od zdi ke zdi",
+    "Rohová skříň do tvaru L",
+    "Skříň do podkroví",
+    "Doplňky do skříně",
+    "Něco jiného"
+  ],
+  "form_pole": [
+    {
+      "label": "Šířka (cm)",
+      "placeholder": "Např. 240",
+      "full": false
+    },
+    {
+      "label": "Výška (cm)",
+      "placeholder": "Např. 265",
+      "full": false
+    },
+    {
+      "label": "Hloubka (cm)",
+      "placeholder": "Standardně 65",
+      "full": false
+    },
+    {
+      "label": "Otevírání",
+      "placeholder": "Posuvné / otočné / skládací",
+      "full": false
+    }
+  ],
+  "form_placeholder": "Např. skříň do chodby od zdi ke zdi, dveře se zrcadlem, uvnitř šatník a botník…",
+  "stary_web": "https://www.svetskrini.cz/skrine/",
+  "stary_bez_https": false,
+  "domena": "svetskrini.cz",
+  "problemy": [
+    "Na mobilu se nedá číst (bez mobilní verze)",
+    "V patičce pořád stojí © 2005, 2009",
+    "Láká na splátky GE Money, která už neexistuje",
+    "Pod webem cizí odkazy (paruky, nářadí, penzion)"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Aktuální údaje bez zastaralých nabídek",
+    "Poptávka s rozměry skříně i z telefonu",
+    "Vaše realizace a služby na první pohled"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

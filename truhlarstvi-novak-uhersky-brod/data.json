@@ -1,0 +1,224 @@
+{
+  "theme": "remeslo",
+  "barva": "#8A4B1C",
+  "firma": "Jiří Novák – truhlář",
+  "znacka": "N",
+  "podtitul": "Okna, dveře a schodiště · Uherský Brod",
+  "claim": "dřevěná eurookna, historická okna, dveře, schodiště a interiéry",
+  "popis": "Truhlářství Jiří Novák z Uherského Brodu vyrábí od roku 1990 dřevěná eurookna, repliky historických oken a dveří, schodiště a interiéry na zakázku. Vlastní výroba i montáž.",
+  "telefon": "572 634 626",
+  "telefon_href": "+420572634626",
+  "dalsi_telefony": [
+    {
+      "kdo": "Technik – Libor Kadlček",
+      "cislo": "603 824 710",
+      "href": "+420603824710"
+    }
+  ],
+  "email": "info@novak-truhlar.cz",
+  "adresa": "Hradební 2336, 688 01 Uherský Brod",
+  "adresa_popis": "Výroba a kancelář",
+  "provozovatel": "Jiří Novák",
+  "ico": "",
+  "rok": "2026",
+  "cta_horni": "Nezávazná poptávka",
+  "cta_mobil": "Poptat",
+  "hero": {
+    "eyebrow": "Jiří Novák – truhlář, Uherský Brod",
+    "nadpis": "Dřevěná okna a dveře <em>z vlastní výroby</em>",
+    "text": "Vyrábíme a montujeme dřevěná eurookna, repliky historických oken a dveří, schodiště a atypické interiéry. Od sušení řeziva po montáž u vás vše zvládneme sami.",
+    "cta": "Poptat okna nebo dveře",
+    "chips": [
+      "Na trhu od roku 1990",
+      "Eurookna IV 68, 78 a 88",
+      "Montáž i zednické zapravení"
+    ],
+    "foto": "http://novak-truhlar.cz/assets/img/15/12.JPG",
+    "foto_alt": "Rodinný dům v Luhačovicích s dřevěnými okny od truhláře Jiřího Nováka",
+    "foto2": "http://novak-truhlar.cz/assets/img/okna/dverova_12.jpg",
+    "badge_nadpis": "Od roku 1990",
+    "badge_text": "Vlastní výroba v centru Uherského Brodu"
+  },
+  "sluzby_nadpis": "Okna, dveře, schodiště i celé interiéry",
+  "sluzby_text": "Vše vyrábíme z masivního dřeva s ekologickou povrchovou úpravou. Poradíme s výběrem typu oken a dveří, materiálu i doplňků a rovnou řekneme cenu, dodací lhůtu a záruku.",
+  "sluzby": [
+    {
+      "nazev": "Dřevěná eurookna",
+      "text": "Tři profily IV 68, IV 78 a IV 88 s izolačním dvojsklem nebo trojsklem, kováním ROTO a lazurami ADLER. Pro novostavby i rekonstrukce.",
+      "foto": "http://novak-truhlar.cz/assets/img/okna/dverova_10.jpg"
+    },
+    {
+      "nazev": "Historická okna a repliky",
+      "text": "Profil RUSTIKAL s ozdobnou profilací pro historické budovy – zachová původní členění oken, ale s moderními parametry.",
+      "foto": "http://novak-truhlar.cz/assets/img/okna/dverova_12.jpg"
+    },
+    {
+      "nazev": "Vstupní dveře a garážová vrata",
+      "text": "Vstupní dveře ve čtyřech konstrukčních provedeních s bezpečnostním kováním ROTO a vícebodovým zámkem. Interiérové dveře i jako kopie historických.",
+      "foto": "http://novak-truhlar.cz/assets/img/6/13.JPG"
+    },
+    {
+      "nazev": "Dřevěná schodiště",
+      "text": "Samonosná schodiště jakéhokoliv tvaru – klasická, atypická, točitá i v kombinaci dřeva a kovu. Nejčastěji z dubu, buku nebo jasanu."
+    },
+    {
+      "nazev": "Interiéry na zakázku",
+      "text": "Interiéry z masivu do restaurací, kanceláří a obchodů i zimní zahrady. Návrh nábytku či interiéru vám připraví designér."
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Dřevohliníková okna",
+      "Špaletová okna, protipožární okna a dveře",
+      "Posuvné stěny",
+      "Odborné poradenství k oknům a dveřím"
+    ]
+  },
+  "postup_nadpis": "Celá výroba pod jednou střechou",
+  "postup_text": "Vlastní výroba zahrnuje všechny fáze, takže kvalitu hlídáme od řeziva až po montáž u zákazníka.",
+  "postup": [
+    {
+      "nazev": "Sušení řeziva",
+      "text": "Pracujeme se smrkem, borovicí, dubem a meranti, které sami připravujeme pro výrobu."
+    },
+    {
+      "nazev": "Strojní obrábění",
+      "text": "Díly vyrábíme na moderních specializovaných strojích pod rukama zkušených řemeslníků."
+    },
+    {
+      "nazev": "Lakování",
+      "text": "Povrch chrání vodou ředitelné lazury a barvy ADLER s dlouhou životností."
+    },
+    {
+      "nazev": "Kompletace a montáž",
+      "text": "Výrobky zkompletujeme, namontujeme u vás a postaráme se i o zednické zapravení."
+    }
+  ],
+  "galerie_nadpis": "Naše realizace",
+  "galerie_text": "Od rodinných domů a vil po bytové domy, muzea a léčebny – okna a dveře z naší dílny.",
+  "galerie": [
+    {
+      "foto": "http://novak-truhlar.cz/assets/img/1/1.JPG",
+      "popis": "Antoaneta, Luhačovice"
+    },
+    {
+      "foto": "http://novak-truhlar.cz/assets/img/2/111.JPG",
+      "popis": "Bytový komplex Kobylisy"
+    },
+    {
+      "foto": "http://novak-truhlar.cz/assets/img/5/11.JPG",
+      "popis": "Domov důchodců Nezdenice"
+    },
+    {
+      "foto": "http://novak-truhlar.cz/assets/img/10/14.JPG",
+      "popis": "Muzeum Komňa"
+    },
+    {
+      "foto": "http://novak-truhlar.cz/assets/img/16/11.JPG",
+      "popis": "Rodinný dům, Luhačovice"
+    },
+    {
+      "foto": "http://novak-truhlar.cz/assets/img/23/19.JPG",
+      "popis": "Vila Marie, Luhačovice"
+    },
+    {
+      "foto": "http://novak-truhlar.cz/assets/img/okna/dverova_8.jpg",
+      "popis": "Kruhové okno"
+    },
+    {
+      "foto": "http://novak-truhlar.cz/assets/img/okna/dverova_15.jpg",
+      "popis": "Okno s nadsvětlíky"
+    }
+  ],
+  "onas": {
+    "foto": "http://novak-truhlar.cz/assets/img/5/14.JPG",
+    "nadpis": "Truhlářská výroba v centru Uherského Brodu",
+    "odstavce": [
+      "Firma Jiří Novák – truhlář působí na českém trhu od roku 1990 a specializuje se na výrobu a montáž stavebně truhlářských výrobků: oken a dveří z EURO profilu, replik historických oken a dveří, atypických interiérů a schodišť.",
+      "Zakládáme si na ekologické a bezodpadové výrobě z přírodních materiálů. Naše výrobky jsou testované ve zkušebnách a mají osvědčení, certifikáty a prohlášení o shodě."
+    ],
+    "fakta": [
+      {
+        "hodnota": "1990",
+        "popis": "na trhu od roku"
+      },
+      {
+        "hodnota": "2 350 m²",
+        "popis": "vlastních výrobních a skladových prostor"
+      },
+      {
+        "hodnota": "Uw 0,76",
+        "popis": "eurookno IV 88 s trojsklem"
+      }
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Otevírací doba",
+      "radky": [
+        [
+          "Po–Pá",
+          "6:00–11:30, 12:30–15:30"
+        ]
+      ]
+    },
+    {
+      "nadpis": "Materiály",
+      "odstavce": [
+        "Nejčastěji pracujeme se smrkem a borovicí, v luxusnějším provedení s dubem a exotickou dřevinou meranti.",
+        "Kování odebíráme od německé firmy ROTO, povrchovou úpravu od firmy ADLER a izolační dvojskla a trojskla od AGC (Glaverbel) Fenestra."
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Pošlete nezávaznou poptávku",
+  "kontakt_text": "Napište, o jaká okna nebo dveře máte zájem – profil, dřevinu a zasklení klidně jen přibližně. Ozveme se s cenovou nabídkou.",
+  "form_moznosti": [
+    "Okna",
+    "Vstupní dveře",
+    "Interiérové dveře",
+    "Posuvné stěny",
+    "Schodiště",
+    "Interiér na zakázku",
+    "Něco jiného"
+  ],
+  "form_pole": [
+    {
+      "label": "Profil",
+      "placeholder": "Např. Eurookna IV 78, špaletová okna…",
+      "full": false
+    },
+    {
+      "label": "Dřevina",
+      "placeholder": "Dub, smrk, meranti",
+      "full": false
+    },
+    {
+      "label": "Zasklení",
+      "placeholder": "Izolační dvojsklo / trojsklo",
+      "full": false
+    },
+    {
+      "label": "Obec, město",
+      "placeholder": "Kde stavíte nebo rekonstruujete",
+      "full": false
+    }
+  ],
+  "form_placeholder": "Např. 6 oken a balkonové dveře do rodinného domu, rozměry přibližně…",
+  "stary_web": "http://novak-truhlar.cz/site/uvod",
+  "stary_bez_https": true,
+  "domena": "novak-truhlar.cz",
+  "problemy": [
+    "Na mobilu se nedá číst (bez mobilní verze)",
+    "Nezabezpečeno – prohlížeč varuje návštěvníky",
+    "V patičce pořád stojí © 2011"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Zabezpečené HTTPS, bez varování",
+    "Poptávka oken a dveří i z telefonu",
+    "Vaše realizace a služby na první pohled"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

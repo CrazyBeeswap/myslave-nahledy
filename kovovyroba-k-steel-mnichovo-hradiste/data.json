@@ -1,0 +1,169 @@
+{
+  "theme": "kov",
+  "barva": "#A63A0C",
+  "firma": "K-steel s.r.o.",
+  "znacka": "K",
+  "podtitul": "Kovovýroba a nástrojárna · Mnichovo Hradiště",
+  "claim": "zakázková kovovýroba, nástrojárna a CNC obrábění",
+  "popis": "K-steel s.r.o. z Mnichova Hradiště: nástrojárna, sériová výroba na automatech, kovovýroba a svařování, CNC obrábění a konstrukce strojů na zakázku.",
+  "telefon": "777 728 718",
+  "telefon_href": "+420777728718",
+  "dalsi_telefony": [
+    {
+      "kdo": "Další telefon",
+      "cislo": "739 582 874",
+      "href": "+420739582874"
+    }
+  ],
+  "email": "k-steel@seznam.cz",
+  "adresa": "Jiráskova 314, 295 01 Mnichovo Hradiště",
+  "adresa_popis": "Provozovna",
+  "provozovatel": "K-steel s.r.o.",
+  "ico": "24306614",
+  "rok": "2026",
+  "cta_horni": "Nezávazná poptávka",
+  "cta_mobil": "Poptat",
+  "hero": {
+    "eyebrow": "K-steel s.r.o. · Mnichovo Hradiště",
+    "nadpis": "Kovovýroba a nástroje <em>na zakázku</em>",
+    "text": "Řešíme komplexní zakázkovou činnost ve strojírenství a průmyslu – od nástrojů a sériových dílů po svařované konstrukce. Výroba u dálnice Praha – Liberec, v srdci automobilového průmyslu u Mladé Boleslavi.",
+    "cta": "Poptat výrobu",
+    "chips": [
+      "Nástrojárna a CNC obrábění",
+      "Série 1 000 – 100 000 ks ročně",
+      "Výroba podle výkresu i vlastní konstrukce"
+    ],
+    "foto": "https://www.k-steel.cz/images/slider/2.jpg",
+    "foto_alt": "Soustružené díly ze sériové výroby K-steel",
+    "foto2": "https://www.k-steel.cz/images/slider/3.jpg",
+    "badge_nadpis": "Mnichovo Hradiště",
+    "badge_text": "u dálnice Praha – Liberec"
+  },
+  "sluzby_nadpis": "Co pro vás vyrobíme",
+  "sluzby_text": "Vyrábíme podle dodaného výkresu nebo vzorového kusu. Díky vlastní konstrukci umíme navrhnout i řešení na míru.",
+  "sluzby": [
+    {
+      "nazev": "Nástrojárna",
+      "text": "Střižné, kalibrovací, lisovací, řezné či svařovací nástroje – podle výkresu, vzorku nebo vlastní konstrukce po schválení zákazníkem.",
+      "foto": "https://www.k-steel.cz/images/slider/5.jpg"
+    },
+    {
+      "nazev": "Sériová výroba",
+      "text": "Točené a tvarové díly na výrobních automatech, od 1 000 do 100 000 kusů ročně.",
+      "foto": "https://www.k-steel.cz/images/slider/2.jpg"
+    },
+    {
+      "nazev": "Kovovýroba a svařování",
+      "text": "Kovové palety, přepravní boxy, pracovní plošiny, kontrolní stoly, kontejnery a skladové systémy – nárazově i v sérii.",
+      "foto": "https://www.k-steel.cz/images/slider/3.jpg"
+    },
+    {
+      "nazev": "CNC obrábění",
+      "text": "CNC obráběcí centrum, CNC soustruhy, přesné vrtání a broušení i klasické stroje.",
+      "foto": "https://www.k-steel.cz/images/slider/4.jpg"
+    },
+    {
+      "nazev": "Konstrukce a stavby strojů",
+      "text": "Vlastní konstrukce nám umožňuje nabídnout návrh řešení, konstrukci i výrobu."
+    }
+  ],
+  "galerie_nadpis": "Z naší výroby",
+  "galerie_text": "Ukázky dílů a konstrukcí z naší dílny.",
+  "galerie": [
+    {
+      "foto": "https://www.k-steel.cz/images/slider/2.jpg",
+      "popis": "Soustružené díly v sérii"
+    },
+    {
+      "foto": "https://www.k-steel.cz/images/slider/4.jpg",
+      "popis": "Obráběné díly"
+    },
+    {
+      "foto": "https://www.k-steel.cz/images/slider/3.jpg",
+      "popis": "Svařování"
+    },
+    {
+      "foto": "https://www.k-steel.cz/images/slider/5.jpg",
+      "popis": "Výroba podle výkresu"
+    },
+    {
+      "foto": "https://www.k-steel.cz/images/slider/1.jpg",
+      "popis": "Ocelová konstrukce zastřešení"
+    }
+  ],
+  "onas": {
+    "foto": "https://www.k-steel.cz/images/slider/3.jpg",
+    "nadpis": "Tradice nástrojářství a zámečnictví",
+    "odstavce": [
+      "Společnost K-steel s.r.o. navázala na tradici v nástrojářské oblasti a zámečnictví. Výroba je v Mnichově Hradišti u dálnice Praha – Liberec, v srdci automobilového průmyslu u Mladé Boleslavi.",
+      "Řešíme komplexní zakázkovou činnost ve strojírenství a průmyslu. V současnosti zajišťujeme například výrobní sérii k autosedačkám obytných automobilů a specifické díly k lehké stavební technice. Reagujeme flexibilně a kvalitně – vyzkoušejte nás."
+    ],
+    "fakta": [
+      {
+        "hodnota": "100 000",
+        "popis": "kusů ročně v sérii"
+      },
+      {
+        "hodnota": "CNC",
+        "popis": "obráběcí centrum a soustruhy"
+      },
+      {
+        "hodnota": "Vlastní",
+        "popis": "konstrukce nástrojů"
+      }
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Významní klienti",
+      "odstavce": [
+        "Faurecia Bakov, Faurecia Mladá Boleslav, ATTL Praha, Rectisel, Zanap."
+      ]
+    },
+    {
+      "nadpis": "Fakturační údaje",
+      "radky": [
+        [
+          "Sídlo",
+          "Kaprova 42/14, 110 00 Praha 1"
+        ],
+        [
+          "IČO",
+          "24306614"
+        ],
+        [
+          "DIČ",
+          "CZ24306614"
+        ]
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Pošlete nám poptávku",
+  "kontakt_text": "Napište, co potřebujete vyrobit, v jakém množství a zda máte výkres nebo vzorový kus. Ozveme se s nabídkou.",
+  "form_moznosti": [
+    "Nástroj (střižný, lisovací…)",
+    "Sériová výroba dílů",
+    "Kovovýroba a svařování",
+    "CNC obrábění",
+    "Konstrukce stroje",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. točený díl podle výkresu, cca 5 000 ks ročně…",
+  "stary_web": "https://www.k-steel.cz/",
+  "stary_bez_https": false,
+  "domena": "k-steel.cz",
+  "problemy": [
+    "Na každé stránce cizí spam s odkazy na repliky",
+    "Na mobilu se nedá číst (bez mobilní verze)",
+    "Na webu zůstal kód šablony „TPL_BEEZ2_SEARCH“",
+    "V patičce © 2016"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Čistý web bez cizích reklamních textů",
+    "Poptávkový formulář přímo na webu",
+    "Služby a stroje přehledně na jedné stránce"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

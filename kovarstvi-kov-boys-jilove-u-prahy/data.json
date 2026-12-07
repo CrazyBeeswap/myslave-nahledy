@@ -1,0 +1,168 @@
+{
+  "theme": "kov",
+  "barva": "#6B3A1E",
+  "firma": "Kov-Boys",
+  "znacka": "K",
+  "podtitul": "Umělecké kovářství · Jílové u Prahy",
+  "claim": "umělecké kovářství a zakázkové kovářské práce",
+  "popis": "Umělecké kovářství Kov-Boys z Jílového u Prahy: kované brány, vrata, zábradlí, mříže, nábytek i doplňky na zakázku, v tradičním i moderním provedení. Opravy a restaurování.",
+  "telefon": "606 518 481",
+  "telefon_href": "+420606518481",
+  "email": "info@kov-boys.com",
+  "adresa": "Nádražní 129, 254 01 Jílové u Prahy",
+  "adresa_popis": "Kovárna",
+  "provozovatel": "Filip Kürsten a George Langley",
+  "ico": "",
+  "rok": "2026",
+  "cta_horni": "Nezávazná poptávka",
+  "cta_mobil": "Poptat",
+  "hero": {
+    "eyebrow": "Umělecké kovářství Kov-Boys",
+    "nadpis": "Kované brány a zábradlí <em>na míru</em>",
+    "text": "Vyrábíme vše podle našeho originálního návrhu nebo podle vašeho zadání, v tradičním i moderním provedení. Od prstýnků po brány, pro interiér i exteriér.",
+    "cta": "Poptat kovářskou práci",
+    "chips": [
+      "Vlastní kovárna v Jílovém u Prahy",
+      "Tradiční i moderní styl",
+      "Výroba na klíč včetně montáže"
+    ],
+    "foto": "http://kov-boys.com/media/gallery/2010-Nov/DSC00696_2_1.JPG",
+    "foto_alt": "Kovaná brána v tradičním stylu od Kov-Boys",
+    "foto2": "http://kov-boys.com/media/gallery/2010-Nov/z%C3%A1bradl%C3%AD_r%C3%A9va_2.jpg",
+    "badge_nadpis": "Jílové u Prahy",
+    "badge_text": "Vzorky práce k vidění v kovárně"
+  },
+  "sluzby_nadpis": "Od prstýnků po brány",
+  "sluzby_text": "Nabízíme široké spektrum kovářských výrobků na zakázku, všech rozměrů, pro interiér i exteriér. Kromě oceli pracujeme s mědí, nerezem, mosazí, kamenem, dřevem i sklem.",
+  "sluzby": [
+    {
+      "nazev": "Brány, vrata a ploty",
+      "text": "Kované brány, vjezdová vrata, branky a ploty – tradiční, barokní i moderní.",
+      "foto": "http://kov-boys.com/media/gallery/2010-Nov/moderni_brana_a_branka.JPG"
+    },
+    {
+      "nazev": "Zábradlí a schodiště",
+      "text": "Zábradlí na schodiště, balkony a pavlače, do interiéru i ven, s dekorem podle vašeho přání.",
+      "foto": "http://kov-boys.com/media/gallery/2010-Nov/zabradli_schodiste_stika.jpg"
+    },
+    {
+      "nazev": "Mříže",
+      "text": "Bezpečnostní i dekorativní mříže na okna a balkony, mříže na studny.",
+      "foto": "http://kov-boys.com/media/gallery/2010-Nov/poklop_na_pumpu.jpg"
+    },
+    {
+      "nazev": "Nábytek a doplňky",
+      "text": "Kované lavice, lustry, lampy, svícny, věšáky, krbové nářadí a zahradní dekorace.",
+      "foto": "http://kov-boys.com/media/gallery/2010-Aug/lavice_midsz.JPG"
+    },
+    {
+      "nazev": "Opravy a restaurování",
+      "text": "Citlivé renovace starých kovářských prací, výroba a doplnění původních kovových prvků."
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Kliky, panty, zámky a kování",
+      "Kuchyňské a lovecké nože, zvony",
+      "Pískování, pozinkování, nátěry a patinování",
+      "Návrhy a konzultace na místě",
+      "Vlastní doprava"
+    ]
+  },
+  "galerie_nadpis": "Naše realizované zakázky",
+  "galerie_text": "Příklady některých našich realizovaných zakázek.",
+  "galerie": [
+    {
+      "foto": "http://kov-boys.com/media/gallery/2010-Nov/DSC00696_2_1.JPG",
+      "popis": "Tradiční kovaná brána – Borek"
+    },
+    {
+      "foto": "http://kov-boys.com/media/gallery/2010-Nov/moderni_brana_a_branka.JPG",
+      "popis": "Moderní brána a branka"
+    },
+    {
+      "foto": "http://kov-boys.com/media/gallery/2010-Nov/z%C3%A1bradl%C3%AD_r%C3%A9va_2.jpg",
+      "popis": "Zábradlí s motivem vinné révy"
+    },
+    {
+      "foto": "http://kov-boys.com/media/gallery/2010-Nov/zabradli_vlny_1.jpg",
+      "popis": "Schodiště a zábradlí s vlnou"
+    },
+    {
+      "foto": "http://kov-boys.com/media/gallery/2010-Nov/_MG_9489_2_2_midsz.jpg",
+      "popis": "Brána v barokním stylu – Jílové u Prahy"
+    },
+    {
+      "foto": "http://kov-boys.com/media/gallery/2010-Nov/poklop_na_pumpu.jpg",
+      "popis": "Kovaná mříž na studnu – Kamenný Přívoz"
+    },
+    {
+      "foto": "http://kov-boys.com/media/gallery/2010-Nov/kov-boys_zabradli_detail_midsz.JPG",
+      "popis": "Zábradlí v interiéru"
+    },
+    {
+      "foto": "http://kov-boys.com/media/gallery/2010-Nov/zabradli_v_budove.jpg",
+      "popis": "Zábradlí na pavlač – Jílové u Prahy"
+    }
+  ],
+  "onas": {
+    "foto": "http://kov-boys.com/media/gallery/2010-Nov/Filip_george_midsz.JPG",
+    "nadpis": "Dva kováři, jedna kovárna",
+    "odstavce": [
+      "Filip Kürsten a George Langley spolu pracují od roku 2005 v kovárně v Jílovém u Prahy. George se vyučil u mistra Davida Jamese v Anglii a pracoval s kovářskými mistry v Británii i v Portugalsku, Filip prošel učením u mistrů Miroslava Šedivého a Ondřeje Veselého.",
+      "Snažíme se vyrábět originální a krásné věci, ale vždy s ohledem na váš rozpočet. Jsme rádi, když se zákazník účastní celého procesu – od návrhu přes výběr materiálu až po konečnou podobu výrobku."
+    ],
+    "fakta": [
+      {
+        "hodnota": "2005",
+        "popis": "vznik Kov-Boys"
+      },
+      {
+        "hodnota": "2",
+        "popis": "kováři – majitelé"
+      },
+      {
+        "hodnota": "Na klíč",
+        "popis": "zaměření, návrh, výroba, montáž"
+      }
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Ceny a návrhy",
+      "odstavce": [
+        "Cena závisí na velikosti, rozsahu a zpracování projektu. Pro bližší informace nás prosím kontaktujte.",
+        "Rádi vám na místě poradíme a zhotovíme návrh. Pokud po návrhu nedojde k realizaci, je tato služba zpoplatněna. Umíme také realizaci podle vašeho návrhu nebo podle vaší cenové představy."
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Napište nám, nebo se zastavte v kovárně",
+  "kontakt_text": "Rádi vás uvítáme v kovárně, kde jsou k vidění vzorky naší práce. Případně vás odkážeme na naše spokojené zákazníky.",
+  "form_moznosti": [
+    "Brána, vrata nebo plot",
+    "Zábradlí nebo schodiště",
+    "Mříže",
+    "Nábytek, svítidla, doplňky",
+    "Oprava nebo restaurování",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. kovaná brána k domu, šířka cca 4 m, tradiční styl…",
+  "stary_web": "http://kov-boys.com/",
+  "stary_bez_https": true,
+  "domena": "kov-boys.com",
+  "problemy": [
+    "Nezabezpečeno – prohlížeč varuje návštěvníky",
+    "Na mobilu se nedá číst (bez mobilní verze)",
+    "Galerie mluví anglicky: „Click any thumbnail…“",
+    "Prázdná podstránka „Aktualizace stránky“"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Zabezpečené HTTPS, bez varování",
+    "Poptávkový formulář přímo na webu",
+    "Vaše brány a zábradlí na první pohled"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}
