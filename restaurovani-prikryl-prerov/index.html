@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:image" content="porovnani.jpg">
+<title>Ateliér restaurování nábytku Marek Přikryl – před a po | MySlave</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Lora:wght@600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"DM Sans",system-ui,sans-serif;background:#EEEAE4;color:#1d1a17;min-height:100vh}
+.wrap{max-width:1240px;margin:0 auto;padding:28px 20px 48px}
+header{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:20px}
+h1{font-family:"Lora",serif;font-weight:600;font-size:clamp(26px,3.4vw,40px);line-height:1.15}
+h1 span{color:#6A3320}
+.sub{color:#6d655c;margin-top:6px}
+.tabs{display:inline-flex;background:#fff;border-radius:999px;padding:5px;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.tabs button{border:0;background:none;font:inherit;font-weight:600;font-size:15px;padding:9px 18px;border-radius:999px;cursor:pointer;color:#6d655c}
+.tabs button.on{background:#1d1a17;color:#fff}
+.cmp{position:relative;margin:0 auto;border-radius:16px;overflow:hidden;box-shadow:0 24px 60px rgba(40,30,20,.18);user-select:none;touch-action:pan-y;background:#000;cursor:ew-resize}
+.cmp.d{aspect-ratio:16/10;width:100%}
+.cmp.m{aspect-ratio:390/844;width:min(390px,100%)}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center;pointer-events:none}
+.cmp.d .before{object-fit:contain}
+.cmp .after{clip-path:inset(0 0 0 var(--x,50%))}
+.line{position:absolute;top:0;bottom:0;left:var(--x,50%);width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.15)}
+.knob{position:absolute;top:50%;left:50%;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;background:#fff;box-shadow:0 6px 20px rgba(0,0,0,.3);display:grid;place-items:center;font-size:20px;font-weight:700;color:#1d1a17}
+.lab{position:absolute;top:14px;padding:7px 13px;border-radius:999px;font-size:13.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#fff}
+.lab.l{left:14px;background:rgba(196,71,58,.92)}.lab.r{right:14px;background:rgba(46,122,69,.92)}
+.hint{text-align:center;color:#6d655c;font-size:14.5px;margin-top:14px}
+.cta{margin-top:28px;background:#fff;border-radius:16px;padding:22px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.cta b{font-size:18px}.cta p{color:#6d655c;font-size:15px}
+.cta a{background:#6A3320;color:#fff;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:999px}
+</style></head><body><div class="wrap">
+<header><div><h1>Ateliér restaurování nábytku Marek Přikryl · <span>před a po</span></h1><p class="sub">Táhněte posuvníkem a porovnejte současný web s návrhem nového.</p></div>
+<div class="tabs"><button class="on" data-v="d">Počítač</button><button data-v="m">Mobil</button></div></header>
+<div class="cmp d" id="c">
+  <img class="before" id="b" src="img/stary-desktop.jpg" alt="Současný web">
+  <img class="after" id="a" src="img/novy-desktop.jpg" alt="Nový web">
+  <span class="lab l">Dnes</span><span class="lab r">Nový web</span>
+  <div class="line"><div class="knob">‹ ›</div></div>
+</div>
+<p class="hint">← Táhněte myší nebo prstem →</p>
+<p style="text-align:center;margin-top:18px"><a href="web/" style="display:inline-block;font-weight:600;padding:14px 24px;border-radius:999px;background:#1d1a17;color:#fff;text-decoration:none">Prohlédnout celý nový web →</a></p>
+<div class="cta"><div><b>Líbí se vám nový web?</b><p>Připravilo MySlave · petr@myslave.cz · myslave.cz</p></div><a href="mailto:petr@myslave.cz?subject=Ateli%C3%A9r%20restaurov%C3%A1n%C3%AD%20n%C3%A1bytku%20Marek%20P%C5%99ikryl%20%E2%80%93%20nov%C3%BD%20web">Mám zájem</a></div>
+</div>
+<script>
+const c=document.getElementById('c'),a=document.getElementById('a'),b=document.getElementById('b');
+const I={d:['img/stary-desktop.jpg','img/novy-desktop.jpg'],m:['img/stary-mobil.jpg','img/novy-mobil.jpg']};
+let drag=false;
+function set(e){const r=c.getBoundingClientRect();const x=Math.min(Math.max((e.clientX-r.left)/r.width,0),1)*100;c.style.setProperty('--x',x+'%')}
+c.addEventListener('pointerdown',e=>{drag=true;set(e);c.setPointerCapture(e.pointerId)});
+c.addEventListener('pointermove',e=>{if(drag)set(e)});
+c.addEventListener('pointerup',()=>drag=false);c.addEventListener('pointercancel',()=>drag=false);
+document.querySelectorAll('.tabs button').forEach(t=>t.onclick=()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===t));c.className='cmp '+t.dataset.v;b.src=I[t.dataset.v][0];a.src=I[t.dataset.v][1];c.style.setProperty('--x','50%')});
+</script>
+</body></html>
