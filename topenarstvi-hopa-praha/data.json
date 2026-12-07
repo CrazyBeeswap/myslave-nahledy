@@ -38,9 +38,9 @@
       "Tepelná čerpadla včetně vrtů",
       "Projekce, dodávka i montáž"
     ],
-    "foto": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/zeme_voda/small/P1210003.JPG",
+    "foto": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/zeme_voda/P1210003.JPG",
     "foto_alt": "Kotelna s tepelným čerpadlem země–voda od Topenářství Hopa",
-    "foto2": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/solarni/deskove/small/P3040066.JPG",
+    "foto2": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/solarni/deskove/P3040066.JPG",
     "badge_nadpis": "Bránická 141, Praha 4",
     "badge_text": "Praha a okolí"
   },
@@ -50,17 +50,17 @@
     {
       "nazev": "Tepelná čerpadla země–voda",
       "text": "Navrhneme zdroj tepla – plošný kolektor nebo hlubinnou sondu, vyřídíme povolení a provedeme vrty bezprašnou technologií. Zajistíme i zemní práce a odvoz materiálu.",
-      "foto": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/postup/small/2.JPG"
+      "foto": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/postup/2.JPG"
     },
     {
       "nazev": "Tepelná čerpadla vzduch–voda",
       "text": "Montáž vzduchových tepelných čerpadel ve vnitřním i venkovním provedení, rekuperačních jednotek a zásobníkových ohřívačů.",
-      "foto": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/vzduch_voda/small/P4240057.JPG"
+      "foto": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/vzduch_voda/P4240057.JPG"
     },
     {
       "nazev": "Solární systémy",
       "text": "Deskové i vakuové trubicové kolektory na plochou či sedlovou střechu, fasádu nebo zábradlí – pro ohřev vody, bazénu i podporu vytápění.",
-      "foto": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/solarni/deskove/small/P3040064.JPG"
+      "foto": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/solarni/deskove/P3040064.JPG"
     },
     {
       "nazev": "Plynové kotelny a kotle",
@@ -104,32 +104,32 @@
   "galerie_text": "Kotelny s tepelnými čerpadly, geotermální vrty a solární kolektory, které jsme instalovali.",
   "galerie": [
     {
-      "foto": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/zeme_voda/small/PA230003.JPG",
+      "foto": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/zeme_voda/PA230003.JPG",
       "popis": "Kotelna s tepelným čerpadlem země–voda"
     },
     {
-      "foto": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/postup/small/3.JPG",
+      "foto": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/postup/3.JPG",
       "popis": "Geotermální vrt"
     },
     {
-      "foto": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/postup/small/13.JPG",
+      "foto": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/postup/13.JPG",
       "popis": "Rozdělovač vrtů"
     },
     {
-      "foto": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/vzduch_voda/small/P4240059.JPG",
+      "foto": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/vzduch_voda/P4240059.JPG",
       "popis": "Tepelné čerpadlo vzduch–voda"
     },
     {
-      "foto": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/solarni/deskove/small/P3040066.JPG",
+      "foto": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/solarni/deskove/P3040066.JPG",
       "popis": "Deskové solární kolektory"
     },
     {
-      "foto": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/zeme_voda/small/PB140003.JPG",
+      "foto": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/zeme_voda/PB140003.JPG",
       "popis": "Technická místnost"
     }
   ],
   "onas": {
-    "foto": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/zeme_voda/small/P3030040.JPG",
+    "foto": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/zeme_voda/P3030040.JPG",
     "nadpis": "Topenářské a instalatérské práce od roku 2000",
     "odstavce": [
       "Topenářství Hopa bylo založeno v roce 2000. Specializujeme se na veškeré topenářské a instalatérské práce včetně návrhů, dodávky a montáže materiálu a příslušenství. Provádíme také rekonstrukce a revize zařízení.",
