@@ -1,0 +1,166 @@
+{
+  "theme": "remeslo",
+  "barva": "#8B5A2B",
+  "firma": "Kuchyně Dlouhý",
+  "znacka": "D",
+  "podtitul": "Nábytek na míru · Starý Kolín",
+  "claim": "kuchyně a nábytek na míru",
+  "popis": "Kuchyně, vestavěné skříně a nábytek z masivu na míru od Truhlářství Dlouhý ze Starého Kolína. Přijedeme, naměříme, vyrobíme, na přání i s 3D návrhem.",
+  "telefon": "604 785 195",
+  "telefon_href": "+420604785195",
+  "email": "truhlarstvi.dlouhy@seznam.cz",
+  "adresa": "Ke Klejnarce 354, 281 23 Starý Kolín",
+  "provozovatel": "Martin Dlouhý",
+  "ico": "62485172",
+  "rok": "2026",
+  "cta_horni": "Nezávazná poptávka",
+  "cta_mobil": "Poptat",
+  "hero": {
+    "eyebrow": "Truhlářství Martin Dlouhý",
+    "nadpis": "Kuchyně a nábytek <em>na míru</em>",
+    "text": "Přijedeme, naměříme, vyrobíme. Kuchyně, skříně, postele z masivu i celé pokoje přesně do vašeho prostoru, ze Starého Kolína.",
+    "cta": "Poptat nábytek na míru",
+    "chips": [
+      "3D návrh kuchyně",
+      "Buk, dub, borovice, smrk",
+      "Zaměření u vás"
+    ],
+    "foto": "https://www.kuchynedlouhy.cz/wp-content/uploads/wppa/thumbs/17.jpg",
+    "foto_alt": "Kuchyň na míru od Truhlářství Dlouhý",
+    "foto2": "https://www.kuchynedlouhy.cz/wp-content/themes/andrina-lite/images/2.jpg",
+    "badge_nadpis": "Starý Kolín",
+    "badge_text": "Výroba nábytku na míru"
+  },
+  "sluzby_nadpis": "Od kuchyně po pergolu",
+  "sluzby_text": "Nábytek vyrábíme na zakázku podle vašeho prostoru a přání. Rádi poradíme s řešením i materiálem.",
+  "sluzby": [
+    {
+      "nazev": "Kuchyně na míru",
+      "text": "Kuchyně přesně do vaší místnosti. Před výrobou ji můžete vidět ve 3D návrhu.",
+      "foto": "https://www.kuchynedlouhy.cz/wp-content/uploads/wppa/thumbs/15.jpg"
+    },
+    {
+      "nazev": "Skříně a vestavěné skříně",
+      "text": "Šatní a vestavěné skříně, knihovny a komody, které využijí celou stěnu.",
+      "foto": "https://www.kuchynedlouhy.cz/wp-content/uploads/wppa/thumbs/3.jpg"
+    },
+    {
+      "nazev": "Postele a nábytek z masivu",
+      "text": "Postele, noční stolky a další nábytek z masivního dřeva.",
+      "foto": "https://www.kuchynedlouhy.cz/wp-content/uploads/wppa/thumbs/22.jpg"
+    },
+    {
+      "nazev": "Dětské pokoje a pracovny",
+      "text": "Dětské pokoje, kancelářský nábytek a pracovní stoly na míru.",
+      "foto": "https://www.kuchynedlouhy.cz/wp-content/uploads/wppa/thumbs/4.jpg"
+    },
+    {
+      "nazev": "Pergoly a zahrada",
+      "text": "Pergoly, stání pro auta a dětský zahradní nábytek.",
+      "foto": "https://www.kuchynedlouhy.cz/wp-content/uploads/wppa/thumbs/1.jpg"
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Dřevěné dveře",
+      "Dřevěné schody a nášlapy",
+      "Komody a knihovny",
+      "3D návrhy interiéru"
+    ]
+  },
+  "galerie_nadpis": "Ukázky naší práce",
+  "galerie_text": "Některé z výrobků, které jsme vyrobili pro zákazníky.",
+  "galerie": [
+    {
+      "foto": "https://www.kuchynedlouhy.cz/wp-content/uploads/wppa/thumbs/16.jpg",
+      "popis": "Kuchyň do U"
+    },
+    {
+      "foto": "https://www.kuchynedlouhy.cz/wp-content/themes/andrina-lite/images/2.jpg",
+      "popis": "Vestavěná skříň s rohovými policemi"
+    },
+    {
+      "foto": "https://www.kuchynedlouhy.cz/wp-content/uploads/wppa/thumbs/20.jpg",
+      "popis": "Pracovna"
+    },
+    {
+      "foto": "https://www.kuchynedlouhy.cz/wp-content/uploads/wppa/thumbs/9.jpg",
+      "popis": "Obývací stěna"
+    },
+    {
+      "foto": "https://www.kuchynedlouhy.cz/wp-content/themes/andrina-lite/images/1.jpg",
+      "popis": "Dřevěná studna na zahradu"
+    },
+    {
+      "foto": "https://www.kuchynedlouhy.cz/wp-content/uploads/wppa/thumbs/7.jpg",
+      "popis": "Kuchyň v naší dílně"
+    }
+  ],
+  "onas": {
+    "foto": "https://www.kuchynedlouhy.cz/wp-content/uploads/wppa/thumbs/19.jpg",
+    "nadpis": "Přijedeme, naměříme, vyrobíme",
+    "odstavce": [
+      "Výrobě nábytku na míru se věnujeme dlouhá léta. Díky zkušenostem si poradíme s řešením jakéhokoliv problému a hlavně vám rádi poradíme.",
+      "Vaši poptávku převedeme do 3D programu, takže si výrobek prohlédnete dřív, než na něm začneme pracovat. Pomůžeme i s volbou materiálů a jejich kombinací."
+    ],
+    "fakta": [
+      {
+        "hodnota": "3D",
+        "popis": "návrh před výrobou"
+      },
+      {
+        "hodnota": "5",
+        "popis": "druhů materiálu"
+      },
+      {
+        "hodnota": "Na míru",
+        "popis": "každý kus"
+      }
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Materiály a ceny",
+      "odstavce": [
+        "Nábytek vyrábíme z buku, dubu, borovice, smrku nebo lamina.",
+        "Ceny jsou smluvní, vždy záleží na provedení a použitém materiálu. Při výrobě kuchyně není problém vyhotovit 3D návrh."
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Pošlete nám poptávku",
+  "kontakt_text": "Napište, co potřebujete vyrobit. Obratem se vám ozveme.",
+  "form_moznosti": [
+    "Kuchyň na míru",
+    "Skříň nebo vestavěná skříň",
+    "Postel nebo nábytek z masivu",
+    "Dětský pokoj, pracovna",
+    "Pergola, zahradní nábytek",
+    "Něco jiného"
+  ],
+  "form_pole": [
+    {
+      "label": "Předmět",
+      "placeholder": "Např. kuchyň na míru",
+      "full": true
+    }
+  ],
+  "form_placeholder": "Např. kuchyň do tvaru L, cca 3 × 2 m, dub…",
+  "stary_web": "https://www.kuchynedlouhy.cz/",
+  "stary_bez_https": false,
+  "domena": "kuchynedlouhy.cz",
+  "problemy": [
+    "Na mobilu se nedá číst (bez mobilní verze)",
+    "Běží na WordPressu 3.3.1 z roku 2012",
+    "V patičce pořád stojí rok 2012",
+    "Zbyly anglické nápisy a prázdné rubriky"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Aktuální systém bez starých děr",
+    "Poptávkový formulář na každé stránce",
+    "Vaše kuchyně a nábytek na první pohled"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

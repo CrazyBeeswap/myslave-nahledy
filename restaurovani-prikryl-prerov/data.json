@@ -1,9 +1,9 @@
 {
   "theme": "remeslo",
   "barva": "#6A3320",
-  "firma": "Ateliér restaurování nábytku Marek Přikryl",
+  "firma": "Marek Přikryl",
   "znacka": "P",
-  "podtitul": "Restaurování starožitného nábytku · Přerov",
+  "podtitul": "Ateliér restaurování nábytku · Přerov",
   "claim": "restaurování a konzervování starožitného nábytku",
   "popis": "Ateliér restaurování nábytku Marka Přikryla z Přerova. Restaurování starožitného nábytku, oken, dveří a podlah v historických objektech, repliky nábytku. Licence MK ČR k restaurování kulturních památek.",
   "telefon": "737 457 515",
@@ -17,7 +17,7 @@
   "cta_horni": "Nezávazná poptávka",
   "cta_mobil": "Poptat",
   "hero": {
-    "eyebrow": "Ateliér restaurování nábytku Marek Přikryl",
+    "eyebrow": "Ateliér restaurování Marek Přikryl",
     "nadpis": "Starožitný nábytek <em>znovu v plné kráse</em>",
     "text": "Restauruji a konzervuji starožitný nábytek, předměty ze dřeva a dřevořezby. Pracuji i v historických objektech na oknech, dveřích, podlahách a stropech.",
     "cta": "Poptat restaurování",

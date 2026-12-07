@@ -1,0 +1,183 @@
+{
+  "theme": "kov",
+  "barva": "#8B3A1A",
+  "firma": "Kovárna Herold",
+  "znacka": "H",
+  "podtitul": "Umělecké kovářství · Havlíčkův Brod",
+  "claim": "umělecké kovářství a zámečnická výroba",
+  "popis": "Rodinná kovárna Herold z Havlíčkova Brodu: kované brány, oplocení, mříže, zábradlí, kovaný nábytek a zámečnická výroba na zakázku. Nově i antikorozní metalizace.",
+  "telefon": "603 535 191",
+  "telefon_href": "+420603535191",
+  "dalsi_telefony": [
+    {
+      "kdo": "Další mobil",
+      "cislo": "603 181 897",
+      "href": "+420603181897"
+    }
+  ],
+  "email": "jherold.kovarstvi@seznam.cz",
+  "adresa": "Rozkošská 4409, 580 01 Havlíčkův Brod",
+  "adresa_popis": "Provozovna",
+  "provozovatel": "Jan Herold, Lukáš Herold",
+  "ico": "Jan Herold 10462155 · Lukáš Herold 66264693",
+  "rok": "2026",
+  "cta_horni": "Nezávazná poptávka",
+  "cta_mobil": "Poptat",
+  "hero": {
+    "eyebrow": "Kovárna Herold · otec a syn",
+    "nadpis": "Umělecké kovářství <em>z Havlíčkova Brodu</em>",
+    "text": "Kujeme brány, oplocení, mříže, zábradlí, svítidla i kovaný nábytek. Zvládneme běžnou kovářskou a zámečnickou výrobu i ty nejnáročnější umělecké zakázky.",
+    "cta": "Poptat kovanou výrobu",
+    "chips": [
+      "Rodinná kovárna, činnost od roku 1990",
+      "Umělecké i zakázkové kovářství",
+      "Antikorozní metalizace"
+    ],
+    "foto": "http://herold-kovarstvi.cz/galerie/brana_kanada.jpg",
+    "foto_alt": "Kovaná ozdobná brána od Kovárny Herold",
+    "foto2": "http://herold-kovarstvi.cz/galerie/kovari_2.jpg",
+    "badge_nadpis": "Rozkošská 4409",
+    "badge_text": "Havlíčkův Brod"
+  },
+  "sluzby_nadpis": "Co ukujeme",
+  "sluzby_text": "Hlavní náplní naší práce je kovářská výroba uměleckého charakteru. Děláme ale i běžné kovářské a zámečnické výrobky na zakázku.",
+  "sluzby": [
+    {
+      "nazev": "Brány, branky a oplocení",
+      "text": "Kované brány, branky a ploty, ozdobné i jednoduché, k rodinným domům, firmám i veřejným budovám.",
+      "foto": "http://herold-kovarstvi.cz/galerie/23brana3.jpg"
+    },
+    {
+      "nazev": "Okenní a dveřní mříže",
+      "text": "Okenní, dveřní i jiné mříže, které chrání a zároveň zdobí.",
+      "foto": "http://herold-kovarstvi.cz/galerie/dvere2.jpg"
+    },
+    {
+      "nazev": "Zábradlí",
+      "text": "Schodišťová, balkonová i jiná kovaná zábradlí."
+    },
+    {
+      "nazev": "Zámečnická výroba na zakázku",
+      "text": "Atypická vrata, brány a schodiště a jejich konstrukce, bezpečnostní dveře, okenice a další netypické výrobky.",
+      "foto": "http://herold-kovarstvi.cz/galerie/dvere_viden.jpg"
+    },
+    {
+      "nazev": "Metalizace – ochrana proti korozi",
+      "text": "Výrobek otryskáme abrazivem a žárově pokovíme slitinou zinku a hliníku (zinacor 850). Vzhled vydrží dlouho, ať povrch dál natíráte, nebo ne."
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Kovaný nábytek, lustry a svítidla",
+      "Firemní štíty a poštovní schránky",
+      "Krbové příslušenství a sakrální předměty",
+      "Repliky historických zbraní",
+      "Nástroje pro stavbaře, zemědělce, zahrádkáře a lesníky"
+    ]
+  },
+  "galerie_nadpis": "Výsledky naší práce",
+  "galerie_text": "Brány, branky, oplocení a další výrobky z naší kovárny.",
+  "galerie": [
+    {
+      "foto": "http://herold-kovarstvi.cz/galerie/23brana1.jpg",
+      "popis": "Kovaná brána se zlacenými hroty"
+    },
+    {
+      "foto": "http://herold-kovarstvi.cz/galerie/branka_kanada.jpg",
+      "popis": "Kovaná branka s ornamenty"
+    },
+    {
+      "foto": "http://herold-kovarstvi.cz/galerie/brana2.jpg",
+      "popis": "Ozdobná dvoukřídlá brána"
+    },
+    {
+      "foto": "http://herold-kovarstvi.cz/galerie/23brana9.jpg",
+      "popis": "Plotové pole s kruhovým motivem"
+    },
+    {
+      "foto": "http://herold-kovarstvi.cz/galerie/oploceni-hb.jpg",
+      "popis": "Oplocení na kamenné podezdívce"
+    },
+    {
+      "foto": "http://herold-kovarstvi.cz/galerie/23brana11.jpg",
+      "popis": "Kované oplocení u pamětního kamene"
+    },
+    {
+      "foto": "http://herold-kovarstvi.cz/galerie/23brana2.jpg",
+      "popis": "Brána a branka u rodinného domu"
+    },
+    {
+      "foto": "http://herold-kovarstvi.cz/galerie/kovari_3.jpg",
+      "popis": "Při práci v kovárně"
+    }
+  ],
+  "onas": {
+    "foto": "http://herold-kovarstvi.cz/galerie/kovari_1.jpg",
+    "nadpis": "Rodinná kovárna, otec a syn",
+    "odstavce": [
+      "Oficiálně jsme zahájili činnost v roce 1990, ale historie kovárny sahá až do začátku sedmdesátých let. Byli jsme jednou z prvních soukromých firem, které se věnovaly i výuce učňů.",
+      "Jsme typický rodinný podnik – otec a syn s několika dalšími spolupracovníky. Rádi splníme i ty nejnáročnější požadavky na běžné i umělecké kovářské výrobky.",
+      "Mnohokrát jsme vystavovali na mezinárodním setkání uměleckých kovářů Hefaiston."
+    ],
+    "fakta": [
+      {
+        "hodnota": "1990",
+        "popis": "oficiální zahájení činnosti"
+      },
+      {
+        "hodnota": "70. léta",
+        "popis": "počátky kovárny"
+      },
+      {
+        "hodnota": "Otec a syn",
+        "popis": "rodinný podnik"
+      }
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Obvyklá pracovní doba",
+      "radky": [
+        [
+          "Po–Pá",
+          "8:00–17:00"
+        ]
+      ]
+    },
+    {
+      "nadpis": "Reference",
+      "odstavce": [
+        "Firmy a instituce: Design Chotěboř, ČD Jihlava, UNO interier Havl. Brod, GKT Havl. Brod, Katedrála sv. Karla Vídeň, CB Litomyšl, Ústí n/L, Olomouc, Praha, ÚSP Věž, ÚZSUM Havl. Brod, Miko Havl. Brod, GADLINE Jesenice, Město Světlá nad Sázavou, Město Havlíčkův Brod.",
+        "Pro soukromé zákazníky jsme pracovali v Česku i na Slovensku, ve Švýcarsku, Rakousku a Kanadě."
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Napište nám, co potřebujete ukovat",
+  "kontakt_text": "Popište, o jaký výrobek jde, a klidně přidejte fotku nebo náčrt. Ozveme se vám.",
+  "form_moznosti": [
+    "Brána, branka, oplocení",
+    "Mříže",
+    "Zábradlí",
+    "Kovaný nábytek, svítidla",
+    "Metalizace",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. kovaná dvoukřídlá brána, šířka cca 3,5 m, s brankou…",
+  "stary_web": "http://herold-kovarstvi.cz/",
+  "stary_bez_https": true,
+  "domena": "herold-kovarstvi.cz",
+  "problemy": [
+    "Na mobilu se nedá číst (bez mobilní verze)",
+    "Nezabezpečeno – prohlížeč varuje návštěvníky",
+    "Žádný poptávkový formulář"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Zabezpečené HTTPS, bez varování",
+    "Poptávkový formulář i s fotkou nebo náčrtem",
+    "Vaše kované výrobky a služby na první pohled"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}
