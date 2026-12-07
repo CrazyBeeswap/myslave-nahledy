@@ -1,0 +1,159 @@
+{
+  "theme": "kov",
+  "barva": "#8C3A1E",
+  "firma": "Kovářství Běhal",
+  "znacka": "B",
+  "podtitul": "Umělecká kovárna · Olomouc",
+  "claim": "umělecké kovářství a restaurování kovových památek",
+  "popis": "Umělecko-kovářská dílna Ilja Běhal z Olomouce. Kované brány, ploty, zábradlí, mříže, kovaný nábytek a restaurování kovových památek. Založeno 1987.",
+  "telefon": "585 226 631",
+  "telefon_href": "+420585226631",
+  "dalsi_telefony": [
+    {"kdo": "Mobil", "cislo": "603 107 727", "href": "+420603107727"},
+    {"kdo": "Mobil", "cislo": "602 753 957", "href": "+420602753957"},
+    {"kdo": "Telefon", "cislo": "585 223 371", "href": "+420585223371"}
+  ],
+  "email": "info@kovarstvi-behal.cz",
+  "adresa": "Holická 1095/31, 779 00 Olomouc",
+  "adresa_popis": "Dílna a vzorková prodejna",
+  "provozovatel": "Ilja Běhal",
+  "ico": "11566582",
+  "rok": "2026",
+  "cta_horni": "Nezávazná poptávka",
+  "cta_mobil": "Poptat",
+  "hero": {
+    "eyebrow": "Umělecko-kovářská dílna Ilja Běhal",
+    "nadpis": "Brány, zábradlí a nábytek <em>z kovárny</em>",
+    "text": "Vyrábíme kované brány, ploty, zábradlí, mříže i nábytek podle vlastních návrhů nebo vašich představ a restaurujeme kovové památky. V sídle firmy v Olomouci máme vzorkovou prodejnu.",
+    "cta": "Poptat kovářskou práci",
+    "chips": [
+      "Od roku 1987",
+      "Licence k restaurování památek",
+      "Vzorková prodejna v Olomouci"
+    ],
+    "foto": "https://www.kovarstvi-behal.cz/cms_fotogalerie/rubriky/velky/65.jpg",
+    "foto_alt": "Vila s kovaným balkonovým zábradlím, bránou a plotem od Kovářství Běhal",
+    "foto2": "https://www.kovarstvi-behal.cz/cms_fotogalerie/rubriky/velky/247.jpg",
+    "badge_nadpis": "Holická 1095/31, Olomouc",
+    "badge_text": "Dílna a vzorková prodejna"
+  },
+  "sluzby_nadpis": "Co v naší kovárně vyrábíme",
+  "sluzby_text": "Každý výrobek považujeme za originál s vlastním návrhem. Rozměry upravíme podle vašich požadavků.",
+  "sluzby": [
+    {
+      "nazev": "Brány, branky a ploty",
+      "text": "Kované oplocení, brány a branky, na přání i s elektrickým pohonem.",
+      "foto": "https://www.kovarstvi-behal.cz/cms_fotogalerie/rubriky/velky/65.jpg"
+    },
+    {
+      "nazev": "Balkony a zábradlí",
+      "text": "Balkonová a schodišťová zábradlí, od klasických oblouků po vlastní tvary.",
+      "foto": "https://www.kovarstvi-behal.cz/cms_fotogalerie/rubriky/velky/248.jpg"
+    },
+    {
+      "nazev": "Kovaný nábytek a doplňky",
+      "text": "Postele, stolky, židle, lavice, lustry, svícny i krbové nářadí. Koupíte je ve vzorkové prodejně v Olomouci nebo v e-shopu.",
+      "foto": "https://www.kovarstvi-behal.cz/cms_fotogalerie/rubriky/velky/40.jpg"
+    },
+    {
+      "nazev": "Restaurování památek",
+      "text": "Od roku 1991 máme licenci k restaurování památek z obecných kovů: mříže, brány, vrata, kopule věží, litinové kříže, sochy a kašny."
+    },
+    {
+      "nazev": "Návrh a design",
+      "text": "Náš designér-výtvarník zpracuje návrh podle vašich představ, od jednoho výrobku po celý interiér nebo zahradu."
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Okenní a dveřní mříže",
+      "Altány a markýzy v kombinaci s mědí",
+      "Krby, grily, krbové nářadí a koše na dřevo",
+      "Lampy a zahradní svítidla",
+      "Vývěsní štíty a nápisy",
+      "Mříže na studny, korouhve a věžičky",
+      "Pozlacování a cínování kovů",
+      "Volné kované plastiky"
+    ]
+  },
+  "galerie_nadpis": "Ukázky naší práce",
+  "galerie_text": "Balkony, zábradlí a detaily z naší dílny.",
+  "galerie": [
+    {"foto": "https://www.kovarstvi-behal.cz/cms_fotogalerie/rubriky/velky/64.jpg", "popis": "Prohnuté balkonové zábradlí"},
+    {"foto": "https://www.kovarstvi-behal.cz/cms_fotogalerie/rubriky/velky/248.jpg", "popis": "Zábradlí s motivem vln"},
+    {"foto": "https://www.kovarstvi-behal.cz/cms_fotogalerie/rubriky/velky/110.jpg", "popis": "Zábradlí střešní terasy"},
+    {"foto": "https://www.kovarstvi-behal.cz/cms_fotogalerie/rubriky/velky/240.jpg", "popis": "Kov v kombinaci se dřevem"},
+    {"foto": "https://www.kovarstvi-behal.cz/cms_fotogalerie/rubriky/velky/250.jpg", "popis": "Balkon se zdobnou páskou"},
+    {"foto": "https://www.kovarstvi-behal.cz/cms_fotogalerie/rubriky/velky/249.jpg", "popis": "Zábradlí rodinného domu"},
+    {"foto": "https://www.kovarstvi-behal.cz/cms_fotogalerie/rubriky/velky/251.jpg", "popis": "Zábradlí ve štítu domu"},
+    {"foto": "https://www.kovarstvi-behal.cz/cms_fotogalerie/rubriky/velky/247.jpg", "popis": "Kovaný detail"}
+  ],
+  "onas": {
+    "foto": "https://www.kovarstvi-behal.cz/cms_fotogalerie/rubriky/velky/250.jpg",
+    "nadpis": "Umělecké kovářství z Olomouce",
+    "odstavce": [
+      "Firma Ilja Běhal a spol. se zabývá umělecko-kovářskou výrobou, restaurováním kovových památek, pasířskou a umělecko-zámečnickou výrobou, pozlacováním a cínováním kovů. Dílnu jsme založili v roce 1987.",
+      "Od roku 1992 je u nás středisko praktické výuky učňů oboru umělecký kovář. Naše výrobky míří i do zahraničí, například do Itálie, Rakouska, Německa, Švýcarska, USA a Kanady."
+    ],
+    "fakta": [
+      {"hodnota": "1987", "popis": "založení dílny"},
+      {"hodnota": "1991", "popis": "licence k restaurování památek"},
+      {"hodnota": "1992", "popis": "výuka učňů oboru umělecký kovář"}
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Významné umělecko-kovářské práce",
+      "odstavce": [
+        "Růžová vila Zlín, Hotel Centrál Praha, vily ve Slušovicích, Moravském Berouně a Plumlově, soukromé zámečky Vsisko a Hnojice u Olomouce, lékárna Přerov, zámek Velká Bystřice, hotely a restaurace v Olomouci a soukromé vily v zahraničí."
+      ]
+    },
+    {
+      "nadpis": "Významné restaurátorské práce",
+      "odstavce": [
+        "Kostel P. M. Sněžné, Klášterní Hradisko, radnice a katedrála sv. Václava v Olomouci, státní hrad Bouzov, zámek Náměšť na Hané, arcibiskupský zámek v Kroměříži, zámek Jamovice, barokní kostel v Odrách, fontána S. Freuda v Příboře, barokní zámky Konice a Rokytnice u Přerova, kostel na Svatém Kopečku u Olomouce."
+      ]
+    },
+    {
+      "nadpis": "Výstavy",
+      "odstavce": [
+        "Od roku 1990 se prezentujeme na výstavách v Česku i v zahraničí, kde jsme získali několik desítek ocenění: hrad Helfštýn (Hefaiston), kovářské dny na hradě Sovinec a ve skanzenu Rožnov pod Radhoštěm, galerie v Olomouci, Praze, Přerově a Rožnově, veletrhy v Brně, Itálie, Sicílie a Mnichov."
+      ]
+    },
+    {
+      "nadpis": "E-shop",
+      "odstavce": [
+        "Ručně kovaný nábytek, bytové doplňky, dárkové předměty i kované stojany na vánoční stromky si můžete objednat v našem e-shopu. Doprava nad 10 000 Kč zdarma."
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Napište nám, co potřebujete",
+  "kontakt_text": "Popište, co si představujete, a klidně přiložte fotku nebo náčrt. Poradíme a připravíme návrh.",
+  "form_moznosti": [
+    "Brána, branka nebo plot",
+    "Balkon, zábradlí, schodiště",
+    "Okenní nebo dveřní mříže",
+    "Kovaný nábytek nebo doplňky",
+    "Restaurování",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. kovaná brána s brankou, šířka vjezdu cca 4 m…",
+  "stary_web": "https://www.kovarstvi-behal.cz/",
+  "stary_bez_https": false,
+  "domena": "kovarstvi-behal.cz",
+  "problemy": [
+    "Na mobilu se nedá číst (bez mobilní verze)",
+    "Brány, ploty i schodiště: všude stejný text",
+    "V aktualitách je jen odkaz na e-shop",
+    "Žádný poptávkový formulář"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Každá služba s vlastním textem a fotkou",
+    "Poptávkový formulář i s fotkou nebo náčrtem",
+    "Reference a ocenění na první pohled"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

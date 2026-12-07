@@ -1,0 +1,159 @@
+{
+  "theme": "kov",
+  "barva": "#8B2E16",
+  "firma": "Kovářství Klimeš",
+  "znacka": "K",
+  "podtitul": "Umělecké kovářství a zámečnictví · Nové Město na Moravě",
+  "claim": "ruční kovářská a zámečnická výroba na zakázku",
+  "popis": "Umělecký kovář Pavel Klimeš z Nového Města na Moravě: kované ploty, brány, zábradlí, krbové příslušenství, kování, svícny i dekorativní předměty podle vašich přání.",
+  "telefon": "731 200 883",
+  "telefon_href": "+420731200883",
+  "email": "kovarstviklimes@post.cz",
+  "adresa": "Tyršova 727, 592 31 Nové Město na Moravě",
+  "provozovatel": "Pavel Klimeš",
+  "ico": "87072475",
+  "rok": "2026",
+  "hero": {
+    "eyebrow": "Umělecký kovář Pavel Klimeš",
+    "nadpis": "Kované výrobky <em>ručně</em> a na zakázku",
+    "text": "Ručně kovám výrobky pro interiéry i exteriéry – od plotů, bran a zábradlí po krbové nářadí, kování na dveře a dekorativní předměty. Pracuji s vlastními návrhy i s návrhy, které mi dodáte.",
+    "cta": "Poptat kovaný výrobek",
+    "chips": [
+      "Ruční výroba",
+      "Interiér i exteriér",
+      "Vlastní i váš návrh"
+    ],
+    "foto": "https://www.kovarstviklimes.cz/images/1/20.jpg",
+    "foto_alt": "Kované růže od Kovářství Klimeš",
+    "foto2": "https://www.kovarstviklimes.cz/images/3/5.JPG",
+    "badge_nadpis": "Nové Město na Moravě",
+    "badge_text": "Umělecké kovářství a zámečnictví"
+  },
+  "sluzby_nadpis": "Co pro vás ukovám",
+  "sluzby_text": "Všechny výrobky zhotovuji podle individuálních přání zákazníka. Finální barvu i způsob povrchové úpravy si určujete vy.",
+  "sluzby": [
+    {
+      "nazev": "Krbové příslušenství",
+      "text": "Krbové vložky, topeniště, koše na oheň i krbové nářadí.",
+      "foto": "https://www.kovarstviklimes.cz/images/4/7.jpg"
+    },
+    {
+      "nazev": "Kování na dveře",
+      "text": "Kliky, panty a klepadla, které dodají dveřím i brankám charakter.",
+      "foto": "https://www.kovarstviklimes.cz/images/2/2.jpg"
+    },
+    {
+      "nazev": "Kovaná dvířka a schránky",
+      "text": "Poštovní schránky a kovaná dvířka do zídek i na zeď.",
+      "foto": "https://www.kovarstviklimes.cz/images/3/21.jpg"
+    },
+    {
+      "nazev": "Umělecké plastiky a dekorace",
+      "text": "Dekorativní předměty, kované růže a dárky z kovu.",
+      "foto": "https://www.kovarstviklimes.cz/images/1/32.JPG"
+    },
+    {
+      "nazev": "Kované svícny",
+      "text": "Svícny ručně kované do interiéru.",
+      "foto": "https://www.kovarstviklimes.cz/images/1/14.jpg"
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Kované ploty, brány, branky a mříže",
+      "Kovaná zábradlí",
+      "Zvonky a zvoničky",
+      "Vývěsní štíty",
+      "Restaurování a repliky zbraní",
+      "Konstrukční a zámečnické práce",
+      "Užitkové výrobky: lžíce na boty, věšáky, otvíráky",
+      "Předvádění kovářského řemesla na jarmarcích"
+    ]
+  },
+  "galerie_nadpis": "Ukázky mé práce",
+  "galerie_text": "Několik výrobků z fotogalerie – od dárků po krbové příslušenství.",
+  "galerie": [
+    {
+      "foto": "https://www.kovarstviklimes.cz/images/1/20.jpg",
+      "popis": "Kované růže"
+    },
+    {
+      "foto": "https://www.kovarstviklimes.cz/images/3/5.JPG",
+      "popis": "Schránka s monogramem"
+    },
+    {
+      "foto": "https://www.kovarstviklimes.cz/images/1/28.jpg",
+      "popis": "Kovaný kohout"
+    },
+    {
+      "foto": "https://www.kovarstviklimes.cz/images/4/7.jpg",
+      "popis": "Krb s kovanými dvířky"
+    },
+    {
+      "foto": "https://www.kovarstviklimes.cz/images/2/2.jpg",
+      "popis": "Kování na branku"
+    },
+    {
+      "foto": "https://www.kovarstviklimes.cz/images/4/41.jpg",
+      "popis": "Koš na oheň"
+    },
+    {
+      "foto": "https://www.kovarstviklimes.cz/images/1/32.JPG",
+      "popis": "Kovaná podkova"
+    },
+    {
+      "foto": "https://www.kovarstviklimes.cz/images/4/5.jpg",
+      "popis": "Krbové nářadí"
+    }
+  ],
+  "onas": {
+    "foto": "https://www.kovarstviklimes.cz/images/1/14.jpg",
+    "nadpis": "Tradiční kovářská práce a moderní postupy",
+    "odstavce": [
+      "Jmenuji se Pavel Klimeš a jsem umělecký kovář. Zaměřuji se na zakázkovou ruční výrobu kovaných a zámečnických výrobků pro interiéry i exteriéry.",
+      "Dbám na funkčnost, detail i estetiku. Výrobky do exteriéru primárně žárově zinkuji a ošetřím vybranou barvou, interiérové nejčastěji lakuji, aby vynikla přirozená krása kovu."
+    ],
+    "fakta": [
+      {
+        "hodnota": "Ručně",
+        "popis": "každý výrobek"
+      },
+      {
+        "hodnota": "Zinkování",
+        "popis": "pro výrobky do exteriéru"
+      },
+      {
+        "hodnota": "Váš návrh",
+        "popis": "nebo můj vlastní"
+      }
+    ]
+  },
+  "kontakt_nadpis": "Napište mi, co byste chtěl ukovat",
+  "kontakt_text": "Stačí pár vět, případně náčrt nebo fotka. Pracuji s vlastními návrhy i s návrhy zákazníků.",
+  "form_moznosti": [
+    "Plot, brána, mříž",
+    "Zábradlí",
+    "Krbové příslušenství",
+    "Kování na dveře",
+    "Dárek nebo dekorace",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. kovaná branka se jménem, šířka cca 1 m…",
+  "stary_web": "https://www.kovarstviklimes.cz/",
+  "stary_bez_https": false,
+  "domena": "kovarstviklimes.cz",
+  "problemy": [
+    "Na mobilu se nedá číst (bez mobilní verze)",
+    "Žádný poptávkový formulář, jen e-mail",
+    "Galerie poskládaná z tabulek malých náhledů"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Poptávkový formulář přímo na webu",
+    "Velké fotky vašich výrobků",
+    "Služby a kontakt na první pohled"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

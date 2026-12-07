@@ -1,0 +1,164 @@
+{
+  "theme": "remeslo",
+  "barva": "#7A4520",
+  "firma": "Truhlářství Buchlovský",
+  "znacka": "B",
+  "podtitul": "Interiérové dveře a kuchyně na míru · Archlebov",
+  "claim": "interiérové dveře, kuchyně a nábytek na míru",
+  "popis": "Truhlářství Tomáše Buchlovského z Archlebova vyrábí od roku 1995 interiérové a vchodové dveře, kuchyně, schodiště a nábytek na míru z přírodních materiálů.",
+  "telefon": "602 518 530",
+  "telefon_href": "+420602518530",
+  "email": "info@truhlarstvi-buchlovsky.cz",
+  "adresa": "Archlebov 76, 696 33 Archlebov",
+  "adresa_popis": "Provozovna: budova nákupního střediska, 1. patro, zadní vchod",
+  "provozovatel": "Tomáš Buchlovský",
+  "ico": "61744654",
+  "rok": "2026",
+  "cta_horni": "Nezávazná poptávka",
+  "cta_mobil": "Poptat",
+  "hero": {
+    "eyebrow": "Truhlářství Tomáš Buchlovský · od roku 1995",
+    "nadpis": "Dveře a nábytek <em>přesně na míru</em>",
+    "text": "Od roku 1995 se zabýváme zakázkovou výrobou, především z přírodních materiálů. Vyrábíme interiérové i vchodové dveře, kuchyně, schodiště a nábytek do celého domu. Provozovnu máme v Archlebově, výrobky dodáme po celé České republice.",
+    "cta": "Poptat výrobu na míru",
+    "chips": [
+      "Založeno v roce 1995",
+      "Z přírodních materiálů",
+      "Dodáme po celé ČR"
+    ],
+    "foto": "https://www.truhlarstvi-buchlovsky.cz/foto/16.jpg",
+    "foto_alt": "Interiérové dveře od Truhlářství Buchlovský v dřevěném interiéru",
+    "foto2": "https://www.truhlarstvi-buchlovsky.cz/foto/188.jpg",
+    "badge_nadpis": "Archlebov",
+    "badge_text": "dodáváme po celé České republice"
+  },
+  "sluzby_nadpis": "Od dveří po celý interiér",
+  "sluzby_text": "Všechno vyrábíme na zakázku – podle našeho návrhu nebo podle toho, který nám přinesete.",
+  "sluzby": [
+    {
+      "nazev": "Interiérové dveře na míru",
+      "text": "Otočné, posuvné i skládací dveře včetně obložkových zárubní. Dub, buk, javor, smrk i jiné dřeviny, plné nebo prosklené, s kováním od nás nebo vaším.",
+      "foto": "https://www.truhlarstvi-buchlovsky.cz/foto/185.jpg"
+    },
+    {
+      "nazev": "Kuchyně",
+      "text": "Kuchyňské linky vyrobíme přesně na míru a dodáme včetně spotřebičů."
+    },
+    {
+      "nazev": "Obývací a dětské pokoje",
+      "text": "Obývací pokoje, které pěkně vypadají a jsou praktické. Dětský pokoj navrhneme a vyrobíme tak, aby se v něm děti cítily jako v pohádce."
+    },
+    {
+      "nazev": "Schodiště",
+      "text": "Dřevěné schodiště, které může být dominantou vašeho interiéru."
+    },
+    {
+      "nazev": "Vchodové dveře a vrata",
+      "text": "Vchodové dveře, které dotvoří styl vašeho domu, a vrata přesně podle vašich požadavků – i nová podle původních."
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Botníky a předsíňové stěny",
+      "Pracovny a další interiéry",
+      "Repliky starých dveří",
+      "Posuvné dveře za stěnu i do pouzdra"
+    ]
+  },
+  "galerie_nadpis": "Ukázky naší práce",
+  "galerie_text": "Výběr z dveří, které jsme vyrobili a namontovali zákazníkům.",
+  "galerie": [
+    {
+      "foto": "https://www.truhlarstvi-buchlovsky.cz/foto/16.jpg",
+      "popis": "Světlé dveře v dřevěném interiéru"
+    },
+    {
+      "foto": "https://www.truhlarstvi-buchlovsky.cz/foto/185.jpg",
+      "popis": "Prosklené interiérové dveře"
+    },
+    {
+      "foto": "https://www.truhlarstvi-buchlovsky.cz/foto/188.jpg",
+      "popis": "Dveře se zdobeným sklem"
+    },
+    {
+      "foto": "https://www.truhlarstvi-buchlovsky.cz/foto/189.jpg",
+      "popis": "Dvoukřídlé dveře"
+    },
+    {
+      "foto": "https://www.truhlarstvi-buchlovsky.cz/foto/194.jpg",
+      "popis": "Dvoukřídlé prosklené dveře"
+    },
+    {
+      "foto": "https://www.truhlarstvi-buchlovsky.cz/foto/196.jpg",
+      "popis": "Klasické dveře se sklem"
+    }
+  ],
+  "onas": {
+    "foto": "https://www.truhlarstvi-buchlovsky.cz/foto/187.jpg",
+    "nadpis": "Zakázková výroba z přírodních materiálů od roku 1995",
+    "odstavce": [
+      "Truhlářství Buchlovský bylo založeno v roce 1995 a od začátku se zabývá zakázkovou výrobou, především z přírodních materiálů.",
+      "Provozovnu máme v jihomoravském Archlebově, ale naše výrobky dodáme kamkoli v rámci České republiky.",
+      "Průběžně se seznamujeme s nejnovějšími technologiemi zpracování dřeva a zavádíme je do výroby, abychom vyhověli i těm nejnáročnějším zákazníkům."
+    ],
+    "fakta": [
+      {
+        "hodnota": "1995",
+        "popis": "založení firmy"
+      },
+      {
+        "hodnota": "Na míru",
+        "popis": "každá zakázka"
+      },
+      {
+        "hodnota": "Celá ČR",
+        "popis": "dodání výrobků"
+      }
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Jak vyrábíme interiérové dveře",
+      "odstavce": [
+        "Dveřní křídla vyrábíme z pětivrstvé laťovky s masivními nákližky, zadýhované silnou dýhou – to zaručuje tvarovou stálost dveří.",
+        "Zárubně jsou celomasivní nebo dýhované s laťovkovým středem. Povrch upravujeme kvalitními dvousložkovými polyuretanovými laky, dřevo lze namořit širokou paletou mořidel."
+      ]
+    },
+    {
+      "nadpis": "Kde nás najdete",
+      "odstavce": [
+        "Provozovna: Archlebov 76, budova nákupního střediska (1. patro – zadní vchod).",
+        "IČ: 61744654 · jsme plátci DPH."
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Napište nám, co potřebujete",
+  "kontakt_text": "Popište, co si představujete – klidně s rozměry nebo vlastním návrhem. Ozveme se vám.",
+  "form_moznosti": [
+    "Interiérové dveře",
+    "Kuchyně",
+    "Obývací nebo dětský pokoj",
+    "Schodiště",
+    "Vchodové dveře nebo vrata",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. 5 interiérových dveří z dubu, 2 posuvné do pouzdra…",
+  "stary_web": "https://www.truhlarstvi-buchlovsky.cz/",
+  "stary_bez_https": false,
+  "domena": "truhlarstvi-buchlovsky.cz",
+  "problemy": [
+    "Na mobilu se nedá číst (bez mobilní verze)",
+    "Chybí poptávkový formulář",
+    "Fotky v galerii jen 640 px a bez popisků",
+    "Na úvodní stránce jen malé ikonky 120 px"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Poptávkový formulář přímo na webu",
+    "Velké fotky vašich dveří a interiérů",
+    "Služby a kontakt na první pohled"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

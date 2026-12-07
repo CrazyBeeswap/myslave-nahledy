@@ -1,0 +1,158 @@
+{
+  "theme": "kov",
+  "barva": "#1F4E8C",
+  "firma": "Zámečnictví Radek Vlašic",
+  "znacka": "V",
+  "podtitul": "Zámečnictví a kovovýroba · Šardice",
+  "claim": "zakázková zámečnická výroba a montáž",
+  "popis": "Zábradlí, schody, brány, vrata, mříže i ocelové konstrukce na zakázku od Zámečnictví Radek Vlašic ze Šardic. Pracujeme s ocelí i nerezí, vyrobíme i namontujeme.",
+  "telefon": "605 137 312",
+  "telefon_href": "+420605137312",
+  "email": "radek.vlasic@seznam.cz",
+  "adresa": "696 13 Šardice 179",
+  "provozovatel": "Radek Vlašic",
+  "ico": "",
+  "rok": "2026",
+  "hero": {
+    "eyebrow": "Zámečnictví Radek Vlašic · od roku 1995",
+    "nadpis": "Zábradlí, schody a brány <em>na zakázku</em>",
+    "text": "Vyrábíme z oceli i nerezi podle přání zákazníka – zábradlí, schodiště, vrata, brány, mříže i ocelové konstrukce. Námi vyrobené věci vám i namontujeme, vy je pak jen bez starostí používáte.",
+    "cta": "Poptat zakázku",
+    "chips": [
+      "Ocel i nerez",
+      "Výroba i montáž",
+      "Od roku 1995"
+    ],
+    "foto": "http://www.kovovlasic.cz/fotky14048/1926689_10201898742530428_7423575230720699582_n.jpg",
+    "foto_alt": "Kované zábradlí u vstupu do rodinného domu",
+    "foto2": "http://www.kovovlasic.cz/fotky14048/Brana_mchura.jpg",
+    "badge_nadpis": "Šardice",
+    "badge_text": "Zámečnictví a kovovýroba"
+  },
+  "sluzby_nadpis": "Co pro vás vyrobíme",
+  "sluzby_text": "Pracujeme pro koncové zákazníky i pro firmy v rámci subdodávek. Výrobu přizpůsobíme vašemu přání a hotový výrobek namontujeme.",
+  "sluzby": [
+    {
+      "nazev": "Zábradlí",
+      "text": "Kovaná, nerezová i balkonová zábradlí k domům, na schodiště a terasy.",
+      "foto": "http://www.kovovlasic.cz/fotky14048/10155400_10201898736170269_1590530610392942414_n.jpg"
+    },
+    {
+      "nazev": "Schody a schodiště",
+      "text": "Venkovní i vnitřní ocelová schodiště včetně zábradlí.",
+      "foto": "http://www.kovovlasic.cz/fotky14048/1964815_10201898746810535_5578151414112553929_n.jpg"
+    },
+    {
+      "nazev": "Brány, vrata a oplocení",
+      "text": "Vjezdové brány, branky, garážová vrata a oplocení pozemků.",
+      "foto": "http://www.kovovlasic.cz/fotky14048/10007461_10201898706209520_1905310895211323299_n.jpg"
+    },
+    {
+      "nazev": "Mříže",
+      "text": "Okenní a dveřní mříže, jednoduché i zdobené.",
+      "foto": "http://www.kovovlasic.cz/fotky14048/Brana_alexa.jpg"
+    },
+    {
+      "nazev": "Ocelové konstrukce a haly",
+      "text": "Konstrukce, přístřešky, lávky a ocelové haly.",
+      "foto": "http://www.kovovlasic.cz/fotky14048/10178078_10201898690769134_5578025716012237234_n.jpg"
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Poklopy",
+      "Reklamní cedule a přístřešky",
+      "Výrobky pro vinaře",
+      "Svařování: elektroda, CO2, TIG, plamen, bodové a odporové",
+      "Soustružení a frézování v menší míře",
+      "Subdodávky pro firmy"
+    ]
+  },
+  "galerie_nadpis": "Ukázky naší práce",
+  "galerie_text": "Zábradlí, schodiště, brány, vrata i haly, které jsme vyrobili a namontovali.",
+  "galerie": [
+    {
+      "foto": "http://www.kovovlasic.cz/fotky14048/1926689_10201898742530428_7423575230720699582_n.jpg",
+      "popis": "Kované zábradlí u vstupu"
+    },
+    {
+      "foto": "http://www.kovovlasic.cz/fotky14048/1964815_10201898746810535_5578151414112553929_n.jpg",
+      "popis": "Balkon se schodištěm"
+    },
+    {
+      "foto": "http://www.kovovlasic.cz/fotky14048/Brana_mchura.jpg",
+      "popis": "Posuvná brána"
+    },
+    {
+      "foto": "http://www.kovovlasic.cz/fotky14048/1939810_10201898762250921_6220651951680868943_n.jpg",
+      "popis": "Nerezové zábradlí se sklem"
+    },
+    {
+      "foto": "http://www.kovovlasic.cz/fotky14048/Schody_Sconto.jpg",
+      "popis": "Venkovní schodiště"
+    },
+    {
+      "foto": "http://www.kovovlasic.cz/fotky14048/Brana_k_RD_3.JPG",
+      "popis": "Branka k rodinnému domu"
+    },
+    {
+      "foto": "http://www.kovovlasic.cz/fotky14048/001.jpg",
+      "popis": "Ocelová konstrukce"
+    },
+    {
+      "foto": "http://www.kovovlasic.cz/fotky14048/10003483_10201898689929113_4651267379963494907_n.jpg",
+      "popis": "Ocelová hala"
+    }
+  ],
+  "onas": {
+    "foto": "http://www.kovovlasic.cz/fotky14048/1798712_10201898739330348_3299099805180335129_n.jpg",
+    "nadpis": "Zámečnictví s dlouholetými zkušenostmi",
+    "odstavce": [
+      "Firmu Zámečnictví Vlašic založil v roce 1995 Radek Vlašic. Za tu dobu získal bohaté zkušenosti ve stavebním, strojním, bezpečnostním i ozdobném zámečnictví.",
+      "Máme technické zázemí a odborně proškolené zaměstnance pro výrobu i následnou montáž. Dbáme na kvalitu výrobků a spokojenost zákazníků, používáme osvědčené materiály a držíme přijatelné ceny."
+    ],
+    "fakta": [
+      {
+        "hodnota": "1995",
+        "popis": "založení firmy"
+      },
+      {
+        "hodnota": "Ocel i nerez",
+        "popis": "materiály"
+      },
+      {
+        "hodnota": "Výroba i montáž",
+        "popis": "z jedné ruky"
+      }
+    ]
+  },
+  "kontakt_nadpis": "Pošlete poptávku",
+  "kontakt_text": "Napište, co potřebujete vyrobit, klidně s rozměry nebo fotkou. Ozveme se vám zpět.",
+  "form_moznosti": [
+    "Zábradlí",
+    "Schody, schodiště",
+    "Brána, vrata, oplocení",
+    "Mříže",
+    "Ocelová konstrukce, hala",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. nerezové zábradlí na balkon, délka cca 6 m…",
+  "stary_web": "http://www.kovovlasic.cz/",
+  "stary_bez_https": true,
+  "domena": "kovovlasic.cz",
+  "problemy": [
+    "Na mobilu se nedá číst (bez mobilní verze)",
+    "Nezabezpečeno – prohlížeč varuje návštěvníky",
+    "Na úvodu počasí, TV program a kurzy místo zakázek",
+    "Stránky galerie bez jediné věty popisu"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Zabezpečené HTTPS, bez varování",
+    "Poptávkový formulář přímo na webu",
+    "Vaše zakázky a služby na první pohled"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

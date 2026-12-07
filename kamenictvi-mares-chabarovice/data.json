@@ -1,0 +1,182 @@
+{
+  "theme": "stavby",
+  "barva": "#6E3B2E",
+  "firma": "Kamenictví Mareš",
+  "znacka": "M",
+  "podtitul": "Pomníky, nápisy a zpracování kamene · Chabařovice",
+  "claim": "výroba a prodej pomníků, nápisy a kamenické práce",
+  "popis": "Kamenictví Mareš z Chabařovic: výroba, prodej a montáž urnových pomníků, jednohrobů, dvouhrobů a hrobek ze žuly, nápisy a hřbitovní doplňky. Ústí nad Labem, Teplice, Děčín, Litoměřice.",
+  "telefon": "728 187 002",
+  "telefon_href": "+420728187002",
+  "email": "info@kamenictvi-mares.cz",
+  "adresa": "V Aleji 383, 403 17 Chabařovice",
+  "adresa_popis": "Provozovna",
+  "provozovatel": "Kamenictví Mareš",
+  "ico": "",
+  "rok": "2026",
+  "cta_horni": "Nezávazný dotaz",
+  "cta_mobil": "Zeptat se",
+  "hero": {
+    "eyebrow": "Kamenictví Mareš · Chabařovice",
+    "nadpis": "Pomníky ze žuly, které <em>vydrží</em>",
+    "text": "Vyrábíme, prodáváme a osazujeme urnové pomníky, jednohroby, dvouhroby i hrobky. Zhotovíme nápisy, dodáme vázy a svítilny a postaráme se o opravy hrobů v Ústí nad Labem, Teplicích, Děčíně, Litoměřicích a okolí.",
+    "cta": "Zeptat se na pomník",
+    "chips": [
+      "Hotové urnové pomníky ihned k odběru",
+      "Krátké dodací lhůty",
+      "Nápisy ve zlatě a stříbře"
+    ],
+    "foto": "http://www.kamenictvi-mares.cz/pictures/pomniky/03%20100%20x100%20Aurora%20Impala.jpg",
+    "foto_alt": "Urnový pomník z žuly Aurora a Impala od Kamenictví Mareš",
+    "foto2": "http://www.kamenictvi-mares.cz/pictures/pomniky/32%20Paradiso-vlna.jpg",
+    "badge_nadpis": "Chabařovice",
+    "badge_text": "Ústí n. L., Teplice, Děčín, Litoměřice"
+  },
+  "sluzby_nadpis": "Od pomníku po nápis",
+  "sluzby_text": "Hlavní surovinou je pro nás žula – kvůli trvanlivosti a pestré škále barev. Vyrábíme také umělý kámen teraco.",
+  "sluzby": [
+    {
+      "nazev": "Urnové pomníky",
+      "text": "Stálý výběr hotových pomníků z více druhů žuly, barev a tvarů ihned k odběru. Nebo vyrobíme pomník podle vašeho přání a rozměrů.",
+      "foto": "http://www.kamenictvi-mares.cz/pictures/pomniky/29%20Eagle%20red.jpg"
+    },
+    {
+      "nazev": "Jednohroby, dvouhroby a hrobky",
+      "text": "Hroby a hrobky z teraca i žuly podle vašich představ, včetně krycích desek. Krátké dodací lhůty.",
+      "foto": "http://www.kamenictvi-mares.cz/pictures/pomniky/39-s%20oramovanim%20jednohrobu.jpg"
+    },
+    {
+      "nazev": "Nápisy a nápisní desky",
+      "text": "Nápisy do skla i kamene, gravírování portrétů a fotokeramika. Zlacení, stříbření a barvení písma, přípisy a opravy nápisů.",
+      "foto": "http://www.kamenictvi-mares.cz/pictures/pomniky/40%20100x100%20Paradiso.jpg"
+    },
+    {
+      "nazev": "Hřbitovní doplňky",
+      "text": "Prodej a montáž váz, svítilen a mís ze žuly i anticora, fotoskříněk a rámečků.",
+      "foto": "http://www.kamenictvi-mares.cz/pictures/pomniky/37%20Syenit%20-3%20dilna%20sada.jpg"
+    },
+    {
+      "nazev": "Opravy a hřbitovní služby",
+      "text": "Oprava, rovnání a broušení pomníků a hrobů, převozy, demontáž a montáž hrobů a hrobek, ukládání uren."
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Epitafy a zvířecí pomníčky",
+      "Umělý kámen teraco",
+      "Žulové desky na parapety a obklady",
+      "Žulové desky na grilování"
+    ]
+  },
+  "galerie_nadpis": "Pomníky z naší dílny",
+  "galerie_text": "Ukázky již vyrobených pomníků z různých druhů žuly.",
+  "galerie": [
+    {
+      "foto": "http://www.kamenictvi-mares.cz/pictures/pomniky/03%20100%20x100%20Aurora%20Impala.jpg",
+      "popis": "Aurora a Impala, 100 × 100 cm"
+    },
+    {
+      "foto": "http://www.kamenictvi-mares.cz/pictures/pomniky/32%20Paradiso-vlna.jpg",
+      "popis": "Paradiso – vlna"
+    },
+    {
+      "foto": "http://www.kamenictvi-mares.cz/pictures/pomniky/26%20Acapulco.jpg",
+      "popis": "Acapulco"
+    },
+    {
+      "foto": "http://www.kamenictvi-mares.cz/pictures/pomniky/29%20Eagle%20red.jpg",
+      "popis": "Eagle red"
+    },
+    {
+      "foto": "http://www.kamenictvi-mares.cz/pictures/pomniky/42%20Aurora%20sk%C3%A1la.jpg",
+      "popis": "Aurora skála"
+    },
+    {
+      "foto": "http://www.kamenictvi-mares.cz/pictures/pomniky/04%20Orion%20Tulipan-celole%C5%A1t%C4%9Bn%C3%BD.jpg",
+      "popis": "Orion Tulipán"
+    },
+    {
+      "foto": "http://www.kamenictvi-mares.cz/pictures/pomniky/40%20100x100%20Paradiso.jpg",
+      "popis": "Paradiso, 100 × 100 cm"
+    },
+    {
+      "foto": "http://www.kamenictvi-mares.cz/pictures/pomniky/37%20Syenit%20-3%20dilna%20sada.jpg",
+      "popis": "Syenit s vázou, lampičkou a mísou"
+    }
+  ],
+  "onas": {
+    "foto": "http://www.kamenictvi-mares.cz/pictures/pomniky/32%20Paradiso-vlna.jpg",
+    "nadpis": "Kamenické práce z přírodního kamene",
+    "odstavce": [
+      "Provádíme kamenické práce z přírodního kamene. Hlavní surovinou je žula – kvůli trvanlivosti a různorodosti barev. Vyrábíme také umělý kámen teraco.",
+      "Specializujeme se na výrobu, prodej a montáž urnových pomníků, epitafů, jednohrobů, dvouhrobů a hrobek, interiérových i exteriérových prvků a nápisních desek ve zlatě a stříbře. Působíme hlavně v Ústí nad Labem, Teplicích, Děčíně, Litoměřicích a okolních obcích."
+    ],
+    "fakta": [
+      {
+        "hodnota": "Žula",
+        "popis": "hlavní materiál"
+      },
+      {
+        "hodnota": "Teraco",
+        "popis": "vlastní výroba umělého kamene"
+      },
+      {
+        "hodnota": "Ihned",
+        "popis": "hotové urnové pomníky k odběru"
+      }
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Provozní doba",
+      "radky": [
+        ["Po–Pá", "7:00–15:00"],
+        ["So", "po telefonické dohodě"],
+        ["Ne", "zavřeno"]
+      ],
+      "odstavce": [
+        "Příjem zakázek: pondělí a středa 7–15 hod., ostatní dny po telefonické dohodě."
+      ]
+    },
+    {
+      "nadpis": "Ceník",
+      "odstavce": [
+        "Ceny pomníků a kamenických prací vám sdělíme telefonicky nebo přes formulář. Přesnou kalkulaci připravíme podle zvoleného materiálu a rozměrů."
+      ]
+    },
+    {
+      "nadpis": "Kde působíme",
+      "odstavce": [
+        "Ústí nad Labem, Teplice, Děčín, Litoměřice a okolní města a obce."
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Zeptejte se nás",
+  "kontakt_text": "Potřebujete s něčím poradit? Napište nám dotaz – rádi vám zdarma poradíme a vše vysvětlíme. Nezapomeňte uvést e-mail nebo telefon.",
+  "form_moznosti": [
+    "Urnový pomník",
+    "Jednohrob, dvouhrob, hrobka",
+    "Nápis nebo přípis",
+    "Vázy, svítilny, doplňky",
+    "Oprava hrobu",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. urnový pomník z tmavé žuly, nápis ve zlatě, hřbitov v Teplicích…",
+  "stary_web": "http://www.kamenictvi-mares.cz/",
+  "stary_bez_https": true,
+  "domena": "kamenictvi-mares.cz",
+  "problemy": [
+    "Na mobilu se nedá číst (bez mobilní verze)",
+    "Nezabezpečeno – prohlížeč varuje návštěvníky",
+    "V patičce © 2015 a „aktualizace 1/2016“"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Zabezpečené HTTPS, bez varování",
+    "Pomníky a služby přehledně na jednom místě",
+    "Jednoduchý formulář pro dotaz"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

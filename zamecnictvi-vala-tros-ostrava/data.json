@@ -1,0 +1,196 @@
+{
+  "theme": "kov",
+  "barva": "#7C2D12",
+  "firma": "Zámečnictví Vala & Třos",
+  "znacka": "V",
+  "podtitul": "Zámečnické práce na zakázku · Ostrava-Bartovice",
+  "claim": "mříže, zábradlí, vrata a brány na zakázku",
+  "popis": "Zdobené mříže, zábradlí, ploty, brány, garážová vrata a schodiště na zakázku od Zámečnictví Vala & Třos z Ostravy-Bartovic. Zaměření, kalkulace, výroba i montáž.",
+  "telefon": "728 548 768",
+  "telefon_href": "+420728548768",
+  "dalsi_telefony": [
+    {
+      "kdo": "Druhý telefon",
+      "cislo": "603 948 057",
+      "href": "+420603948057"
+    }
+  ],
+  "email": "valatros@seznam.cz",
+  "adresa": "Za Šachtou 32/363, Ostrava-Bartovice",
+  "adresa_popis": "Sídlo",
+  "provozovatel": "Zámečnictví Vala & Třos",
+  "ico": "76049043",
+  "rok": "2026",
+  "hero": {
+    "eyebrow": "Zámečnictví Vala & Třos · Ostrava",
+    "nadpis": "Mříže, zábradlí a vrata <em>na míru</em>",
+    "text": "Vyrábíme zdobené mříže, zábradlí, ploty, brány, garážová vrata, schodiště i jednoduché zámečnické konstrukce. Přijedeme, změříme, spočítáme cenu, vyrobíme a namontujeme.",
+    "cta": "Poptat zakázku",
+    "chips": [
+      "Svářeči se státními zkouškami",
+      "Zaměření i montáž",
+      "Povrchová úprava dle přání"
+    ],
+    "foto": "http://www.zamecnictvi-valatros.cz/galerie/all/zabradli_1.jpg",
+    "foto_alt": "Zdobené balkonové zábradlí od Zámečnictví Vala & Třos",
+    "foto2": "http://www.zamecnictvi-valatros.cz/galerie/all/mrize_14.jpg",
+    "badge_nadpis": "Ostrava-Bartovice",
+    "badge_text": "Po–Pá 7:00–15:00 nebo dle dohody"
+  },
+  "sluzby_nadpis": "Zámečnické práce na zakázku",
+  "sluzby_text": "Každý výrobek děláme podle konkrétního přání zákazníka, včetně povrchové úpravy.",
+  "sluzby": [
+    {
+      "nazev": "Zábradlí a balkony",
+      "text": "Balkonová, schodišťová i venkovní zábradlí, jednoduchá i zdobená.",
+      "foto": "http://www.zamecnictvi-valatros.cz/galerie/all/zabradli_6.jpg"
+    },
+    {
+      "nazev": "Mříže",
+      "text": "Zdobené i jednoduché mříže na okna, dveře, výlohy a sklepní okna.",
+      "foto": "http://www.zamecnictvi-valatros.cz/galerie/all/mrize_10.jpg"
+    },
+    {
+      "nazev": "Garážová vrata",
+      "text": "Plechová garážová vrata s brankou i bez ní.",
+      "foto": "http://www.zamecnictvi-valatros.cz/galerie/all/vrata_3.jpg"
+    },
+    {
+      "nazev": "Brány a ploty",
+      "text": "Brány, branky a ploty k domům i firmám."
+    },
+    {
+      "nazev": "Dveře a schodiště",
+      "text": "Kovové dveře, schodiště a jednoduché zámečnické konstrukce."
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Krbové náčiní",
+      "Sklepní okna",
+      "Rozvaděče",
+      "Další zámečnické práce na zakázku"
+    ]
+  },
+  "postup_nadpis": "Jak to probíhá",
+  "postup_text": "Napište nám e-mail nebo zavolejte. O zbytek se postaráme.",
+  "postup": [
+    {
+      "nazev": "Přijedeme a změříme",
+      "text": "Podíváme se na místo a vezmeme přesné míry."
+    },
+    {
+      "nazev": "Kalkulace ceny",
+      "text": "Spočítáme cenu podle vašeho přání a zvolené povrchové úpravy."
+    },
+    {
+      "nazev": "Výroba",
+      "text": "Výrobek vyrobíme přesně podle domluvy."
+    },
+    {
+      "nazev": "Montáž",
+      "text": "Hotový výrobek u vás namontujeme."
+    }
+  ],
+  "galerie_nadpis": "Ukázky naší práce",
+  "galerie_text": "Zábradlí, mříže a vrata, které jsme vyrobili a namontovali.",
+  "galerie": [
+    {
+      "foto": "http://www.zamecnictvi-valatros.cz/galerie/all/zabradli_1.jpg",
+      "popis": "Zdobené balkonové zábradlí"
+    },
+    {
+      "foto": "http://www.zamecnictvi-valatros.cz/galerie/all/zabradli_6.jpg",
+      "popis": "Zábradlí na schodišti"
+    },
+    {
+      "foto": "http://www.zamecnictvi-valatros.cz/galerie/all/mrize_14.jpg",
+      "popis": "Zdobená okenní mříž"
+    },
+    {
+      "foto": "http://www.zamecnictvi-valatros.cz/galerie/all/zabradli_3.jpg",
+      "popis": "Francouzské okno"
+    },
+    {
+      "foto": "http://www.zamecnictvi-valatros.cz/galerie/all/mrize_13.jpg",
+      "popis": "Mříž na sklepní okno"
+    },
+    {
+      "foto": "http://www.zamecnictvi-valatros.cz/galerie/all/mrize_10.jpg",
+      "popis": "Okenní mříže"
+    },
+    {
+      "foto": "http://www.zamecnictvi-valatros.cz/galerie/all/vrata_9.jpg",
+      "popis": "Garážová vrata"
+    },
+    {
+      "foto": "http://www.zamecnictvi-valatros.cz/galerie/all/mrize_2.jpg",
+      "popis": "Mříž na okno"
+    }
+  ],
+  "onas": {
+    "foto": "http://www.zamecnictvi-valatros.cz/galerie/all/mrize_20.jpg",
+    "nadpis": "Kvalitní svářeči a poctivá práce",
+    "odstavce": [
+      "Naše firma disponuje kvalitními svářeči se státními zkouškami (metoda 135/max – FW, BW, HL-45). Jsme držiteli certifikátu mezinárodního svářečského praktika a certifikátu VT2 pro multisektor.",
+      "Zaručujeme kvalitní práci, rychlost, spolehlivost a přijatelné ceny. Povrchovou úpravu výrobku přizpůsobíme konkrétnímu přání zákazníka."
+    ],
+    "fakta": [
+      {
+        "hodnota": "VT2",
+        "popis": "certifikát pro multisektor"
+      },
+      {
+        "hodnota": "135",
+        "popis": "svářečská metoda se státní zkouškou"
+      },
+      {
+        "hodnota": "Na zakázku",
+        "popis": "každý výrobek"
+      }
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Provozní doba",
+      "odstavce": [
+        "Nebo dle dohody se zákazníkem. Jsme plátci DPH."
+      ],
+      "radky": [
+        [
+          "Po–Pá",
+          "7:00–15:00"
+        ]
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Napište nám nebo zavolejte",
+  "kontakt_text": "Popište, co potřebujete. Přijedeme, změříme a spočítáme cenu.",
+  "form_moznosti": [
+    "Zábradlí, balkon",
+    "Mříže",
+    "Garážová vrata",
+    "Brána, plot",
+    "Dveře, schodiště",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. zdobené mříže na 3 okna v přízemí…",
+  "stary_web": "http://www.zamecnictvi-valatros.cz/",
+  "stary_bez_https": true,
+  "domena": "zamecnictvi-valatros.cz",
+  "problemy": [
+    "Na mobilu se nedá číst (bez mobilní verze)",
+    "Nezabezpečeno – prohlížeč varuje návštěvníky",
+    "Stará stavba stránky z tabulek",
+    "Galerie bez popisků, jen nadpis a fotky"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Zabezpečené HTTPS, bez varování",
+    "Poptávkový formulář přímo na webu",
+    "Vaše práce a postup zakázky na první pohled"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

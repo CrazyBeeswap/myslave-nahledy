@@ -1,0 +1,144 @@
+{
+  "theme": "kov",
+  "barva": "#33393F",
+  "firma": "Exclusive FORGED",
+  "znacka": "E",
+  "podtitul": "Umělecké kovářství · Uherské Hradiště",
+  "claim": "umělecké kovářství v Uherském Hradišti",
+  "popis": "Exclusive FORGED s.r.o. z Uherského Hradiště: kované brány, ploty, zábradlí, schodiště, balkony, bytové doplňky a kovaný nábytek. Navazujeme na tradici Uměleckého kovářství Wunderlich.",
+  "telefon": "603 984 509",
+  "telefon_href": "+420603984509",
+  "email": "email@exclusiveforged.cz",
+  "adresa": "Sokolovská 573, 686 01 Uherské Hradiště",
+  "adresa_popis": "Provozovna v areálu Mesit",
+  "provozovatel": "Exclusive FORGED s.r.o.",
+  "ico": "01416651",
+  "rok": "2026",
+  "cta_horni": "Nezávazná poptávka",
+  "cta_mobil": "Poptat",
+  "hero": {
+    "eyebrow": "Exclusive FORGED s.r.o.",
+    "nadpis": "Kované brány a zábradlí <em>s vlastním návrhem</em>",
+    "text": "Zhotovujeme brány, ploty, zábradlí, schodiště, balkony i kovaný nábytek. Když nenajdete inspiraci v naší galerii, nakreslíme návrh, který bude ladit s architekturou vašeho domu.",
+    "cta": "Poptat bránu nebo plot",
+    "chips": [
+      "Tradice kovářství Wunderlich",
+      "Kreslený návrh ke stavbě",
+      "Kusová výroba na zakázku"
+    ],
+    "foto": "http://www.exclusiveforged.cz/wp-content/uploads//photo-gallery/brany/Brany-mrize%20(1).jpg",
+    "foto_alt": "Kovaná vjezdová brána s listovým motivem od Exclusive FORGED",
+    "foto2": "http://www.exclusiveforged.cz/wp-content/uploads//photo-gallery/brany/Brany-mrize%20(27).jpg",
+    "badge_nadpis": "Uherské Hradiště",
+    "badge_text": "Dílna v areálu Mesit"
+  },
+  "sluzby_nadpis": "Co pro vás ukujeme",
+  "sluzby_text": "Na výrobky se díváme jako na celek. Nejde nám o jednotlivé tyče a voluty, ale o to, jak výsledek působí na místě.",
+  "sluzby": [
+    {
+      "nazev": "Kované brány a branky",
+      "text": "Brány a vstupní branky jakýchkoli rozměrů a stupně zdobení. Na přání zajistíme otevírací nebo posuvný elektropohon a komunikační zařízení.",
+      "foto": "http://www.exclusiveforged.cz/wp-content/uploads//photo-gallery/brany/Brany-mrize%20(1).jpg"
+    },
+    {
+      "nazev": "Ploty a zábradlí",
+      "text": "Různé typy a tvary. Doporučujeme kreslený návrh, aby plot nebo zábradlí sedělo k domu.",
+      "foto": "http://www.exclusiveforged.cz/wp-content/uploads//photo-gallery/ploty/Ploty-zabradli%20(12).JPG"
+    },
+    {
+      "nazev": "Schodiště a balkony",
+      "text": "Samonosná kovaná schodiště jakéhokoli tvaru, od přímých po vřetenová, samonosné balkony i balkonová zábradlí.",
+      "foto": "http://www.exclusiveforged.cz/wp-content/uploads//photo-gallery/ploty/Ploty-zabradli%20(15).JPG"
+    },
+    {
+      "nazev": "Bytové doplňky a kovaný nábytek",
+      "text": "Svícny, lustry, věšáky, garnýže, krbové nářadí, stoly, postele i dělicí mříže. Kov rádi kombinujeme s kamenem, dřevem, proutím a sklem.",
+      "foto": "http://www.exclusiveforged.cz/wp-content/uploads//photo-gallery/krbove_naradi/Krbove_naradi%20(3).jpg"
+    },
+    {
+      "nazev": "Restaurování a renovace",
+      "text": "Díla zhotovená kovářskými i dobovými postupy pro historické a památkově chráněné objekty a restaurování kovových výrobků.",
+      "foto": "http://www.exclusiveforged.cz/wp-content/uploads//photo-gallery/restaurovani/restaurovani%20(2).JPG"
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Dveřní a nábytkové kování, kliky, madla",
+      "Domovní čísla a poštovní schránky",
+      "Krbové zástěny a koše na dřevo",
+      "Stojany na květiny a rámy zrcadel",
+      "Malosériové prvky: výplňové tyče, zámkové desky",
+      "Spolupráce s bytovým architektem"
+    ]
+  },
+  "galerie_nadpis": "Ukázky naší práce",
+  "galerie_text": "Brány, branky a detaily, které jsme vykovali pro zákazníky.",
+  "galerie": [
+    {"foto": "http://www.exclusiveforged.cz/wp-content/uploads//photo-gallery/brany/Brany-mrize%20(35).jpg", "popis": "Vjezdová brána a branka u rodinného domu"},
+    {"foto": "http://www.exclusiveforged.cz/wp-content/uploads//photo-gallery/brany/Brany-mrize%20(11).jpg", "popis": "Dvoukřídlá brána do dvora"},
+    {"foto": "http://www.exclusiveforged.cz/wp-content/uploads//photo-gallery/brany/Brany-mrize%20(23).jpg", "popis": "Brána se zdobnou výplní"},
+    {"foto": "http://www.exclusiveforged.cz/wp-content/uploads//photo-gallery/brany/Brany-mrize%20(25).jpg", "popis": "Kovaná mříž ve výklenku"},
+    {"foto": "http://www.exclusiveforged.cz/wp-content/uploads//photo-gallery/brany/Brany-mrize%20(61).jpg", "popis": "Brána v zahradě"},
+    {"foto": "http://www.exclusiveforged.cz/wp-content/uploads//photo-gallery/brany/Brany-mrize%20(53).JPG", "popis": "Branka s motivem pavučiny"},
+    {"foto": "http://www.exclusiveforged.cz/wp-content/uploads//photo-gallery/brany/Brany-mrize%20(19).jpg", "popis": "Interiérová mříž"},
+    {"foto": "http://www.exclusiveforged.cz/wp-content/uploads//photo-gallery/brany/Brany-mrize%20(17).jpg", "popis": "Vjezdová brána mezi cihlovými sloupky"}
+  ],
+  "onas": {
+    "foto": "http://www.exclusiveforged.cz/wp-content/uploads//photo-gallery/brany/Brany-mrize%20(28).jpg",
+    "nadpis": "Navazujeme na kovářskou tradici Uherského Hradiště",
+    "odstavce": [
+      "Exclusive FORGED navazuje na Umělecké kovářství Wunderlich. Dílna má pneumatické a pružinové buchary, hydraulický lis, plynové pece a svářecí techniku Fronius.",
+      "Provozovna je v areálu Mesit holding, takže máme po ruce i soustruhy, frézky, pálení laserem a plazmou, slévárnu, lakovnu, komaxit a galvanické pokovení včetně zlacení.",
+      "Věnujeme se hlavně kusové výrobě přímo pro zákazníka. I u výrobků z moderních technologií držíme vysoký standard: sváry skrýváme nebo retušujeme a řezaná místa brousíme tak, aby připomínala kovářské sekání."
+    ],
+    "fakta": [
+      {"hodnota": "Na zakázku", "popis": "kusová výroba"},
+      {"hodnota": "Návrh", "popis": "kreslený ke stavbě"},
+      {"hodnota": "Mesit", "popis": "dílna v areálu"}
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Výrobní program",
+      "odstavce": [
+        "A) Díla čistě uměleckokovářská: výrobky nejvyšší kvality zhotovené čistě kovářskými, případně dobovými postupy, převážně pro historické a památkově chráněné objekty, a umělecká díla pro galerie.",
+        "B) Díla kovářská: zhotovená s využitím moderních technologií (kování v zápustkách, lisování, odlitky, svařování). Laik je od děl z kategorie A většinou nerozezná."
+      ]
+    },
+    {
+      "nadpis": "Samonosné konstrukce",
+      "odstavce": [
+        "U samonosných schodišť a balkonů je potřeba návrh s výpočty od architekta, případně schválení stavebním úřadem."
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Napište nám, co potřebujete",
+  "kontakt_text": "Pošlete pár vět a klidně fotky domu nebo interiéru. Usnadní nám to přípravu vhodného návrhu.",
+  "form_moznosti": [
+    "Brána nebo branka",
+    "Plot nebo zábradlí",
+    "Schodiště nebo balkon",
+    "Bytové doplňky, nábytek",
+    "Restaurování",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. posuvná brána s brankou, šířka vjezdu cca 4 m, styl k domu…",
+  "stary_web": "http://www.exclusiveforged.cz/",
+  "stary_bez_https": true,
+  "domena": "exclusiveforged.cz",
+  "problemy": [
+    "Nezabezpečeno – prohlížeč varuje návštěvníky",
+    "Překlep v názvu firmy: „Exlusiveforged“",
+    "Telefon v chybném tvaru „0420 603 984 509“",
+    "U plotů anglický formulář „Leave a comment“"
+  ],
+  "prinosy": [
+    "Zabezpečené HTTPS, bez varování",
+    "Telefon, na který zákazník klikne a volá",
+    "Poptávkový formulář místo komentářů",
+    "Vaše brány a služby na první pohled"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

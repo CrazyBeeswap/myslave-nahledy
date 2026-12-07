@@ -1,0 +1,141 @@
+{
+  "theme": "remeslo",
+  "barva": "#6A3320",
+  "firma": "Ateliér restaurování nábytku Marek Přikryl",
+  "znacka": "P",
+  "podtitul": "Restaurování starožitného nábytku · Přerov",
+  "claim": "restaurování a konzervování starožitného nábytku",
+  "popis": "Ateliér restaurování nábytku Marka Přikryla z Přerova. Restaurování starožitného nábytku, oken, dveří a podlah v historických objektech, repliky nábytku. Licence MK ČR k restaurování kulturních památek.",
+  "telefon": "737 457 515",
+  "telefon_href": "+420737457515",
+  "email": "restaurator.prikryl@seznam.cz",
+  "adresa": "Nábřeží Dr. Edvarda Beneše 13, 750 02 Přerov",
+  "adresa_popis": "Olomoucký kraj",
+  "provozovatel": "Marek Přikryl",
+  "ico": "",
+  "rok": "2026",
+  "cta_horni": "Nezávazná poptávka",
+  "cta_mobil": "Poptat",
+  "hero": {
+    "eyebrow": "Ateliér restaurování nábytku Marek Přikryl",
+    "nadpis": "Starožitný nábytek <em>znovu v plné kráse</em>",
+    "text": "Restauruji a konzervuji starožitný nábytek, předměty ze dřeva a dřevořezby. Pracuji i v historických objektech na oknech, dveřích, podlahách a stropech.",
+    "cta": "Poptat restaurování",
+    "chips": [
+      "Licence MK ČR od roku 2010",
+      "Absolvent VOŠ uměleckých řemesel",
+      "Ateliér v Přerově"
+    ],
+    "foto": "https://www.restaurovani.biz/obr/jidelna-Waigant2-po-b.jpg",
+    "foto_alt": "Restaurovaná jídelna ve stylu rondokubismu z ateliéru Marka Přikryla",
+    "foto2": "https://www.restaurovani.biz/obr/zidle-rondo-po-b.jpg",
+    "badge_nadpis": "Přerov",
+    "badge_text": "Olomoucký kraj"
+  },
+  "sluzby_nadpis": "Co restauruji",
+  "sluzby_text": "Od jedné židle po vybavení historického objektu. Povrchovou úpravu a čalounění přizpůsobím stylu a době vzniku nábytku.",
+  "sluzby": [
+    {
+      "nazev": "Restaurování starožitného nábytku",
+      "text": "Restaurování a konzervování nábytku, předmětů ze dřeva a nepolychromované dřevořezby, včetně politury, intarzií a dýh.",
+      "foto": "https://www.restaurovani.biz/obr/barokni-intarzovana-komoda-po-b.jpg"
+    },
+    {
+      "nazev": "Historické objekty",
+      "text": "Restaurování a výroba dřevěných dveří, oken, obložení, podlah a stropů a jejich replik.",
+      "foto": "https://www.restaurovani.biz/obr/Sternberk-zabradli-po-b.jpg"
+    },
+    {
+      "nazev": "Repliky nábytku a doplňků",
+      "text": "Výroba replik starožitného nábytku a interiérových doplňků ze dřeva, například obrazových rámů.",
+      "foto": "https://www.restaurovani.biz/obr/obrazovy-ram-po-b.jpg"
+    },
+    {
+      "nazev": "Čalounění a povrchové úpravy",
+      "text": "V rámci zakázky zajistím i čalounění včetně ratanového výpletu a povrchovou úpravu šelakovou politurou nebo voskem.",
+      "foto": "https://www.restaurovani.biz/obr/kreslo-Philippe-po-b.jpg"
+    },
+    {
+      "nazev": "Průzkumy a dokumentace",
+      "text": "Restaurátorské průzkumy, záměry a dokumentace pro kulturní památky."
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Kovářské, zámečnické a pasířské práce v rámci zakázky",
+      "Sklenářské práce",
+      "Prodej starožitného nábytku v původním stavu",
+      "Shánění konkrétního modelu starožitného nábytku"
+    ]
+  },
+  "galerie_nadpis": "Ukázky prací",
+  "galerie_text": "Nábytek po restaurování, od biedermeieru po rondokubismus.",
+  "galerie": [
+    {"foto": "https://www.restaurovani.biz/obr/jidelna-Gocar-po-b.jpg", "popis": "Rondokubistická jídelna podle návrhu J. Gočára"},
+    {"foto": "https://www.restaurovani.biz/obr/souprava-Thonet-po-b.jpg", "popis": "Sedací souprava Thonet"},
+    {"foto": "https://www.restaurovani.biz/obr/sofa-biedermeier-po-b.jpg", "popis": "Biedermeier sofa, ořechová dýha"},
+    {"foto": "https://www.restaurovani.biz/obr/truhla-inkrust-po-b.jpg", "popis": "Dubová truhla s inkrustací"},
+    {"foto": "https://www.restaurovani.biz/obr/postel-Thonet-po-b.jpg", "popis": "Postel Thonet"},
+    {"foto": "https://www.restaurovani.biz/obr/pribornik-secese-intarzie-po-b.jpg", "popis": "Secesní příborník s intarzií"},
+    {"foto": "https://www.restaurovani.biz/obr/skrin-secese-po-b.jpg", "popis": "Skleníková skříň, vídeňská secese"},
+    {"foto": "https://www.restaurovani.biz/obr/manzetnik-biedermeier-po-b.jpg", "popis": "Manžetník ve stylu biedermeier"}
+  ],
+  "onas": {
+    "foto": "https://www.restaurovani.biz/obr/kreslo-po-b.jpg",
+    "nadpis": "Restaurátor s licencí ministerstva kultury",
+    "odstavce": [
+      "Jsem Marek Přikryl. Vystudoval jsem Střední průmyslovou školu nábytkářskou v Bystřici pod Hostýnem, obor uměleckořemeslné zpracování dřeva, a Vyšší odbornou školu uměleckých řemesel v Brně, obor restaurování a konzervování nábytku a nepolychromované dřevořezby.",
+      "V roce 2010 jsem získal licenci Ministerstva kultury ČR k restaurování kulturních památek."
+    ],
+    "fakta": [
+      {"hodnota": "2010", "popis": "licence MK ČR"},
+      {"hodnota": "2001", "popis": "diplom VOŠ uměleckých řemesel"}
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Reference",
+      "odstavce": [
+        "Městská šatlava v Uničově",
+        "Restaurování barokních oken a barokního zábradlí kůru v chrámu Zvěstování Panny Marie ve Šternberku",
+        "Zámek a oranžérie v Čechách pod Kosířem",
+        "Janottova vila v Opavě"
+      ]
+    },
+    {
+      "nadpis": "Nábytek na prodej",
+      "odstavce": [
+        "Nabízím starožitný nábytek v původním nerestaurovaném stavu. Povrchovou úpravu, čalounění a další práce provedu podle vašeho přání. Podle možností seženu i konkrétní model, který hledáte."
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Pošlete fotku, ozvu se vám",
+  "kontakt_text": "Popište, o jaký kus jde, a přiložte fotku. Poradím, co se dá udělat.",
+  "form_moznosti": [
+    "Restaurování nábytku",
+    "Okna, dveře, podlahy v historickém objektu",
+    "Replika nábytku nebo doplňku",
+    "Čalounění",
+    "Nábytek na prodej",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. secesní příborník po babičce, uvolněná dýha a poškozená politura…",
+  "stary_web": "https://www.restaurovani.biz/",
+  "stary_bez_https": false,
+  "domena": "restaurovani.biz",
+  "problemy": [
+    "Na mobilu se nedá číst (bez mobilní verze)",
+    "Úvodní stránka nemá žádný text, jen obrázky",
+    "Odkazy „TV odkaz 1“ a „TV odkaz 2“ bez popisu",
+    "Žádný poptávkový formulář"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Text, podle kterého vás najde Google",
+    "Poptávkový formulář i s fotkou nábytku",
+    "Ukázky prací a reference na první pohled"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

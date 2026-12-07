@@ -1,0 +1,175 @@
+{
+  "theme": "stavby",
+  "barva": "#2E4A62",
+  "firma": "A & S Střechy",
+  "znacka": "A",
+  "podtitul": "Tesařství · klempířství · pokrývačství · Rapotín",
+  "claim": "tesařské, klempířské a pokrývačské práce v Olomouckém kraji",
+  "popis": "A & S Střechy z Rapotína u Šumperka: krovy, střešní krytiny, klempířské práce a střešní okna v celém Olomouckém kraji. Na trhu od roku 2001.",
+  "telefon": "776 082 827",
+  "telefon_href": "+420776082827",
+  "email": "mikuskaales@centrum.cz",
+  "adresa": "areál skláren Rapotín, Jesenická",
+  "adresa_popis": "Sídlo firmy",
+  "provozovatel": "Aleš Mikuška",
+  "ico": "41076991",
+  "rok": "2026",
+  "cta_horni": "Nezávazná poptávka",
+  "cta_mobil": "Poptat",
+  "hero": {
+    "eyebrow": "A & S Střechy – Aleš Mikuška",
+    "nadpis": "Střecha nad hlavou <em>od odborníků</em>",
+    "text": "Postavíme krov, položíme krytinu a oplechujeme vše, co je potřeba. Tesařské, pokrývačské i klempířské práce pro rodinné domy, provozovny i haly v celém Olomouckém kraji.",
+    "cta": "Poptat střechu",
+    "chips": [
+      "Na trhu od roku 2001",
+      "Záruka 6 let na práci",
+      "Cenová nabídka zdarma"
+    ],
+    "foto": "http://asstrechy.cz/galerieP/9.JPG",
+    "foto_alt": "Rodinný dům v Novém Malíně s novým krovem, vikýři a krytinou Bramac",
+    "foto2": "http://asstrechy.cz/galerieT/2.jpg",
+    "badge_nadpis": "Rapotín u Šumperka",
+    "badge_text": "Celý Olomoucký kraj"
+  },
+  "sluzby_nadpis": "Krov, krytina i klempířina z jedné ruky",
+  "sluzby_text": "Navrhneme řešení podle vaší poptávky, dovezeme materiál a střechu dotáhneme do konce.",
+  "sluzby": [
+    {
+      "nazev": "Tesařské práce",
+      "text": "Krovy vázané, dřevostavby, pergoly, zahradní domky, roubenky, garážová stání i dřevěné stropy.",
+      "foto": "http://asstrechy.cz/galerieT/1.jpg"
+    },
+    {
+      "nazev": "Pokrývačské práce",
+      "text": "Dodávka a pokládka všech druhů krytin – například Bramac nebo Dacora – včetně střešních doplňků.",
+      "foto": "http://asstrechy.cz/galerieP/1.JPG"
+    },
+    {
+      "nazev": "Klempířské práce",
+      "text": "Falcované krytiny, okapové systémy, oplechování balkonů, komínů a vikýřů.",
+      "foto": "http://asstrechy.cz/galerieK/4.JPG"
+    },
+    {
+      "nazev": "Izolace plochých střech",
+      "text": "Ploché střechy skladů, hal a dalších objektů."
+    },
+    {
+      "nazev": "Střešní okna",
+      "text": "Montáž střešních oken Velux, Roto, Fakro a Fenestra."
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Sbíjené vazníky včetně statického posudku a montáže",
+      "Nadkrokevní zateplení systémem Rockwool",
+      "Stavba komínů, oprava atik, drobné zednické práce",
+      "Půjčovna lešení"
+    ]
+  },
+  "galerie_nadpis": "Naše realizace",
+  "galerie_text": "Střechy, krovy a dřevěné konstrukce z Rapotína, Velkých Losin, Nového Malína a okolí.",
+  "galerie": [
+    {
+      "foto": "http://asstrechy.cz/galerieP/9.JPG",
+      "popis": "Rodinný dům, Nový Malín"
+    },
+    {
+      "foto": "http://asstrechy.cz/galerieP/11.JPG",
+      "popis": "Muzeum silnic, Rapotín"
+    },
+    {
+      "foto": "http://asstrechy.cz/galerieT/3.jpg",
+      "popis": "Letní zahrádka, Velké Losiny"
+    },
+    {
+      "foto": "http://asstrechy.cz/galerieT/7.jpg",
+      "popis": "Stropní trámy v restauraci"
+    },
+    {
+      "foto": "http://asstrechy.cz/galerieK/1.JPG",
+      "popis": "Rekonstrukce střechy, Sobotín"
+    },
+    {
+      "foto": "http://asstrechy.cz/galerieP/4.JPG",
+      "popis": "Zemědělská usedlost, Borová"
+    },
+    {
+      "foto": "http://asstrechy.cz/galerieT/9.jpg",
+      "popis": "Krov zahradního domku, Rapotín"
+    },
+    {
+      "foto": "http://asstrechy.cz/galerieK/5.JPG",
+      "popis": "Rodinný dům, Rapotín"
+    }
+  ],
+  "onas": {
+    "foto": "http://asstrechy.cz/galerieT/2.jpg",
+    "nadpis": "Střechy z Rapotína od roku 2001",
+    "odstavce": [
+      "Firma A & S Střechy působí na trhu od roku 2001. Sídlíme v areálu skláren v Rapotíně nedaleko Šumperka a pracujeme v celém Olomouckém kraji.",
+      "Největší důraz klademe na kvalitu provedení a komunikaci se zákazníkem. Naši zaměstnanci jsou profesionálové, a proto se na nás můžete spolehnout."
+    ],
+    "fakta": [
+      {
+        "hodnota": "2001",
+        "popis": "na trhu od roku"
+      },
+      {
+        "hodnota": "6 let",
+        "popis": "záruka na práci"
+      },
+      {
+        "hodnota": "Olomoucký kraj",
+        "popis": "kde pracujeme"
+      }
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Pro vás",
+      "odstavce": [
+        "Vypracování cenové nabídky – zdarma.",
+        "Doprava materiálu – zdarma.",
+        "Navrhneme ideální řešení podle vaší poptávky.",
+        "Půjčovna lešení."
+      ]
+    },
+    {
+      "nadpis": "Záruka a oblast",
+      "odstavce": [
+        "Na veškerou práci poskytujeme záruku 6 let, na materiál podle záruk výrobců.",
+        "Působíme v celém Olomouckém kraji."
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Pošlete poptávku, připravíme nabídku",
+  "kontakt_text": "Napište, co potřebujete – novou střechu, opravu nebo krov. Cenovou nabídku vypracujeme zdarma.",
+  "form_moznosti": [
+    "Nová střecha nebo krov",
+    "Rekonstrukce střechy",
+    "Klempířské práce",
+    "Pergola, garážové stání, zahradní domek",
+    "Střešní okna",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. rekonstrukce střechy rodinného domu v Šumperku, cca 150 m², krytina Bramac…",
+  "stary_web": "http://asstrechy.cz/",
+  "stary_bez_https": true,
+  "domena": "asstrechy.cz",
+  "problemy": [
+    "Na mobilu se nedá číst (bez mobilní verze)",
+    "Nezabezpečeno – prohlížeč varuje návštěvníky",
+    "V patičce © 2014, Certifikáty stále „připravujeme“",
+    "Žádný poptávkový formulář"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Zabezpečené HTTPS, bez varování",
+    "Poptávkový formulář přímo na webu",
+    "Vaše realizace a služby na první pohled"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}
