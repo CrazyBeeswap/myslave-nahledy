@@ -1,0 +1,193 @@
+{
+  "theme": "stavby",
+  "barva": "#4B4D6B",
+  "firma": "Klempířství – pokrývačství Heřman",
+  "znacka": "H",
+  "podtitul": "Klempířské, pokrývačské a tesařské práce · Nýrsko",
+  "claim": "klempířské, pokrývačské a tesařské práce",
+  "popis": "Tomáš Heřman ze Zelené Lhoty u Nýrska: pokládka střešních krytin, rekonstrukce střech, klempířské práce z mědi, titanzinku i pozinku, střešní okna a tesařské práce.",
+  "telefon": "605 709 970",
+  "telefon_href": "+420605709970",
+  "email": "tomher@seznam.cz",
+  "adresa": "Zelená Lhota 74, 340 22 Nýrsko",
+  "provozovatel": "Tomáš Heřman",
+  "ico": "68775032",
+  "rok": "2026",
+  "cta_horni": "Nezávazná poptávka",
+  "cta_mobil": "Poptat",
+  "hero": {
+    "eyebrow": "Klempíř a pokrývač Tomáš Heřman",
+    "nadpis": "Starosti se střechou <em>nechte na nás</em>",
+    "text": "Klempířské, pokrývačské a tesařské práce od jednoho řemeslníka. Přijedeme, zaměříme, poradíme s materiálem a připravíme rozpočet – a pak se postaráme o celou střechu.",
+    "cta": "Poptat práci na střeše",
+    "chips": [
+      "Zaměření a rozpočet zdarma",
+      "Krytiny, klempířina, tesařina",
+      "Měď, titanzinek, pozink, hliník"
+    ],
+    "foto": "https://051eea4d3c.cbaul-cdnwnd.com/f3b40fb0eabb14a8cb1200455f11cf96/system_preview_small_200000038-a66eda8636-public/Sn%C3%ADmek%20312.jpg",
+    "foto_alt": "Nová střecha z červené krytiny na rodinném domě",
+    "foto2": "https://051eea4d3c.cbaul-cdnwnd.com/f3b40fb0eabb14a8cb1200455f11cf96/system_preview_small_200000043-e8980ea8c5-public/Sn%C3%ADmek%20317.jpg",
+    "badge_nadpis": "Zelená Lhota u Nýrska",
+    "badge_text": "Kompletní servis prací na střeše"
+  },
+  "sluzby_nadpis": "Od krytiny po poslední lištu",
+  "sluzby_text": "Montujeme a opravujeme všechny typy střešních krytin a k tomu vyrábíme a montujeme klempířské prvky.",
+  "sluzby": [
+    {
+      "nazev": "Pokládka střešních krytin",
+      "text": "Betonové a pálené tašky, profilované a trapézové plechy, živičné krytiny i eternitové střechy – montáž i demontáž.",
+      "foto": "https://051eea4d3c.cbaul-cdnwnd.com/f3b40fb0eabb14a8cb1200455f11cf96/system_preview_small_200000038-a66eda8636-public/Sn%C3%ADmek%20312.jpg"
+    },
+    {
+      "nazev": "Rekonstrukce střech",
+      "text": "Opravy a kompletní rekonstrukce střešních plášťů, věžiček a klempířských prvků, včetně odvozu staré krytiny.",
+      "foto": "https://051eea4d3c.cbaul-cdnwnd.com/f3b40fb0eabb14a8cb1200455f11cf96/system_preview_small_200000024-9a3019b2ab-public/Sn%C3%ADmek%20262.jpg"
+    },
+    {
+      "nazev": "Klempířské práce",
+      "text": "Oplechování atik a komínů, lemování zdí a vikýřů, úžlabí, závětrné lišty a žlabové systémy z mědi, titanzinku, pozinku a hliníku.",
+      "foto": "https://051eea4d3c.cbaul-cdnwnd.com/f3b40fb0eabb14a8cb1200455f11cf96/system_preview_small_200000043-e8980ea8c5-public/Sn%C3%ADmek%20317.jpg"
+    },
+    {
+      "nazev": "Ploché falcované střechy",
+      "text": "Montáž, rekonstrukce a údržba falcovaných střech z pozinku, mědi, titanzinku, hliníku i barveného plechu.",
+      "foto": "https://051eea4d3c.cbaul-cdnwnd.com/f3b40fb0eabb14a8cb1200455f11cf96/system_preview_small_200000141-6a2216c16d-public/Sn%C3%ADmek%20008.jpg"
+    },
+    {
+      "nazev": "Zdobné klempířské prvky",
+      "text": "Výroba zdobných a dalších klempířských prvků na míru – třeba i sluneční hodiny.",
+      "foto": "https://051eea4d3c.cbaul-cdnwnd.com/f3b40fb0eabb14a8cb1200455f11cf96/system_preview_detail_200000171-9ce199ddba-public/%C4%8Derven2013%20023.jpg"
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Montáž střešních oken Velux, Fenestra, Roto",
+      "Hromosvodářské práce",
+      "Tesařské práce",
+      "Zateplení střech"
+    ]
+  },
+  "postup_nadpis": "Jak to u nás probíhá",
+  "postup_text": "Než se položí první taška, připravíme všechno potřebné.",
+  "postup": [
+    {
+      "nazev": "Přijedeme a zaměříme",
+      "text": "Podíváme se na vaši střechu a zaměříme ji."
+    },
+    {
+      "nazev": "Poradíme a spočítáme",
+      "text": "Doporučíme materiály podle technických možností střechy a vyhotovíme rozpočet. Zaměření, rada i rozpočet jsou zdarma."
+    },
+    {
+      "nazev": "Připravíme střechu",
+      "text": "Demontujeme a zlikvidujeme starou krytinu, položíme fólii a latě."
+    },
+    {
+      "nazev": "Krytina a klempířina",
+      "text": "Položíme novou krytinu, vyrobíme a namontujeme klempířské prvky a žlaby."
+    }
+  ],
+  "galerie_nadpis": "Ukázky naší práce",
+  "galerie_text": "Rodinné domy, bytový dům, kostel v Dešenicích i rozhledna Dlažov.",
+  "galerie": [
+    {
+      "foto": "https://051eea4d3c.cbaul-cdnwnd.com/f3b40fb0eabb14a8cb1200455f11cf96/system_preview_small_200000031-42832437b9-public/Sn%C3%ADmek%20305.jpg",
+      "popis": "Rodinný dům s novou střechou"
+    },
+    {
+      "foto": "https://051eea4d3c.cbaul-cdnwnd.com/f3b40fb0eabb14a8cb1200455f11cf96/system_preview_small_200000140-161a1180e6-public/Sn%C3%ADmek%20578.jpg",
+      "popis": "Nová střecha na bytovém domě"
+    },
+    {
+      "foto": "https://051eea4d3c.cbaul-cdnwnd.com/f3b40fb0eabb14a8cb1200455f11cf96/system_preview_detail_200000161-2db9f2fae1-public/P1230257.JPG",
+      "popis": "Kostel Dešenice"
+    },
+    {
+      "foto": "https://051eea4d3c.cbaul-cdnwnd.com/f3b40fb0eabb14a8cb1200455f11cf96/system_preview_detail_200000162-acc05adbae-public/listopad2013%20033.jpg",
+      "popis": "Oprava krovu, kostel Dešenice"
+    },
+    {
+      "foto": "https://051eea4d3c.cbaul-cdnwnd.com/f3b40fb0eabb14a8cb1200455f11cf96/system_preview_detail_200000168-5b6305d577-public/listopad2013%20005.jpg",
+      "popis": "Rozhledna Dlažov – střecha z břidlice"
+    },
+    {
+      "foto": "https://051eea4d3c.cbaul-cdnwnd.com/f3b40fb0eabb14a8cb1200455f11cf96/system_preview_detail_200000166-a0b43a2b74-public/%C4%8Derven2013%20004.jpg",
+      "popis": "Plochá střecha Fatrafol na rodinném domě"
+    },
+    {
+      "foto": "https://051eea4d3c.cbaul-cdnwnd.com/f3b40fb0eabb14a8cb1200455f11cf96/system_preview_small_200000066-4b8304c7e3-public/Sn%C3%ADmek%20577.jpg",
+      "popis": "Plechová krytina se střešními okny"
+    },
+    {
+      "foto": "https://051eea4d3c.cbaul-cdnwnd.com/f3b40fb0eabb14a8cb1200455f11cf96/system_preview_detail_200000172-eff08f0eae-public/%C4%8Derven2013%20024.jpg",
+      "popis": "Sluneční hodiny"
+    }
+  ],
+  "onas": {
+    "foto": "https://051eea4d3c.cbaul-cdnwnd.com/f3b40fb0eabb14a8cb1200455f11cf96/system_preview_small_200000057-c2895c47cb-public/Sn%C3%ADmek%20486.jpg",
+    "nadpis": "Klempířské a pokrývačské práce od Tomáše Heřmana",
+    "odstavce": [
+      "Specializujeme se na klempířské, pokrývačské a tesařské práce. Starosti s vaší střechou nechte na nás – nabízíme kompletní servis prací.",
+      "Přijedeme, zaměříme, poradíme a doporučíme materiály podle technických možností vaší střechy. Rozpočet vyhotovíme zdarma."
+    ],
+    "fakta": [
+      {
+        "hodnota": "Zdarma",
+        "popis": "zaměření a rozpočet"
+      },
+      {
+        "hodnota": "Komplet",
+        "popis": "krytina, klempířina i tesařina"
+      },
+      {
+        "hodnota": "Měď",
+        "popis": "i titanzinek, pozink a hliník"
+      }
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Materiály, se kterými pracujeme",
+      "odstavce": [
+        "Tašky Bramac, Tondach a KM-Beta, plechy Lindab, Ruukki, Borga a Satjam, živičné krytiny Tegola, IKO, Onduline a Isola, střešní okna Velux, Fenestra a Roto."
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Napište nám, co potřebujete",
+  "kontakt_text": "Popište, co se střechou potřebujete. Ozveme se, přijedeme a zaměříme.",
+  "form_moznosti": [
+    "Nová krytina",
+    "Oprava nebo rekonstrukce střechy",
+    "Klempířské práce",
+    "Střešní okna",
+    "Tesařské práce",
+    "Něco jiného"
+  ],
+  "form_pole": [
+    {
+      "label": "Předmět",
+      "placeholder": "O jakou práci jde",
+      "full": true
+    }
+  ],
+  "form_placeholder": "Např. výměna krytiny na rodinném domě, cca 150 m²…",
+  "stary_web": "https://klempirstvi-pokryvacstvi-herman.webnode.cz/",
+  "stary_bez_https": false,
+  "domena": "klempirstvi-pokryvacstvi-herman.webnode.cz",
+  "problemy": [
+    "V patičce je stále © 2012",
+    "V rámečku Odkazy je vidět kus HTML kódu",
+    "Na každé stránce reklama „web zdarma“ od Webnode",
+    "Bez vlastní domény – adresa končí na webnode.cz"
+  ],
+  "prinosy": [
+    "Aktuální web bez cizích reklam",
+    "Vaše střechy a služby na první pohled",
+    "Pohodlně se čte na mobilu i počítači",
+    "Poptávkový formulář s výběrem práce"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

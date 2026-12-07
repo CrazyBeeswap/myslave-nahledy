@@ -1,0 +1,183 @@
+{
+  "theme": "remeslo",
+  "barva": "#8E2A1E",
+  "firma": "Dřevo-obchod Chrudim",
+  "znacka": "D",
+  "podtitul": "Nábytek na zakázku a dřevo · Chrudim",
+  "claim": "zakázková výroba nábytku, pilařská výroba a prodej dřevěných polotovarů",
+  "popis": "Dřevo-obchod Chrudim – zakázková výroba nábytku, vlastní pilařská výroba a prodej dřevěných polotovarů, lišt, prahů a kování. Májov 147, Chrudim.",
+  "telefon": "777 673 373",
+  "telefon_href": "+420777673373",
+  "dalsi_telefony": [
+    {
+      "kdo": "Prodejna",
+      "cislo": "774 673 373",
+      "href": "+420774673373"
+    }
+  ],
+  "email": "vojtech.dostal@seznam.cz",
+  "adresa": "Májov 147, 537 01 Chrudim IV",
+  "adresa_popis": "Prodejna a dřevosklad",
+  "provozovatel": "Vojtěch Dostál",
+  "ico": "72889748",
+  "rok": "2026",
+  "cta_horni": "Nezávazná poptávka",
+  "cta_mobil": "Poptat",
+  "hero": {
+    "eyebrow": "Dřevo-obchod Chrudim · Vojtěch Dostál",
+    "nadpis": "Nábytek na zakázku z <em>vlastního</em> dřeva",
+    "text": "Vyrábíme nábytek na zakázku – kuchyně, kanceláře, vestavěné skříně i vybavení prodejen. Na vlastní pile děláme řezivo a v prodejně v Chrudimi nabízíme polotovary, lišty, prahy a kování.",
+    "cta": "Poptat výrobu nábytku",
+    "chips": [
+      "Od roku 2002",
+      "Vlastní řezivo od roku 2008",
+      "Prodejna v Chrudimi"
+    ],
+    "foto": "http://www.drevo-obchod.chrudim.cz/obr/slatinany.jpg",
+    "foto_alt": "Masivní dřevěný stůl a židle pro Krčmu krále Artuše ve Slatiňanech",
+    "foto2": "http://www.drevo-obchod.chrudim.cz/obr/kuchyn.jpg",
+    "badge_nadpis": "Májov 147, Chrudim",
+    "badge_text": "Prodejna, dřevosklad a výroba"
+  },
+  "sluzby_nadpis": "Od kmene po hotový nábytek",
+  "sluzby_text": "Nábytek vyrábíme na zakázku, řezivo si řežeme sami a polotovary prodáváme truhlářům, stavebníkům i kutilům.",
+  "sluzby": [
+    {
+      "nazev": "Zakázková výroba nábytku",
+      "text": "Kuchyně, kanceláře, vestavěné skříně, dětské pokoje a vybavení prodejen a ordinací.",
+      "foto": "http://www.drevo-obchod.chrudim.cz/obr/kuchyn1.jpg"
+    },
+    {
+      "nazev": "Vestavěné skříně",
+      "text": "Skříně a úložné stěny na míru do bytů, domů i kanceláří.",
+      "foto": "http://www.drevo-obchod.chrudim.cz/obr/skrin.jpg"
+    },
+    {
+      "nazev": "Pilařská výroba",
+      "text": "Řezivo a latě, dubové hranoly a polotovary z tvrdého dřeva. Truhlářské řezivo sušené i vzduchosuché podle dohody."
+    },
+    {
+      "nazev": "Dřevěné polotovary",
+      "text": "Hoblovaná prkna, palubky, dubové lišty a trámy, prahy, stavební kolíky a klíny. Sériová i kusová výroba polotovarů a dřevěné konstrukce."
+    },
+    {
+      "nazev": "Malo- a velkoobchod",
+      "text": "Kuchyňská dvířka Grena, nábytkové hrany VAREX, kování Blum a FGV, spojovací materiál a násady na nářadí. Množstevní a odběrové slevy."
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Prahy buk a dub ve standardních i atypických rozměrech",
+      "Posuvné kování Laguna",
+      "Dřevěné suky, zátky a plastové krytky",
+      "Dřezy a kuchyňské vály"
+    ]
+  },
+  "galerie_nadpis": "Z naší dílny",
+  "galerie_text": "Nábytek a dřevěné prvky, které jsme vyrobili pro zákazníky.",
+  "galerie": [
+    {
+      "foto": "http://www.drevo-obchod.chrudim.cz/obr/slatinany1.jpg",
+      "popis": "Krčma krále Artuše, Slatiňany"
+    },
+    {
+      "foto": "http://www.drevo-obchod.chrudim.cz/obr/dvere.jpg",
+      "popis": "Dřevěné dveře, Krčma krále Artuše"
+    },
+    {
+      "foto": "http://www.drevo-obchod.chrudim.cz/obr/kuchyn_nova.jpg",
+      "popis": "Kuchyň"
+    },
+    {
+      "foto": "http://www.drevo-obchod.chrudim.cz/obr/stul.jpg",
+      "popis": "Kancelář notářky, Pardubice"
+    },
+    {
+      "foto": "http://www.drevo-obchod.chrudim.cz/obr/schody2.jpg",
+      "popis": "Schody"
+    },
+    {
+      "foto": "http://www.drevo-obchod.chrudim.cz/obr/skrin1.jpg",
+      "popis": "Skříň"
+    },
+    {
+      "foto": "http://www.drevo-obchod.chrudim.cz/obr/loznice.jpg",
+      "popis": "Ložnice"
+    },
+    {
+      "foto": "http://www.drevo-obchod.chrudim.cz/obr/dum.gif",
+      "popis": "Dřevostavba"
+    }
+  ],
+  "onas": {
+    "foto": "http://www.drevo-obchod.chrudim.cz/obr/slatinany3.jpg",
+    "nadpis": "Dřevo-obchod Chrudim od roku 2002",
+    "odstavce": [
+      "Dřevo-obchod vznikl v roce 2002 jako prodej polotovarů pro truhláře a kutily. Brzy se rozšířil o zakázkovou truhlářskou výrobu a v roce 2008 jsme začali vyrábět vlastní řezivo – pro naši výrobu i pro další prodej.",
+      "Spolupracujeme s výrobci, prodejci i menšími prodejnami, které zásobujeme našimi polotovary. Mezi naše zakázky patří například Okresní soud Pardubice, kancelář senátora Pitharta, notářské kanceláře v Chrudimi a Pardubicích nebo Krčma krále Artuše ve Slatiňanech."
+    ],
+    "fakta": [
+      {
+        "hodnota": "2002",
+        "popis": "založení"
+      },
+      {
+        "hodnota": "2008",
+        "popis": "vlastní řezivo"
+      },
+      {
+        "hodnota": "Na zakázku",
+        "popis": "nábytek i polotovary"
+      }
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Otevírací doba prodejny",
+      "radky": [
+        [
+          "Po–Čt",
+          "8:00–11:45, 12:30–16:00"
+        ],
+        [
+          "Pá",
+          "8:00–11:45, 12:30–15:00"
+        ]
+      ]
+    },
+    {
+      "nadpis": "Jak u nás nakoupit",
+      "odstavce": [
+        "Hoblované polotovary, palubky, lišty, prkna a kování koupíte v prodejně bez předchozí domluvy.",
+        "Surové řezivo je potřeba předem objednat – dřevosklad nemá pravidelnou obsluhu. Odběry většího množství vždy po dohodě."
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Pošlete poptávku",
+  "kontakt_text": "Napište, co potřebujete vyrobit nebo jaký materiál sháníte, a ozveme se vám.",
+  "form_moznosti": [
+    "Nábytek na zakázku",
+    "Řezivo a pilařská výroba",
+    "Dřevěné polotovary, lišty, prahy",
+    "Kování a spojovací materiál",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. vestavěná skříň do předsíně, cca 2,5 m, nebo 40 m hoblovaných prken…",
+  "stary_web": "http://www.drevo-obchod.chrudim.cz/",
+  "stary_bez_https": true,
+  "domena": "drevo-obchod.chrudim.cz",
+  "problemy": [
+    "Na mobilu se nedá číst (bez mobilní verze)",
+    "Nezabezpečeno – prohlížeč varuje návštěvníky",
+    "Stránka Stavební klíny je prázdná, bez zboží"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Zabezpečené HTTPS, bez varování",
+    "Poptávkový formulář přímo na webu",
+    "Vaše zakázky a výroba na první pohled"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}

@@ -1,0 +1,191 @@
+{
+  "theme": "voda",
+  "barva": "#B4441A",
+  "firma": "Topenářství Hopa",
+  "znacka": "H",
+  "podtitul": "Topenářské a instalatérské práce · Praha 4",
+  "claim": "tepelná čerpadla, solární systémy, kotelny, ústřední vytápění a zdravotechnika",
+  "popis": "Topenářství Hopa z Prahy 4 – topenářské a instalatérské práce od roku 2000. Tepelná čerpadla včetně vrtů, solární systémy, plynové kotelny, podlahové vytápění a zdravotechnika.",
+  "telefon": "603 288 310",
+  "telefon_href": "+420603288310",
+  "dalsi_telefony": [
+    {
+      "kdo": "Telefon",
+      "cislo": "602 693 890",
+      "href": "+420602693890"
+    },
+    {
+      "kdo": "Telefon",
+      "cislo": "734 312 203",
+      "href": "+420734312203"
+    }
+  ],
+  "email": "topenarstvi.hopa@centrum.cz",
+  "adresa": "Bránická 141, 147 00 Praha 4",
+  "adresa_popis": "Kancelář",
+  "provozovatel": "Topenářství Hopa",
+  "ico": "70081361",
+  "rok": "2026",
+  "cta_horni": "Nezávazná poptávka",
+  "cta_mobil": "Poptat",
+  "hero": {
+    "eyebrow": "Topenářství Hopa · Praha 4",
+    "nadpis": "Teplo a voda v domě <em>od návrhu po montáž</em>",
+    "text": "Od roku 2000 děláme topenářské a instalatérské práce – tepelná čerpadla včetně vrtů, solární ohřev, kotelny, podlahové topení i rozvody vody a kanalizace. Zajistíme projekci, dodávku materiálu, montáž i revize.",
+    "cta": "Poptat topení",
+    "chips": [
+      "Od roku 2000",
+      "Tepelná čerpadla včetně vrtů",
+      "Projekce, dodávka i montáž"
+    ],
+    "foto": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/zeme_voda/small/P1210003.JPG",
+    "foto_alt": "Kotelna s tepelným čerpadlem země–voda od Topenářství Hopa",
+    "foto2": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/solarni/deskove/small/P3040066.JPG",
+    "badge_nadpis": "Bránická 141, Praha 4",
+    "badge_text": "Praha a okolí"
+  },
+  "sluzby_nadpis": "Co pro vás uděláme",
+  "sluzby_text": "Montujeme topné a sanitární systémy všech výrobců a dodavatelů na trhu. Materiál dodáme k přímému prodeji i s montáží.",
+  "sluzby": [
+    {
+      "nazev": "Tepelná čerpadla země–voda",
+      "text": "Navrhneme zdroj tepla – plošný kolektor nebo hlubinnou sondu, vyřídíme povolení a provedeme vrty bezprašnou technologií. Zajistíme i zemní práce a odvoz materiálu.",
+      "foto": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/postup/small/2.JPG"
+    },
+    {
+      "nazev": "Tepelná čerpadla vzduch–voda",
+      "text": "Montáž vzduchových tepelných čerpadel ve vnitřním i venkovním provedení, rekuperačních jednotek a zásobníkových ohřívačů.",
+      "foto": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/vzduch_voda/small/P4240057.JPG"
+    },
+    {
+      "nazev": "Solární systémy",
+      "text": "Deskové i vakuové trubicové kolektory na plochou či sedlovou střechu, fasádu nebo zábradlí – pro ohřev vody, bazénu i podporu vytápění.",
+      "foto": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/solarni/deskove/small/P3040064.JPG"
+    },
+    {
+      "nazev": "Plynové kotelny a kotle",
+      "text": "Plynové kotelny všech typů včetně kominických prací a měření a regulace. Kotle na dřevo, uhlí, pelety i kombinované."
+    },
+    {
+      "nazev": "Ústřední a podlahové vytápění",
+      "text": "Ocelové, měděné nebo plastové rozvody, podlahové, stěnové, stropní i podokenní otopná tělesa – s připojením na jakýkoli zdroj tepla."
+    }
+  ],
+  "dalsi": {
+    "nazev": "A také",
+    "polozky": [
+      "Zdravotechnika – vodovody, kanalizace, plynovody",
+      "Rekonstrukce kotelen",
+      "Revize topných a plynových zařízení",
+      "Prodej topenářského a instalatérského materiálu"
+    ]
+  },
+  "postup_nadpis": "Vše z jedné ruky",
+  "postup_text": "U všech našich služeb zajišťujeme celý postup.",
+  "postup": [
+    {
+      "nazev": "Projekce",
+      "text": "Návrh a projekt zajistíme ve spolupráci s externími projektanty."
+    },
+    {
+      "nazev": "Dodávka",
+      "text": "Dodáme veškerý materiál a příslušenství."
+    },
+    {
+      "nazev": "Montáž",
+      "text": "Zařízení namontujeme, u tepelných čerpadel včetně vrtů a zemních prací."
+    },
+    {
+      "nazev": "Roční prohlídky",
+      "text": "Nabízíme možnost pravidelných ročních prohlídek."
+    }
+  ],
+  "galerie_nadpis": "Z našich zakázek",
+  "galerie_text": "Kotelny s tepelnými čerpadly, geotermální vrty a solární kolektory, které jsme instalovali.",
+  "galerie": [
+    {
+      "foto": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/zeme_voda/small/PA230003.JPG",
+      "popis": "Kotelna s tepelným čerpadlem země–voda"
+    },
+    {
+      "foto": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/postup/small/3.JPG",
+      "popis": "Geotermální vrt"
+    },
+    {
+      "foto": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/postup/small/13.JPG",
+      "popis": "Rozdělovač vrtů"
+    },
+    {
+      "foto": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/vzduch_voda/small/P4240059.JPG",
+      "popis": "Tepelné čerpadlo vzduch–voda"
+    },
+    {
+      "foto": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/solarni/deskove/small/P3040066.JPG",
+      "popis": "Deskové solární kolektory"
+    },
+    {
+      "foto": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/zeme_voda/small/PB140003.JPG",
+      "popis": "Technická místnost"
+    }
+  ],
+  "onas": {
+    "foto": "http://www.topenarstvi-hopa.cz/images/od_chlapu/uschovna/zeme_voda/small/P3030040.JPG",
+    "nadpis": "Topenářské a instalatérské práce od roku 2000",
+    "odstavce": [
+      "Topenářství Hopa bylo založeno v roce 2000. Specializujeme se na veškeré topenářské a instalatérské práce včetně návrhů, dodávky a montáže materiálu a příslušenství. Provádíme také rekonstrukce a revize zařízení.",
+      "Za dobu naší činnosti jsme navázali spolupráci s významnými dodavateli a výrobci technologií. Zrekonstruovali jsme desítky kotelen v rodinných domech a pracovali pro rodinné a bytové domy v Praze a okolí, školy, městské části i Českou televizi."
+    ],
+    "fakta": [
+      {
+        "hodnota": "2000",
+        "popis": "založení"
+      },
+      {
+        "hodnota": "Vrty",
+        "popis": "pro tepelná čerpadla"
+      },
+      {
+        "hodnota": "Praha",
+        "popis": "a okolí"
+      }
+    ]
+  },
+  "info": [
+    {
+      "nadpis": "Vybrané reference",
+      "odstavce": [
+        "Tepelná čerpadla země–voda s geotermálními vrty v rodinných domech v Praze, Řitce, Černošicích, Ohrobci nebo Orlíku nad Vltavou.",
+        "Rozvody ústředního vytápění a zdravotechniky v ZŠ Jánošíkova a MŠ Český Brod, na radnici ve Staré Boleslavi, ve vzdělávacím pavilonu VFN Praha nebo ve ruchovém studiu České televize.",
+        "Solární systémy pro ohřev vody a bazénů v Horoměřicích, Psárech, Jesenici nebo Řevnicích."
+      ]
+    }
+  ],
+  "kontakt_nadpis": "Pošlete poptávku",
+  "kontakt_text": "Popište, co potřebujete – nové topení, tepelné čerpadlo nebo rekonstrukci kotelny – a ozveme se vám.",
+  "form_moznosti": [
+    "Tepelné čerpadlo",
+    "Solární systém",
+    "Plynová kotelna nebo kotel",
+    "Ústřední či podlahové topení",
+    "Voda a kanalizace",
+    "Něco jiného"
+  ],
+  "form_placeholder": "Např. rodinný dům 150 m², chceme nahradit plynový kotel tepelným čerpadlem…",
+  "stary_web": "http://www.topenarstvi-hopa.cz/",
+  "stary_bez_https": true,
+  "domena": "topenarstvi-hopa.cz",
+  "problemy": [
+    "Na mobilu se nedá číst (bez mobilní verze)",
+    "Nezabezpečeno – prohlížeč varuje návštěvníky",
+    "V patičce © 2010, na webu „Novinka na rok 2011“",
+    "Stránka Ostatní: „Stránku pro Vás připravujeme“"
+  ],
+  "prinosy": [
+    "Pohodlně se čte na mobilu i počítači",
+    "Zabezpečené HTTPS, bez varování",
+    "Poptávkový formulář přímo na webu",
+    "Fotky vašich zakázek a služby na první pohled"
+  ],
+  "ms_kontakt": "petr@myslave.cz · myslave.cz",
+  "ms_email": "petr@myslave.cz"
+}
